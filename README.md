@@ -2,7 +2,7 @@
 
 # OpenYAMM 한국어 패치 (`OpenYAMM-Korean`)
 
-> **공식 안내 페이지 (GitHub Pages)**: https://akuma815.github.io/OpenYAMM-Korean/
+> **배포 페이지 (우리들의 작은 게임방)**: https://akuma815.github.io/games/OpenYAMM-Korean/
 
 [OpenYAMM](https://github.com/pjasicek/openyamm) 공식 다국어 언어 팩(`.po` + UTF-8 TrueType 폰트 + 로컬 컷신 자막 합성) 규격으로 제작된 **한국어 패치**입니다.  
 게임 실행 파일(`OpenYAMM.exe`)을 개조하지 않으므로 공식 업데이터와 충돌 없이 안전하게 사용할 수 있습니다.
