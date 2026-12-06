@@ -130,6 +130,7 @@
 - `CREDITS.md` & `languages/ko/engine/fonts/truetype/nanummyeongjo_ofl.txt`: 기반 번역(`munument1/MightAndMagic678-OpenYAMM-KR`) 출처 및 나눔명조 SIL OFL 1.1 전문 동봉.
 - `scripts/installer/ReviewSetup.cs` & `ReviewInstall.cs` & `scripts/build_review_setup.ps1`:
   - 플레이어용 단일 GUI 설치 파일 `OpenYAMM-KR-Setup-<ver>.exe`(약 3.48 MB) 빌드.
+  - 별도 프로필/바로가기 없이 기존 세이브·설정을 유지한 채 `<OpenYAMM>\languages\ko\`에 직접 설치 + `settings.ini` `[gameplay]`에 `language=ko` 자동 반영.
   - 설치 화면에서 **MM6~MM9 컷신 영상 한국어 자막 자동 합성 포함 여부**를 체크박스로 선택 가능 (체크 해제 시 텍스트·폰트만 2초 설치, 기존 합성 컷신 보존; CLI `--no-subtitles` 지원).
 - `scripts/sync_upstream.ps1`: `pjasicek/openyamm` 최신/특정 태그 `.pot` 7종을 내려받아 기존 번역을 100% 유지하면서 신규/변경 문자열만 증분 병합.
 - `.github/workflows/validate.yml` & `.github/workflows/release.yml`: 푸시/PR 자동 검증 및 `v*` 태그 푸시 시 `OpenYAMM-KR-Setup-<tag>.exe` + `SHA256SUMS.txt` 자동 Release 게시.
@@ -139,6 +140,7 @@
 - **2026-12-06 제작 완료**. [OpenYAMM-3.10-Korean-Review-Setup.exe](dist/OpenYAMM-3.10-Korean-Review-Setup.exe)는 64비트 Windows용입니다. PO 8개, 나눔명조 글꼴·라이선스와 SRT 자막 22개를 담습니다. 설치된 OpenYAMM 3.10 원본 영상에서 한국어 자막판을 만들며, 기본 경로는 SHA-256을 확인한 FFmpeg 9.1을 내려받습니다. 이미 설치된 FFmpeg도 선택할 수 있습니다.
 - 설치 폴더의 `KoreanReview-3.10` 프로필에 번역을 적용하고 **OpenYAMM 한국어 검토판** 바로가기를 만듭니다. 기존 검토 프로필의 설정과 저장 파일을 사용하며, 교체된 한국어 팩은 `patch-backups`에 보관합니다. 이 검토판은 공식 3.10 엔진을 사용합니다. 비ASCII 설치 경로에서는 임시 드라이브를 사용해 공식 엔진을 시작하고 게임 종료 시 해제합니다.
 - 별도 테스트 폴더에서 자동 다운로드 설치, 기존 FFmpeg를 사용한 재설치, 다른 게임 버전 거부, 설치 실패 복구를 확인했습니다. 기존 설정·세이브·추가 언어와 공식 실행 파일이 보존됐습니다. 22개 OGV의 비디오·오디오 코덱, 해상도와 기존 자막본 대비 재생 길이를 검증했습니다. 일반 경로와 한글 경로 모두 한국어 번역 35,041개, 4개 월드 영상 오버레이, OpenGL 3.3 초기화를 확인했습니다.
+- 설치 프로그램 검증에 사용한 `E:\oyamm review 검수 34fc8d`와 `E:\oyamm-review-verify-34fc8d`, 이전 소문 검증에 사용한 `E:\OpenYAMM\openyamm-mm6-news-check-*`는 실제 설치 및 패치판 바로가기와 독립된 테스트 폴더입니다. 설치 프로그램 테스트 폴더의 `assets`는 실제 게임 데이터에 연결된 디렉터리 접합점입니다.
 - 재빌드는 [build_review_setup.ps1](scripts/build_review_setup.ps1), 설치 안내는 [검토판 README](scripts/installer/README.md)를 사용합니다. 산출물은 3,640,832바이트이며 디지털 서명은 없습니다. SHA-256은 `DA5805F6DE32358DD075A7FFD3E38FF342BC86AFD1C5AFE1F5E70087EF22DAD3`입니다.
 
 ---

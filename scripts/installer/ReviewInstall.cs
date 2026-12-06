@@ -14,11 +14,8 @@ using System.Web.Script.Serialization;
 internal static class ReviewInstall
 {
     internal const string Version = "3.10";
-    internal const string ProfileName = "Korean-3.10";
-    internal const string ShortcutName = "OpenYAMM 한국어판.lnk";
     internal const int SubtitleCount = 22;
     private const string PayloadName = "OpenYAMM.KoreanReview.Payload.zip";
-    private const string LauncherName = "OpenYAMM-Korean-Review-Launcher.exe";
     private const string FfmpegUrl =
         "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.zip";
     private const string FfmpegSha256 = "b9bbbb3acece000cbeec994f856649354e52c773807841e78908374b24d658fd";
@@ -54,19 +51,17 @@ internal static class ReviewInstall
         if (!File.Exists(versionFile))
             throw new InvalidOperationException("OpenYAMM.exe와 app 폴더가 있는 설치 폴더를 선택하세요.");
         string version = File.ReadAllText(versionFile).Trim();
-        if (version != Version)
-            throw new InvalidOperationException("이 검토판은 OpenYAMM " + Version + "용입니다. 설치된 버전은 " + version + "입니다.");
-        string app = Path.Combine(root, "app", Version);
+        string app = Path.Combine(root, "app", version);
         if (!File.Exists(Path.Combine(app, "openyamm.exe")) || !File.Exists(Path.Combine(app, "index.json")))
-            throw new InvalidOperationException("OpenYAMM " + Version + " 실행 파일과 콘텐츠 인덱스가 필요합니다.");
+            throw new InvalidOperationException("OpenYAMM " + version + " 실행 파일과 콘텐츠 인덱스가 필요합니다.");
         return root;
     }
 
     internal static string Install(string path, string ffmpegPath, bool includeSubtitles, IProgress<string> progress, CancellationToken cancel)
     {
         string root = ValidateRoot(path);
-        string app = Path.Combine(root, "app", Version);
-        string profile = Path.Combine(root, ProfileName);
+        string version = File.ReadAllText(Path.Combine(root, "app", "current")).Trim();
+        string app = Path.Combine(root, "app", version);
         string temp = Path.Combine(Path.GetTempPath(), "OpenYammKoSetup-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(temp);
         try
@@ -114,15 +109,16 @@ internal static class ReviewInstall
             }
             else
             {
-                // Preserve previously rendered cutscenes in the profile when updating text/font only
-                string existingWorlds = Path.Combine(profile, "languages", "ko", "worlds");
+                // Preserve previously rendered cutscenes when updating text/font only
+                string existingWorlds = Path.Combine(root, "languages", "ko", "worlds");
                 if (Directory.Exists(existingWorlds))
                     CopyDirectory(existingWorlds, Path.Combine(language, "worlds"));
             }
             cancel.ThrowIfCancellationRequested();
-            progress.Report("한국어 패치와 바로가기를 설치하고 있습니다.");
-            Commit(root, app, profile, language);
-            return Path.Combine(root, ShortcutName);
+            progress.Report("언어 팩과 설정(language=ko)을 적용하고 있습니다.");
+            Commit(root, language);
+            string launcherExe = Path.Combine(root, "OpenYAMM.exe");
+            return File.Exists(launcherExe) ? launcherExe : Path.Combine(app, "openyamm.exe");
         }
         finally
         {
@@ -135,8 +131,8 @@ internal static class ReviewInstall
         string indexPath = Path.Combine(app, "index.json");
         var serializer = new JavaScriptSerializer { MaxJsonLength = Int32.MaxValue };
         var index = serializer.Deserialize<ContentIndex>(File.ReadAllText(indexPath));
-        if (index == null || index.release != Version || String.IsNullOrWhiteSpace(index.store) || index.packs == null)
-            throw new InvalidDataException("OpenYAMM 3.10 콘텐츠 인덱스를 읽을 수 없습니다.");
+        if (index == null || String.IsNullOrWhiteSpace(index.store) || index.packs == null)
+            throw new InvalidDataException("OpenYAMM 콘텐츠 인덱스를 읽을 수 없습니다.");
         string store = Path.GetFullPath(Path.Combine(app, index.store));
         string originals = Directory.CreateDirectory(Path.Combine(temp, "originals")).FullName;
 
@@ -258,125 +254,87 @@ internal static class ReviewInstall
         }
     }
 
-    private static void Commit(string root, string app, string profile, string language)
+    private static void Commit(string root, string language)
     {
-        Directory.CreateDirectory(profile);
+        string languagesDir = Path.Combine(root, "languages");
+        Directory.CreateDirectory(languagesDir);
         string token = Guid.NewGuid().ToString("N");
-        string staging = Path.Combine(profile, ".install-" + token);
-        string target = Path.Combine(profile, "languages", "ko");
-        string settings = Path.Combine(profile, "settings.ini");
-        string shortcut = Path.Combine(root, ShortcutName);
-        string newShortcut = Path.Combine(root, ".openyamm-ko-" + token + ".lnk");
-        string backupDir = Path.Combine(profile, "patch-backups", token);
-        string lockFile = Path.Combine(profile, ".install.lock");
+        string staging = Path.Combine(languagesDir, ".ko-install-" + token);
+        string backup = Path.Combine(languagesDir, ".ko-backup-" + token);
+        string target = Path.Combine(languagesDir, "ko");
+        string settings = Path.Combine(root, "settings.ini");
+        string lockFile = Path.Combine(languagesDir, ".ko-install.lock");
+
         using (var installLock = new FileStream(lockFile, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None))
         {
-            string backup = null;
-            string installedLauncher = null;
-            string launcherBackup = Path.Combine(backupDir, LauncherName);
+            bool movedBackup = false;
             bool committed = false;
-            bool createdSettings = false;
             try
             {
                 CopyDirectory(language, staging);
-                dynamic shell = Activator.CreateInstance(Type.GetTypeFromProgID("WScript.Shell", true));
-                dynamic link = shell.CreateShortcut(newShortcut);
-                if (root.Any(character => character > 127))
-                {
-                    string launcher = Path.Combine(profile, LauncherName);
-                    if (InstallLauncher(launcher, launcherBackup))
-                        installedLauncher = launcher;
-                    link.TargetPath = launcher;
-                }
-                else
-                {
-                    link.TargetPath = Path.Combine(app, "openyamm.exe");
-                    link.Arguments = "--asset-root " + Quote(app) + " --user-data " + Quote(profile);
-                }
-                link.WorkingDirectory = profile;
-                link.Description = "OpenYAMM " + Version + " 한국어 검토판";
-                link.Save();
-
-                Directory.CreateDirectory(Path.GetDirectoryName(target));
                 if (Directory.Exists(target))
                 {
-                    Directory.CreateDirectory(backupDir);
-                    string previous = Path.Combine(backupDir, "ko");
-                    Directory.Move(target, previous);
-                    backup = previous;
+                    Directory.Move(target, backup);
+                    movedBackup = true;
                 }
                 Directory.Move(staging, target);
                 committed = true;
-                if (!File.Exists(settings))
-                {
-                    using (var file = new FileStream(settings, FileMode.CreateNew))
-                    {
-                        createdSettings = true;
-                        byte[] initial = Encoding.UTF8.GetBytes("[gameplay]\r\nlanguage=ko\r\n\r\n[updates]\r\ncheck_for_updates=off\r\n");
-                        file.Write(initial, 0, initial.Length);
-                    }
-                }
-                if (File.Exists(shortcut))
-                    File.Replace(newShortcut, shortcut, null);
-                else
-                    File.Move(newShortcut, shortcut);
+                ApplyLanguageSetting(settings);
+                if (movedBackup)
+                    DeleteTemporaryDirectory(backup);
             }
             catch
             {
-                if (createdSettings)
-                    File.Delete(settings);
-                if (installedLauncher != null)
-                {
-                    if (File.Exists(launcherBackup))
-                        File.Replace(launcherBackup, installedLauncher, null);
-                    else
-                        File.Delete(installedLauncher);
-                }
-                if (committed)
+                if (committed && Directory.Exists(target))
                     Directory.Move(target, staging);
-                if (backup != null)
+                if (movedBackup && Directory.Exists(backup))
                     Directory.Move(backup, target);
                 throw;
             }
             finally
             {
-                if (File.Exists(newShortcut))
-                    File.Delete(newShortcut);
                 DeleteTemporaryDirectory(staging);
             }
         }
     }
 
-    private static bool InstallLauncher(string path, string backup)
+    private static void ApplyLanguageSetting(string settingsPath)
     {
-        byte[] bytes;
-        using (Stream stream = Assembly.GetExecutingAssembly().GetManifestResourceStream(LauncherName))
-        using (var content = new MemoryStream())
+        if (!File.Exists(settingsPath))
         {
-            stream.CopyTo(content);
-            bytes = content.ToArray();
+            File.WriteAllText(settingsPath, "[gameplay]\r\nlanguage=ko\r\n", new UTF8Encoding(false));
+            return;
         }
-        bool existing = File.Exists(path);
-        if (existing && bytes.SequenceEqual(File.ReadAllBytes(path)))
-            return false;
-        string staged = path + "." + Guid.NewGuid().ToString("N") + ".tmp";
-        try
+        var lines = File.ReadAllLines(settingsPath, new UTF8Encoding(false)).ToList();
+        int gameplayIdx = -1;
+        int nextSectionIdx = lines.Count;
+        int langIdx = -1;
+        for (int i = 0; i < lines.Count; i++)
         {
-            File.WriteAllBytes(staged, bytes);
-            if (existing)
+            string trimmed = lines[i].Trim();
+            if (trimmed.StartsWith("[") && trimmed.EndsWith("]"))
             {
-                Directory.CreateDirectory(Path.GetDirectoryName(backup));
-                File.Replace(staged, path, backup);
+                if (gameplayIdx >= 0) { nextSectionIdx = i; break; }
+                if (String.Equals(trimmed, "[gameplay]", StringComparison.OrdinalIgnoreCase))
+                    gameplayIdx = i;
             }
-            else
-                File.Move(staged, path);
-            return true;
+            else if (gameplayIdx >= 0 && trimmed.StartsWith("language=", StringComparison.OrdinalIgnoreCase))
+            {
+                langIdx = i;
+            }
         }
-        finally
+        if (langIdx >= 0)
+            lines[langIdx] = "language=ko";
+        else if (gameplayIdx >= 0)
+            lines.Insert(gameplayIdx + 1, "language=ko");
+        else
         {
-            if (File.Exists(staged))
-                File.Delete(staged);
+            if (lines.Count > 0 && !String.IsNullOrWhiteSpace(lines[lines.Count - 1]))
+                lines.Add("");
+            lines.Add("[gameplay]");
+            lines.Add("language=ko");
         }
+        File.WriteAllText(settingsPath, String.Join("\r\n", lines) + "\r\n", new UTF8Encoding(false));
     }
 
     private static void CopyDirectory(string source, string target)

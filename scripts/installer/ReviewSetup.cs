@@ -151,7 +151,7 @@ internal sealed class SetupForm : Form
         actions.Controls.Add(install);
         AddWide(content, actions, 8);
         root.Text = FindDefaultRoot();
-        status.Text = "설치 폴더에 OpenYAMM 한국어판 바로가기를 만듭니다.";
+        status.Text = "기존 세이브와 설정을 유지한 채 languages\\ko에 직접 설치합니다.";
 
         includeSubtitles.CheckedChanged += delegate
         {
@@ -228,8 +228,8 @@ internal sealed class SetupForm : Form
             var progress = new Progress<string>(message => status.Text = message);
             CancellationToken token = cancellation.Token;
             shortcut = await Task.Run(() => ReviewInstall.Install(installRoot, ffmpeg, withSubtitles, progress, token));
-            status.Text = "설치가 완료되었습니다. 아래 버튼이나 설치 폴더의 OpenYAMM 한국어판 바로가기로 실행할 수 있습니다.";
-            install.Text = "한국어판 실행";
+            status.Text = "설치가 완료되었습니다. 평소처럼 OpenYAMM.exe를 실행하시면 한국어로 플레이할 수 있습니다.";
+            install.Text = "OpenYAMM 실행";
         }
         catch (OperationCanceledException)
         {
