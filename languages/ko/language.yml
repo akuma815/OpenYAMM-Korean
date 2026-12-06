@@ -1,0 +1,5 @@
+# Korean (devdocs/LOCALIZATION.md).
+# Base translations migrated from munument1/MightAndMagic678-OpenYAMM-KR (korean-localization branch),
+# extended for OpenYAMM's official gettext (.po) language pack format.
+name: 한국어
+english_name: Korean

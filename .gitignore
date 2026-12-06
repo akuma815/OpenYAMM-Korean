@@ -1,0 +1,35 @@
+# Large binaries & external tools (never commit to Git)
+tools/ffmpeg/
+dist/
+
+# Source & rendered cutscene videos (distributed via GitHub Releases, not Git)
+work/subtitles/ogv_src/
+work/subtitles/font/
+languages/ko/worlds/*/videos/
+*.ogv
+*.mp3
+*.wav
+
+# Upstream & legacy downloaded mirrors (re-downloadable via scripts)
+sources/
+
+# Intermediate batch work JSONs (keep only SRT scripts if desired; ignore large batch dumps)
+work/ui_settings/
+work/ui_settings_yaml/
+work/game_ui/
+work/engine_rest/
+work/mm6/
+work/mm7/
+work/mm8/
+work/mm9/
+work/xeen/
+work/hesper/
+work/polish_greet/
+work/polish_news/
+work/polish_topic/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
+*.log

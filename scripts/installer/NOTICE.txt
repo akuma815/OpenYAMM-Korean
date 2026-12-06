@@ -1,0 +1,8 @@
+OpenYAMM 3.10 한국어 검토판
+
+한국어 대사의 초기 이식에는 munument1/MightAndMagic678-OpenYAMM-KR의
+korean-localization 브랜치가 사용되었습니다. 이 설치본은 한국어 번역,
+컷신 자막과 글꼴을 제공하며, 실행 시 사용자의 OpenYAMM 3.10을 사용합니다.
+
+Nanum Myeongjo © 2010 NHN Corporation. SIL Open Font License 1.1.
+같은 폴더의 NanumMyeongjo-OFL.txt에 글꼴 라이선스 전문이 있습니다.

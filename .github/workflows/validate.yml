@@ -1,0 +1,24 @@
+name: Validate Korean Pack
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check translation coverage stats
+        shell: powershell
+        run: .\scripts\po_tools.ps1 -Action stats
+
+      - name: Verify charset is up to date
+        shell: powershell
+        run: |
+          .\scripts\po_tools.ps1 -Action charset
+          git diff --exit-code languages/ko/engine/fonts/truetype/korean.charset.txt
