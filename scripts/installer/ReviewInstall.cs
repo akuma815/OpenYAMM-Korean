@@ -14,8 +14,8 @@ using System.Web.Script.Serialization;
 internal static class ReviewInstall
 {
     internal const string Version = "3.10";
-    internal const string ProfileName = "KoreanReview-3.10";
-    internal const string ShortcutName = "OpenYAMM 한국어 검토판.lnk";
+    internal const string ProfileName = "Korean-3.10";
+    internal const string ShortcutName = "OpenYAMM 한국어판.lnk";
     internal const int SubtitleCount = 22;
     private const string PayloadName = "OpenYAMM.KoreanReview.Payload.zip";
     private const string LauncherName = "OpenYAMM-Korean-Review-Launcher.exe";
@@ -62,55 +62,65 @@ internal static class ReviewInstall
         return root;
     }
 
-    internal static string Install(string path, string ffmpegPath, IProgress<string> progress, CancellationToken cancel)
+    internal static string Install(string path, string ffmpegPath, bool includeSubtitles, IProgress<string> progress, CancellationToken cancel)
     {
         string root = ValidateRoot(path);
         string app = Path.Combine(root, "app", Version);
         string profile = Path.Combine(root, ProfileName);
-        string temp = Path.Combine(Path.GetTempPath(), "OpenYammKoReview-" + Guid.NewGuid().ToString("N"));
+        string temp = Path.Combine(Path.GetTempPath(), "OpenYammKoSetup-" + Guid.NewGuid().ToString("N"));
         Directory.CreateDirectory(temp);
         try
         {
-            progress.Report("한국어 번역과 자막 파일을 준비하고 있습니다.");
+            progress.Report("한국어 번역과 폰트 파일을 준비하고 있습니다.");
             using (Stream resource = Assembly.GetExecutingAssembly().GetManifestResourceStream(PayloadName))
             using (var archive = new ZipArchive(resource, ZipArchiveMode.Read))
                 archive.ExtractToDirectory(temp);
             string language = Path.Combine(temp, "ko");
-            var cutscenes = Directory.GetFiles(Path.Combine(temp, "subtitles"), "*.srt", SearchOption.AllDirectories)
-                .Select(subtitle => new Cutscene
-                {
-                    World = new FileInfo(subtitle).Directory.Name,
-                    Stem = Path.GetFileNameWithoutExtension(subtitle),
-                    Subtitle = subtitle
-                })
-                .OrderBy(scene => scene.World, StringComparer.Ordinal)
-                .ThenBy(scene => scene.Stem, StringComparer.OrdinalIgnoreCase)
-                .ToArray();
-            if (cutscenes.Length != SubtitleCount)
-                throw new InvalidDataException("설치 프로그램의 자막 파일 수가 올바르지 않습니다.");
-
-            progress.Report("설치된 게임에서 컷신 원본 22개를 확인하고 있습니다.");
-            ExtractOriginals(app, temp, cutscenes, cancel);
-            cancel.ThrowIfCancellationRequested();
-            string ffmpeg = String.IsNullOrWhiteSpace(ffmpegPath) ? DownloadFfmpeg(temp, progress, cancel) : Path.GetFullPath(ffmpegPath);
-            if (!File.Exists(ffmpeg))
-                throw new FileNotFoundException("선택한 FFmpeg 실행 파일을 찾을 수 없습니다.", ffmpeg);
-
-            string render = Directory.CreateDirectory(Path.Combine(temp, "render")).FullName;
-            string fontDir = Directory.CreateDirectory(Path.Combine(render, "fonts")).FullName;
-            File.Copy(Path.Combine(language, "engine", "fonts", "truetype", "korean.ttf"), Path.Combine(fontDir, "korean.ttf"));
-            for (int i = 0; i < cutscenes.Length; i++)
+            if (includeSubtitles)
             {
+                var cutscenes = Directory.GetFiles(Path.Combine(temp, "subtitles"), "*.srt", SearchOption.AllDirectories)
+                    .Select(subtitle => new Cutscene
+                    {
+                        World = new FileInfo(subtitle).Directory.Name,
+                        Stem = Path.GetFileNameWithoutExtension(subtitle),
+                        Subtitle = subtitle
+                    })
+                    .OrderBy(scene => scene.World, StringComparer.Ordinal)
+                    .ThenBy(scene => scene.Stem, StringComparer.OrdinalIgnoreCase)
+                    .ToArray();
+                if (cutscenes.Length != SubtitleCount)
+                    throw new InvalidDataException("설치 프로그램의 자막 파일 수가 올바르지 않습니다.");
+
+                progress.Report("설치된 게임에서 컷신 원본 22개를 확인하고 있습니다.");
+                ExtractOriginals(app, temp, cutscenes, cancel);
                 cancel.ThrowIfCancellationRequested();
-                Cutscene scene = cutscenes[i];
-                progress.Report(String.Format("컷신 자막 처리 {0}/{1}  ·  {2}  {3}", i + 1, cutscenes.Length, scene.World.ToUpperInvariant(), scene.Stem));
-                string outputDir = Directory.CreateDirectory(Path.Combine(language, "worlds", scene.World, "videos", "Cutscenes")).FullName;
-                string output = Path.Combine(outputDir, scene.Stem + ".ogv");
-                File.Copy(scene.Subtitle, Path.Combine(render, "subtitle.srt"), true);
-                Render(ffmpeg, render, scene, output, cancel);
+                string ffmpeg = String.IsNullOrWhiteSpace(ffmpegPath) ? DownloadFfmpeg(temp, progress, cancel) : Path.GetFullPath(ffmpegPath);
+                if (!File.Exists(ffmpeg))
+                    throw new FileNotFoundException("선택한 FFmpeg 실행 파일을 찾을 수 없습니다.", ffmpeg);
+
+                string render = Directory.CreateDirectory(Path.Combine(temp, "render")).FullName;
+                string fontDir = Directory.CreateDirectory(Path.Combine(render, "fonts")).FullName;
+                File.Copy(Path.Combine(language, "engine", "fonts", "truetype", "korean.ttf"), Path.Combine(fontDir, "korean.ttf"));
+                for (int i = 0; i < cutscenes.Length; i++)
+                {
+                    cancel.ThrowIfCancellationRequested();
+                    Cutscene scene = cutscenes[i];
+                    progress.Report(String.Format("컷신 자막 처리 {0}/{1}  ·  {2}  {3}", i + 1, cutscenes.Length, scene.World.ToUpperInvariant(), scene.Stem));
+                    string outputDir = Directory.CreateDirectory(Path.Combine(language, "worlds", scene.World, "videos", "Cutscenes")).FullName;
+                    string output = Path.Combine(outputDir, scene.Stem + ".ogv");
+                    File.Copy(scene.Subtitle, Path.Combine(render, "subtitle.srt"), true);
+                    Render(ffmpeg, render, scene, output, cancel);
+                }
+            }
+            else
+            {
+                // Preserve previously rendered cutscenes in the profile when updating text/font only
+                string existingWorlds = Path.Combine(profile, "languages", "ko", "worlds");
+                if (Directory.Exists(existingWorlds))
+                    CopyDirectory(existingWorlds, Path.Combine(language, "worlds"));
             }
             cancel.ThrowIfCancellationRequested();
-            progress.Report("검토 프로필과 바로가기를 설치하고 있습니다.");
+            progress.Report("한국어 패치와 바로가기를 설치하고 있습니다.");
             Commit(root, app, profile, language);
             return Path.Combine(root, ShortcutName);
         }

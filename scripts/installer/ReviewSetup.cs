@@ -8,9 +8,9 @@ using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-[assembly: AssemblyTitle("OpenYAMM 한국어 검토판 설치")]
-[assembly: AssemblyDescription("OpenYAMM 3.10용 한국어 대사 및 컷신 자막 설치")]
-[assembly: AssemblyFileVersion("3.10.1.0")]
+[assembly: AssemblyTitle("OpenYAMM 한국어 패치 설치")]
+[assembly: AssemblyDescription("OpenYAMM 3.10용 한국어 대사·폰트 및 선택적 컷신 자막 설치")]
+[assembly: AssemblyFileVersion("3.10.2.0")]
 
 internal static class ReviewSetup
 {
@@ -27,23 +27,26 @@ internal static class ReviewSetup
 
     private static int InstallFromCommandLine(string[] args)
     {
-        if (args.Length < 2 || args[0] != "--install" || args.Length % 2 != 0)
+        if (args.Length < 2 || args[0] != "--install")
             return 2;
         string ffmpeg = null;
         string log = null;
-        for (int i = 2; i < args.Length; i += 2)
+        bool includeSubtitles = true;
+        for (int i = 2; i < args.Length; i++)
         {
-            if (args[i] == "--ffmpeg")
-                ffmpeg = args[i + 1];
-            else if (args[i] == "--log")
-                log = args[i + 1];
+            if (args[i] == "--no-subtitles")
+                includeSubtitles = false;
+            else if (args[i] == "--ffmpeg" && i + 1 < args.Length)
+                ffmpeg = args[++i];
+            else if (args[i] == "--log" && i + 1 < args.Length)
+                log = args[++i];
             else
                 return 2;
         }
         var progress = new InstallLog(log);
         try
         {
-            string shortcut = ReviewInstall.Install(args[1], ffmpeg, progress, CancellationToken.None);
+            string shortcut = ReviewInstall.Install(args[1], ffmpeg, includeSubtitles, progress, CancellationToken.None);
             progress.Report("설치 완료 " + shortcut);
             return 0;
         }
@@ -75,6 +78,13 @@ internal sealed class SetupForm : Form
 {
     private readonly TextBox root = new TextBox { Dock = DockStyle.Fill };
     private readonly Button browse = new Button { Text = "찾아보기", AutoSize = true };
+    private readonly CheckBox includeSubtitles = new CheckBox
+    {
+        Text = "MM6~MM9 컷신 영상 한국어 자막 자동 합성 포함 (22개 영상)",
+        Checked = true,
+        AutoSize = true,
+        Margin = new Padding(3, 10, 3, 2)
+    };
     private readonly Button chooseFfmpeg = new Button { Text = "기존 FFmpeg 선택", AutoSize = true };
     private readonly Button install = new Button { Text = "설치", AutoSize = true };
     private readonly Button close = new Button { Text = "닫기", AutoSize = true };
@@ -86,10 +96,10 @@ internal sealed class SetupForm : Form
 
     internal SetupForm()
     {
-        Text = "OpenYAMM 3.10 한국어 검토판";
+        Text = "OpenYAMM 3.10 한국어 패치 설치";
         StartPosition = FormStartPosition.CenterScreen;
-        MinimumSize = new Size(660, 330);
-        ClientSize = new Size(660, 295);
+        MinimumSize = new Size(680, 370);
+        ClientSize = new Size(680, 340);
         Font = new Font("맑은 고딕", 10);
         AutoScaleMode = AutoScaleMode.Font;
 
@@ -98,11 +108,11 @@ internal sealed class SetupForm : Form
             Dock = DockStyle.Fill,
             Padding = new Padding(22),
             ColumnCount = 2,
-            RowCount = 8
+            RowCount = 9
         };
         content.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
         content.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-        for (int i = 0; i < 5; i++)
+        for (int i = 0; i < 6; i++)
             content.RowStyles.Add(new RowStyle(SizeType.AutoSize));
         content.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
         content.RowStyles.Add(new RowStyle(SizeType.AutoSize));
@@ -111,7 +121,7 @@ internal sealed class SetupForm : Form
 
         AddWide(content, new Label
         {
-            Text = "한국어 대사와 MM6~MM9 컷신 자막 22개를 설치합니다.",
+            Text = "OpenYAMM 3.10 한국어 번역·나눔명조 폰트 및 컷신 자막을 설치합니다.",
             Font = new Font(Font, FontStyle.Bold),
             AutoSize = true,
             Margin = new Padding(3, 0, 3, 12)
@@ -119,16 +129,17 @@ internal sealed class SetupForm : Form
         AddWide(content, new Label { Text = "OpenYAMM 3.10 설치 폴더", AutoSize = true }, 1);
         content.Controls.Add(root, 0, 2);
         content.Controls.Add(browse, 1, 2);
+        AddWide(content, includeSubtitles, 3);
         var encoder = new Label
         {
-            Text = "자막 처리 도구를 약 120 MB 내려받습니다.",
+            Text = "로컬 원본 영상에 자막을 입힙니다 (FFmpeg 약 120 MB 자동 다운로드).",
             AutoSize = true,
-            Margin = new Padding(3, 8, 3, 5)
+            Margin = new Padding(22, 2, 3, 6)
         };
-        content.Controls.Add(encoder, 0, 3);
-        content.Controls.Add(chooseFfmpeg, 1, 3);
-        AddWide(content, activity, 4);
-        AddWide(content, status, 5);
+        content.Controls.Add(encoder, 0, 4);
+        content.Controls.Add(chooseFfmpeg, 1, 4);
+        AddWide(content, activity, 5);
+        AddWide(content, status, 6);
         var actions = new FlowLayoutPanel
         {
             Dock = DockStyle.Fill,
@@ -138,9 +149,20 @@ internal sealed class SetupForm : Form
         };
         actions.Controls.Add(close);
         actions.Controls.Add(install);
-        AddWide(content, actions, 7);
+        AddWide(content, actions, 8);
         root.Text = FindDefaultRoot();
-        status.Text = "설치 폴더에 한국어 검토판 바로가기를 만듭니다.";
+        status.Text = "설치 폴더에 OpenYAMM 한국어판 바로가기를 만듭니다.";
+
+        includeSubtitles.CheckedChanged += delegate
+        {
+            chooseFfmpeg.Enabled = includeSubtitles.Checked;
+            if (!includeSubtitles.Checked)
+                encoder.Text = "컷신 자막 합성을 건너뛰고 게임 텍스트·폰트만 빠르게 설치합니다.";
+            else
+                encoder.Text = String.IsNullOrEmpty(ffmpeg)
+                    ? "로컬 원본 영상에 자막을 입힙니다 (FFmpeg 약 120 MB 자동 다운로드)."
+                    : "선택한 FFmpeg를 사용합니다.";
+        };
 
         browse.Click += delegate
         {
@@ -195,18 +217,19 @@ internal sealed class SetupForm : Form
             return;
         }
 
-        root.Enabled = browse.Enabled = chooseFfmpeg.Enabled = install.Enabled = false;
+        root.Enabled = browse.Enabled = includeSubtitles.Enabled = chooseFfmpeg.Enabled = install.Enabled = false;
         close.Text = "취소";
         activity.Style = ProgressBarStyle.Marquee;
         activity.Visible = true;
         cancellation = new CancellationTokenSource();
+        bool withSubtitles = includeSubtitles.Checked;
         try
         {
             var progress = new Progress<string>(message => status.Text = message);
             CancellationToken token = cancellation.Token;
-            shortcut = await Task.Run(() => ReviewInstall.Install(installRoot, ffmpeg, progress, token));
-            status.Text = "설치가 완료되었습니다. 아래 버튼이나 설치 폴더의 한국어 검토판 바로가기로 실행할 수 있습니다.";
-            install.Text = "검토판 실행";
+            shortcut = await Task.Run(() => ReviewInstall.Install(installRoot, ffmpeg, withSubtitles, progress, token));
+            status.Text = "설치가 완료되었습니다. 아래 버튼이나 설치 폴더의 OpenYAMM 한국어판 바로가기로 실행할 수 있습니다.";
+            install.Text = "한국어판 실행";
         }
         catch (OperationCanceledException)
         {
@@ -223,7 +246,8 @@ internal sealed class SetupForm : Form
             cancellation = null;
             activity.Visible = false;
             close.Text = "닫기";
-            root.Enabled = browse.Enabled = chooseFfmpeg.Enabled = shortcut == null;
+            root.Enabled = browse.Enabled = includeSubtitles.Enabled = shortcut == null;
+            chooseFfmpeg.Enabled = (shortcut == null) && includeSubtitles.Checked;
             install.Enabled = true;
         }
     }

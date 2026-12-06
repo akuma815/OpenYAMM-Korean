@@ -123,14 +123,16 @@
   - `languages/ko/worlds/mm9/videos/Cutscenes/` 및 `E:\OpenYAMM\languages\ko\worlds\mm9\videos\Cutscenes/` 배포 완료 (`MM9Intro.ogv`, `MM9Shipwreck.ogv`, `MM9LoseGame.ogv`).
   - **MM6·MM7·MM8·MM9 대사 있는 컷신 총 22개 100% 완료!**
 
-### 3.5 GitHub 전용 한글 패치 저장소(방식 A) 구성 완료
+### 3.5 GitHub 전용 한글 패치 저장소(방식 A) 및 EXE 인스톨러 구성 완료
 
+- `Title.png`: 레포지토리 메인 배너 이미지로 `README.md` 최상단 게시.
 - `.gitignore`: 대용량 바이너리(`tools/ffmpeg/`, `dist/`, `sources/`, `.ogv`/`.mp3`, 중간 배치 JSON) 제외, 핵심 `.po`·폰트·`.srt`·스크립트만 경량 추적.
 - `CREDITS.md` & `languages/ko/engine/fonts/truetype/nanummyeongjo_ofl.txt`: 기반 번역(`munument1/MightAndMagic678-OpenYAMM-KR`) 출처 및 나눔명조 SIL OFL 1.1 전문 동봉.
+- `scripts/installer/ReviewSetup.cs` & `ReviewInstall.cs` & `scripts/build_review_setup.ps1`:
+  - 플레이어용 단일 GUI 설치 파일 `OpenYAMM-KR-Setup-<ver>.exe`(약 3.48 MB) 빌드.
+  - 설치 화면에서 **MM6~MM9 컷신 영상 한국어 자막 자동 합성 포함 여부**를 체크박스로 선택 가능 (체크 해제 시 텍스트·폰트만 2초 설치, 기존 합성 컷신 보존; CLI `--no-subtitles` 지원).
 - `scripts/sync_upstream.ps1`: `pjasicek/openyamm` 최신/특정 태그 `.pot` 7종을 내려받아 기존 번역을 100% 유지하면서 신규/변경 문자열만 증분 병합.
-- `scripts/build_release.ps1`: 토큰·문자셋 갱신 후 `dist/OpenYAMM-KR-Core-<ver>.zip`(약 3.44 MB — 텍스트 7종 + 폰트 + 22개 컷신 `.srt` + `Apply-CutsceneSubtitles.bat/.ps1` 포함) + `SHA256SUMS.txt` 생성 검증 완료.
-- `scripts/Apply-CutsceneSubtitles.ps1` & `Apply-CutsceneSubtitles.bat`: 배포 용량 절감(189 MB → 21 KB)을 위해 플레이어 PC의 `assets\packs\` 원본 컷신에 22개 `.srt` 자막을 로컬에서 자동 합성하는 원클릭 도구 (`ffmpeg` 미설치 시 휴대용 자동 다운로드·정리).
-- `.github/workflows/validate.yml` & `.github/workflows/release.yml`: 푸시/PR 자동 검증 및 `v*` 태그 푸시 시 Core 패치 ZIP 자동 Release 게시.
+- `.github/workflows/validate.yml` & `.github/workflows/release.yml`: 푸시/PR 자동 검증 및 `v*` 태그 푸시 시 `OpenYAMM-KR-Setup-<tag>.exe` + `SHA256SUMS.txt` 자동 Release 게시.
 
 ### 3.5 검토용 Windows 설치 프로그램
 

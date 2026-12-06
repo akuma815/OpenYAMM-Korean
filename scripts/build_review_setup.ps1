@@ -1,5 +1,6 @@
 [CmdletBinding()]
 param(
+    [string]$Version = 'v3.10-kr.1',
     [string]$OutputPath
 )
 
@@ -7,14 +8,17 @@ $ErrorActionPreference = 'Stop'
 $workspace = Split-Path -Parent $PSScriptRoot
 $installer = Join-Path $PSScriptRoot 'installer'
 if (-not $OutputPath) {
-    $OutputPath = Join-Path $workspace 'dist/OpenYAMM-3.10-Korean-Review-Setup.exe'
+    $OutputPath = Join-Path $workspace "dist/OpenYAMM-KR-Setup-$Version.exe"
 }
 $OutputPath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputPath)
 if ([IO.Path]::GetExtension($OutputPath) -ne '.exe') {
     throw 'OutputPath must end with .exe.'
 }
 $lang = Join-Path $workspace 'languages/ko'
-$subtitles = Join-Path $workspace 'work/subtitles/srt_raw'
+$subtitles = Join-Path $lang 'subtitles'
+if (-not (Test-Path -LiteralPath $subtitles)) {
+    $subtitles = Join-Path $workspace 'work/subtitles/srt_raw'
+}
 $font = Join-Path $lang 'engine/fonts/truetype/korean.ttf'
 if ((Get-FileHash -LiteralPath $font).Hash -ne '7ED9E8653A8ED04285D51DC343FFEA6EB3D9C73AFC27383EA8929EE4FFD03205') {
     throw 'The Korean font differs from the verified Nanum Myeongjo release. Check the font and its license before updating this hash.'
@@ -88,7 +92,10 @@ try {
     }
     New-Item -ItemType Directory -Path (Split-Path -Parent $OutputPath) -Force | Out-Null
     Copy-Item -LiteralPath $binary -Destination $OutputPath -Force
-    Get-FileHash -LiteralPath $OutputPath -Algorithm SHA256
+    $hash = (Get-FileHash -LiteralPath $OutputPath -Algorithm SHA256).Hash.ToLowerInvariant()
+    $sumFile = Join-Path (Split-Path -Parent $OutputPath) 'SHA256SUMS.txt'
+    [System.IO.File]::WriteAllText($sumFile, "$hash  $(Split-Path -Leaf $OutputPath)`n", (New-Object System.Text.UTF8Encoding($false)))
+    Write-Host ("Built {0} ({1:F2} MB) SHA256={2}" -f (Split-Path -Leaf $OutputPath), ((Get-Item $OutputPath).Length / 1MB), $hash)
 } finally {
     $resolved = [IO.Path]::GetFullPath((Get-Item -LiteralPath $stage).FullName)
     if ($resolved -eq $stage -and [IO.Path]::GetDirectoryName($resolved) -eq $temp.TrimEnd('\', '/')) {
