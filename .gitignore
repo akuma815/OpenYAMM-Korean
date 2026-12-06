@@ -1,6 +1,7 @@
 # Large binaries & external tools (never commit to Git)
 tools/ffmpeg/
 dist/
+screenshots/
 
 # Source & rendered cutscene videos (distributed via GitHub Releases, not Git)
 work/subtitles/ogv_src/
