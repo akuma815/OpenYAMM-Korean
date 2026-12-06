@@ -16,7 +16,7 @@
   - **World of Xeen · Hesper** (`xeen.po`, `hesper.po`)
   - M&M 공식 세계관 용어 통일 및 NPC 대사(인사말·소문·본문 대화) **정중한 판타지 존댓말체** 1차 윤문
 - **나눔명조 한글 폰트 적용** (`NanumMyeongjo-Regular.ttf`, SIL OFL 1.1, `glyph_scale: 0.80` 행간 최적화)
-- **MM6~MM9 컷신 영상 한국어 자막 22개 자동 합성 지원 (선택 옵션)**
+- **MM6–MM9 컷신 영상 한국어 자막 22개 자동 합성 지원 (선택 옵션)**
   - MM6(3) · MM7(10) · MM8(6) · MM9(3) — 원본 오디오 기준 누락 대사 보완 완료
   - 190 MB 대용량 영상 다운로드 없이 로컬 원본 컷신에 자막을 직접 입혀 설치
 
@@ -27,8 +27,8 @@
    *(Windows SmartScreen 경고가 뜨면 `추가 정보` → `실행`을 클릭하세요.)*
 2. **OpenYAMM 설치 폴더**(`OpenYAMM.exe`와 `app` 폴더가 있는 경로)를 확인하거나 `찾아보기`로 선택합니다.
 3. **컷신 자막 합성 옵션**을 선택합니다:
-   - **체크 (기본값)**: MM6~MM9 컷신 22개에 한국어 자막을 로컬에서 자동 합성합니다. *(최초 1회 약 3~5분 소요, FFmpeg 미설치 시 약 120 MB 휴대용 도구를 자동 다운로드 후 임시 파일 정리)*
-   - **체크 해제**: 컷신 합성을 건너뛰고 텍스트·폰트만 2초 만에 설치합니다. *(이미 합성된 컷신이 있으면 보존)*
+   - **체크 (기본값)**: MM6–MM9 컷신 22개에 한국어 자막을 로컬에서 자동 합성합니다. (최초 1회 약 3–5분 소요, FFmpeg 미설치 시 약 120 MB 휴대용 도구를 자동 다운로드 후 임시 파일 정리)
+   - **체크 해제**: 컷신 합성을 건너뛰고 텍스트·폰트만 2초 만에 설치합니다. (이미 합성된 컷신이 있으면 보존)
 4. **`설치`**를 누르면 `<OpenYAMM>\languages\ko\`에 직접 설치되고 `settings.ini`에 `language=ko`가 자동 반영됩니다.
 5. 평소처럼 **`OpenYAMM.exe`**를 실행해 한국어로 플레이하시면 됩니다!
 
@@ -39,5 +39,5 @@
 - 영어로 되돌리려면 게임 내 **설정 → 인터페이스 → 언어**에서 `영어`를 선택하고 재시작하세요.
 
 ### 크레딧 & 라이선스
-- 기반 번역 및 MM6~8 자막 원본: [`munument1/MightAndMagic678-OpenYAMM-KR`](https://github.com/munument1/MightAndMagic678-OpenYAMM-KR)
+- 기반 번역 및 MM6–MM8 자막 원본: [`munument1/MightAndMagic678-OpenYAMM-KR`](https://github.com/munument1/MightAndMagic678-OpenYAMM-KR)
 - 한글 폰트: 나눔명조 (Naver Corp., SIL Open Font License 1.1)
