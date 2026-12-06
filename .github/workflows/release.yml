@@ -40,6 +40,7 @@ jobs:
         with:
           tag_name: ${{ steps.meta.outputs.version }}
           name: OpenYAMM Korean Patch ${{ steps.meta.outputs.version }}
+          body_path: .github/RELEASE_BODY.md
           generate_release_notes: true
           files: |
             dist/OpenYAMM-KR-Setup-*.exe
