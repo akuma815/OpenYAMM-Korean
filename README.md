@@ -5,9 +5,10 @@
 
 ## 설치 방법 (플레이어용)
 
-1. [Releases](../../releases)에서 최신 **`OpenYAMM-KR-Core-v*.zip`** 파일을 다운로드합니다.
+1. [Releases](../../releases)에서 최신 **`OpenYAMM-KR-Core-v*.zip`** 파일(약 3.4 MB)을 다운로드합니다.
 2. OpenYAMM 설치 폴더(`OpenYAMM.exe`와 `settings.ini`가 있는 경로)에 압축을 풀어 `languages\ko\` 폴더가 위치하도록 합니다.
-3. *(선택)* MM6·MM7·MM8·MM9 한국어 자막 컷신을 보려면 **`OpenYAMM-KR-Cutscenes-*.zip`**도 같은 폴더에 덮어씌워 압축 해제합니다. (최초 1회만 설치하면 이후 OpenYAMM 버전이 올라가도 유지됩니다.)
+3. *(선택 — MM6~MM9 컷신 한국어 자막)* OpenYAMM 설치 폴더에 풀린 **`Apply-CutsceneSubtitles.bat`**을 더블클릭합니다.
+   - 별도의 190 MB 영상 다운로드 없이, PC에 이미 설치된 `assets\packs\` 원본 컷신에 동봉된 22개 한국어 `.srt` 자막을 나눔명조 폰트로 로컬에서 자동 합성합니다. (시스템에 `ffmpeg`가 없으면 임시 폴더에 휴대용 `ffmpeg`를 자동 다운로드 후 작업 완료 시 정리합니다.)
 4. `settings.ini`의 `[gameplay]` 섹션에 아래 줄을 추가하고 게임을 실행합니다. (또는 게임 내 `Settings → Interface → Language`에서 `한국어` 선택 후 재시작)
    ```ini
    [gameplay]

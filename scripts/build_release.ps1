@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Validates all Korean .po files, rebuilds korean.charset.txt, and packages release ZIPs under dist/.
     - OpenYAMM-KR-Core-<Version>.zip      (text + font + descriptors + license, ~6 MB)
@@ -28,6 +28,15 @@ New-Item -ItemType Directory -Force -Path "$stageCore\languages\ko\text", "$stag
 Copy-Item (Join-Path $WorkspaceRoot "languages\ko\language.yml") "$stageCore\languages\ko\language.yml" -Force
 Copy-Item (Join-Path $WorkspaceRoot "languages\ko\text\*.po") "$stageCore\languages\ko\text\" -Force
 Copy-Item (Join-Path $WorkspaceRoot "languages\ko\engine\fonts\truetype\*") "$stageCore\languages\ko\engine\fonts\truetype\" -Force
+if (Test-Path (Join-Path $WorkspaceRoot "languages\ko\subtitles")) {
+    Copy-Item (Join-Path $WorkspaceRoot "languages\ko\subtitles") "$stageCore\languages\ko\subtitles" -Recurse -Force
+}
+if (Test-Path (Join-Path $WorkspaceRoot "scripts\Apply-CutsceneSubtitles.ps1")) {
+    Copy-Item (Join-Path $WorkspaceRoot "scripts\Apply-CutsceneSubtitles.ps1") "$stageCore\languages\ko\Apply-CutsceneSubtitles.ps1" -Force
+}
+if (Test-Path (Join-Path $WorkspaceRoot "scripts\Apply-CutsceneSubtitles.bat")) {
+    Copy-Item (Join-Path $WorkspaceRoot "scripts\Apply-CutsceneSubtitles.bat") "$stageCore\Apply-CutsceneSubtitles.bat" -Force
+}
 if (Test-Path (Join-Path $WorkspaceRoot "CREDITS.md")) {
     Copy-Item (Join-Path $WorkspaceRoot "CREDITS.md") "$stageCore\CREDITS.md" -Force
 }
@@ -40,7 +49,10 @@ OpenYAMM Korean Patch ($Version)
    so that 'languages\ko\' sits next to OpenYAMM.exe.
 2. Open 'settings.ini' and add 'language=ko' under the [gameplay] section
    (or select Korean in Settings -> Interface -> Language and restart).
-3. Optional: Extract OpenYAMM-KR-Cutscenes-*.zip into the same folder for Korean-subtitled MM6-MM9 cutscenes.
+3. Optional (Korean Cutscene Subtitles for MM6-MM9):
+   Double-click 'Apply-CutsceneSubtitles.bat' in your OpenYAMM folder.
+   It locally extracts your installed cutscene videos and burns the bundled Korean SRT subtitles
+   using NanumMyeongjo—no 190 MB video download required!
 "@
 [System.IO.File]::WriteAllText("$stageCore\INSTALL_KR.txt", $installTxt, (New-Object System.Text.UTF8Encoding($false)))
 
