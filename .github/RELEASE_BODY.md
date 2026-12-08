@@ -1,4 +1,4 @@
-## OpenYAMM 3.10 한국어 패치
+## OpenYAMM 3.11 한국어 패치
 
 [OpenYAMM](https://github.com/pjasicek/openyamm) 공식 다국어 언어 팩(`.po` + UTF-8 TrueType 폰트) 규격으로 제작된 **Windows용 원클릭 한국어 패치 설치 파일**입니다.  
 게임 실행 파일(`OpenYAMM.exe`)을 개조하지 않으므로 공식 업데이터와 충돌 없이 기존 세이브·설정을 그대로 유지하며 사용할 수 있습니다.
@@ -9,9 +9,14 @@
 
 ---
 
+### v3.11-kr.1 변경 사항
+- **OpenYAMM 3.11 신규 문자열 121건 번역 추가** (신규 종족 리자드포크, 게임패드 지원 및 버튼 배치, 살펴보기 키, MAW `37601b87` 동기화, 주술사/주문 강타/집중 시전/제어 주문, MM6·Hesper 추가 문구)
+- 업스트림 3.11에서 [Issue #84](https://github.com/pjasicek/openyamm/issues/84)의 MM8 모험가 여관 소개문 추출이 반영됨에 따라, 별도 `engine-roster.po`를 공식 `engine.po`로 통합
+- 한글 문자셋(`korean.charset.txt`) 1,912자 재생성
+
 ### 주요 포함 내용
-- **전 월드 텍스트 미번역 0건 (총 35,006건 커버리지 100%)**
-  - 공용 엔진 / UI / 설정 / MAW / MMMerge (`engine.po`, `engine-roster.po`)
+- **전 월드 텍스트 미번역 0건 (총 35,161건 커버리지 100%)**
+  - 공용 엔진 / UI / 설정 / MAW / MMMerge (`engine.po`)
   - **Might and Magic VI · VII · VIII · IX** (`mm6.po`, `mm7.po`, `mm8.po`, `mm9.po`)
   - **World of Xeen · Hesper** (`xeen.po`, `hesper.po`)
   - M&M 공식 세계관 용어 통일 및 NPC 대사(인사말·소문·본문 대화) **정중한 판타지 존댓말체** 1차 윤문
@@ -35,7 +40,7 @@
 ---
 
 ### 알려진 사항
-- 공식 OpenYAMM 3.10 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (**공식 업스트림에 개선 제보 완료**)
+- 공식 OpenYAMM 3.11 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (**공식 업스트림 [Issue #84](https://github.com/pjasicek/openyamm/issues/84)에 개선 제보 완료**)
 - 영어로 되돌리려면 게임 내 **설정 → 인터페이스 → 언어**에서 `영어`를 선택하고 재시작하세요.
 
 ### 크레딧 & 라이선스

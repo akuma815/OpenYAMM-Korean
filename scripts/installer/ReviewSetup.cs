@@ -9,8 +9,8 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 
 [assembly: AssemblyTitle("OpenYAMM 한국어 패치 설치")]
-[assembly: AssemblyDescription("OpenYAMM 3.10용 한국어 대사·폰트 및 선택적 컷신 자막 설치")]
-[assembly: AssemblyFileVersion("3.10.2.0")]
+[assembly: AssemblyDescription("OpenYAMM 3.11용 한국어 대사·폰트 및 선택적 컷신 자막 설치")]
+[assembly: AssemblyFileVersion("3.11.1.0")]
 
 internal static class ReviewSetup
 {
@@ -96,7 +96,7 @@ internal sealed class SetupForm : Form
 
     internal SetupForm()
     {
-        Text = "OpenYAMM 3.10 한국어 패치 설치";
+        Text = "OpenYAMM 3.11 한국어 패치 설치";
         StartPosition = FormStartPosition.CenterScreen;
         MinimumSize = new Size(680, 370);
         ClientSize = new Size(680, 340);
@@ -121,12 +121,12 @@ internal sealed class SetupForm : Form
 
         AddWide(content, new Label
         {
-            Text = "OpenYAMM 3.10 한국어 번역·나눔명조 폰트 및 컷신 자막을 설치합니다.",
+            Text = "OpenYAMM 3.11 한국어 번역·나눔명조 폰트 및 컷신 자막을 설치합니다.",
             Font = new Font(Font, FontStyle.Bold),
             AutoSize = true,
             Margin = new Padding(3, 0, 3, 12)
         }, 0);
-        AddWide(content, new Label { Text = "OpenYAMM 3.10 설치 폴더", AutoSize = true }, 1);
+        AddWide(content, new Label { Text = "OpenYAMM 3.11 설치 폴더", AutoSize = true }, 1);
         content.Controls.Add(root, 0, 2);
         content.Controls.Add(browse, 1, 2);
         AddWide(content, includeSubtitles, 3);

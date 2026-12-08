@@ -1459,6 +1459,14 @@ msgid ""
 "The surface of the obelisk is blood warm to the touch.  A message swims into view as you remove your hand:                                                                                                                                                            hd_scawehSfdewee"
 msgstr "오벨리스크 표면은 피처럼 따뜻합니다. 손을 떼자 글자가 떠오릅니다: hd_scawehSfdewee"
 
+#: assets_dev/worlds/mm6/events/maps/outb2.lua:854
+msgid "+10 Magic permanent"
+msgstr "마법 저항이 영구적으로 10 증가합니다."
+
+#: assets_dev/worlds/mm6/events/maps/outb2.lua:859
+msgid "+3 Magic permanent"
+msgstr "마법 저항이 영구적으로 3 증가합니다."
+
 #: assets_dev/worlds/mm6/events/maps/outb2_1.lua:3
 msgid "Blackshire guard hostility fixup"
 msgstr "블랙샤이어 경비병 적대 상태 보정"

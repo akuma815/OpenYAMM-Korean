@@ -13,7 +13,7 @@ using System.Web.Script.Serialization;
 
 internal static class ReviewInstall
 {
-    internal const string Version = "3.10";
+    internal const string Version = "3.11";
     internal const int SubtitleCount = 22;
     private const string PayloadName = "OpenYAMM.KoreanReview.Payload.zip";
     private const string FfmpegUrl =

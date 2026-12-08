@@ -23288,7 +23288,7 @@ msgstr "미미한 능력의 분수"
 #: assets_dev/worlds/xeen/events/maps/xeen_dd09.lua:102 assets_dev/worlds/xeen/events/maps/xeen_xd01.lua:215 assets_dev/worlds/xeen/events/maps/xeen_xd01.lua:217
 #: assets_dev/worlds/xeen/events/maps/xeen_xd04.lua:477 assets_dev/worlds/xeen/events/maps/xeen_xd04.lua:479 assets_dev/worlds/xeen/events/maps/xeen_xd04.lua:482
 #: assets_dev/worlds/xeen/events/maps/xeen_xd04.lua:484 assets_dev/worlds/xeen/events/maps/xeen_xd06.lua:116 assets_dev/worlds/xeen/events/maps/xeen_xd06.lua:118
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:317 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:320 assets_dev/worlds/xeen/events/maps/xeen_xd12.lua:262
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:319 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:322 assets_dev/worlds/xeen/events/maps/xeen_xd12.lua:262
 #: assets_dev/worlds/xeen/events/maps/xeen_xd12.lua:264 assets_dev/worlds/xeen/events/maps/xeen_xd12.lua:282 assets_dev/worlds/xeen/events/maps/xeen_xd12.lua:284
 msgid "Cabinet"
 msgstr "장식장"
@@ -31801,6 +31801,7 @@ msgid "You lift the bar and slip out at the foot of the castle rise."
 msgstr "빗장을 들고 성의 언덕 아래로 빠져나갑니다."
 
 #: assets_dev/worlds/xeen/data_tables/house_data.txt:338 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:282 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:284
+#: assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:326 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:328
 msgid "The Princess's Parlour"
 msgstr "공주의 응접실"
 
@@ -31839,7 +31840,8 @@ msgstr ""
 msgid "Book of Languages"
 msgstr "언어의 책"
 
-#: assets_dev/worlds/xeen/data_tables/house_data.txt:337 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:43 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:45
+#: assets_dev/worlds/xeen/data_tables/house_data.txt:337 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:321 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:323
+#: assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:43 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:45
 msgid "Master Builder's Office"
 msgstr "건축 책임자의 사무실"
 
@@ -31860,7 +31862,8 @@ msgstr "성문"
 msgid "You step out onto the castle rise."
 msgstr "성이 서 있는 언덕으로 나옵니다."
 
-#: assets_dev/worlds/xeen/data_tables/house_data.txt:336 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:10 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:8
+#: assets_dev/worlds/xeen/data_tables/house_data.txt:336 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:10 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:316
+#: assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:318 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:8
 msgid "Royal Advisor's Study"
 msgstr "왕실 고문관의 서재"
 
@@ -31975,11 +31978,11 @@ msgid "The plaque reads: Manacles."
 msgstr "명판에 ‘족쇄’라고 적혀 있습니다."
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd08.lua:24 assets_dev/worlds/xeen/events/maps/xeen_xd08.lua:30 assets_dev/worlds/xeen/events/maps/xeen_xd08.lua:33
-#: assets_dev/worlds/xeen/events/maps/xeen_xd08.lua:39 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:225 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:234
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:237 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:246 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:259
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:268 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:271 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:280
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:293 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:302 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:305
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:314
+#: assets_dev/worlds/xeen/events/maps/xeen_xd08.lua:39 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:227 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:236
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:239 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:248 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:261
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:270 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:273 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:282
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:295 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:304 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:307
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:316
 msgid "Call the cage"
 msgstr "승강기 부르기"
 
@@ -32419,22 +32422,25 @@ msgid ""
 msgstr ""
 "문이 얼어붙어 열리지 않습니다. 위틀에서 문턱까지 푸른 얼음이 덮여 경첩도 보이지 않습니다. 차가운 증기 배관이 시약 창고 쪽에서 벽을 따라 문틀까지 이어집니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:135 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:141 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:157
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:163 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:179 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:185
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:135 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:141 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:158
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:164 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:181 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:187
 msgid "Lift gate"
 msgstr "승강기 문"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:137 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:159 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:181
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:137 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:160 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:183
 msgid ""
 "The lift gate is bolted. The lever beside it on the wall works the bolt."
 msgstr "승강기 문에 빗장이 걸려 있습니다. 옆 벽의 레버로 빗장을 움직일 수 있습니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:144 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:154 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:166
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:176 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:188 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:198
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:144 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:155 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:167
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:178 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:190 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:200
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:368 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:379 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:382
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:393
 msgid "Gate lever"
 msgstr "문 레버"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:146 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:168 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:190
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:146 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:169 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:192
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:370 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:384
 msgid "The lever is down and the gate stands open."
 msgstr "레버가 내려가 있고 문은 열려 있습니다."
 
@@ -32444,7 +32450,7 @@ msgid ""
 msgstr ""
 "고위 마법의 탑. 환영의 동굴에서 구한 마법이 깃든 열쇠가 돌아가고 뒤에서 숨을 참는 듯한 소리를 내며 문이 다시 닫힙니다. 아르테무스는 다르조그의 탑을 여는 해골 열쇠가 이 탑을 지은 대마법사의 꼭대기 층 서재에 있다고 분명하게 말했습니다. 꼭대기까지 각 층을 따라 실험실 여섯 곳이 있으며, 거기 있는 사람들은 당신을 환영하지 않을 것입니다. 계단은 동쪽과 서쪽을 번갈아 오릅니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:153 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:175 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:197
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:154 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:177 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:199
 msgid ""
 "The bolt shoots back and the brass gate rises. Beyond it the cage will answer you now."
 msgstr "빗장이 뒤로 빠지며 황동 문이 올라갑니다. 이제 너머의 승강기를 조작할 수 있습니다."
@@ -32453,11 +32459,11 @@ msgstr "빗장이 뒤로 빠지며 황동 문이 올라갑니다. 이제 너머�
 msgid "The Art of Magic"
 msgstr "마법의 기술"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:201 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:207
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:203 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:209
 msgid "Librarian's door"
 msgstr "사서의 문"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:203
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:205
 msgid ""
 "The door is locked. Its keyhole is cut in the shape of an open book: the Librarian's Key, which the Head Sorceress keeps about her in the magic lab."
 msgstr ""
@@ -32469,60 +32475,60 @@ msgid ""
 msgstr ""
 "마법의 기술. ‘모든 주문은 문이며 문마다 자물쇠가 있다. 초보는 자물쇠를 억지로 열고, 달인은 열쇠의 모양을 익힌다. 불은 먹이를 원하고, 물은 그릇을 원하며, 공기는 원하는 곳으로 흘러가고, 대지는 꼼짝도 하지 않는다. 각각 무엇을 원하는지 알면 개가 제 이름을 듣고 오듯 네 손에 들어오리라.’ 나머지는 대마법사가 여백에 쓴 메모입니다. 글씨가 너무 작아 읽을 수 없습니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:215 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:222 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:249
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:256 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:283 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:290
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:217 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:224 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:251
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:258 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:285 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:292
 msgid "Brass cage"
 msgstr "황동 승강기"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:217 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:239
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:219 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:241
 msgid ""
 "The brass cage will not move. Its gate on the first floor is still bolted, and the cage answers only to an open gate."
 msgstr "황동 승강기가 꼼짝하지 않습니다. 1층 문에 아직 빗장이 걸려 있고 문을 열어야 승강기가 움직입니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:221 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:255 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:289
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:223 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:257 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:291
 msgid "The cage creaks on its chains and moves."
 msgstr "승강기가 사슬에 매달린 채 삐걱대며 움직입니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:227
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:229
 msgid ""
 "The cage hangs at the first floor above and will not come down while its gate up there is bolted."
 msgstr "위쪽 1층에 승강기가 매달려 있습니다. 그 층의 문에 빗장이 걸려 있는 동안에는 내려오지 않습니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:233 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:245 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:267
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:279 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:301 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:313
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:235 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:247 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:269
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:281 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:303 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:315
 msgid "Chains rattle in the shaft and the cage moves."
 msgstr "수직 통로에서 사슬이 덜컹대고 승강기가 움직입니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:251 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:273
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:253 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:275
 msgid ""
 "The brass cage will not move. Its gate on the second floor is still bolted, and the cage answers only to an open gate."
 msgstr "황동 승강기가 꼼짝하지 않습니다. 2층 문에 아직 빗장이 걸려 있고 문을 열어야 승강기가 움직입니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:261
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:263
 msgid ""
 "The cage hangs at the second floor above and will not come down while its gate up there is bolted."
 msgstr "위쪽 2층에 승강기가 매달려 있습니다. 그 층의 문에 빗장이 걸려 있는 동안에는 내려오지 않습니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:285 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:307
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:287 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:309
 msgid ""
 "The brass cage will not move. Its gate on the top floor is still bolted, and the cage answers only to an open gate."
 msgstr "황동 승강기가 꼼짝하지 않습니다. 꼭대기 층 문에 아직 빗장이 걸려 있고 문을 열어야 승강기가 움직입니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:295
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:297
 msgid ""
 "The cage hangs at the top floor above and will not come down while its gate up there is bolted."
 msgstr "꼭대기 층에 승강기가 매달려 있습니다. 그 층의 문에 빗장이 걸려 있는 동안에는 내려오지 않습니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:319
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:321
 msgid "MYSTERIES OF LIGHT, says the brass plate on the cabinet's door."
 msgstr "장식장 문에 붙은 황동 명판에 ‘빛의 신비’라고 적혀 있습니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:323 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:325 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:333
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:336
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:325 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:327 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:335
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:338
 msgid "Pandorian Box"
 msgstr "판도리아의 상자"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:335
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:337
 msgid "The box is empty."
 msgstr "상자는 비어 있습니다."
 
@@ -32530,15 +32536,15 @@ msgstr "상자는 비어 있습니다."
 msgid "Cold Brew"
 msgstr "냉기의 물약"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:353 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:363
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:355 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:365
 msgid "Steam valve"
 msgstr "증기 밸브"
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:355
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:357
 msgid "The valve is open as far as it goes; steam hisses in the pipes."
 msgstr "밸브가 끝까지 열려 있고 배관에서 증기가 쉿쉿 소리를 냅니다."
 
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:362
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:364
 msgid ""
 "You heave the steam valve round. The pipes knock and hiss along the walls, and from the garden beyond the still comes the crack and drip of thawing ice: the frozen door of the west stair stands open."
 msgstr ""
@@ -32547,6 +32553,11 @@ msgstr ""
 #: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:37
 msgid "You have drunk the Cold Brew already. It does nothing more for you."
 msgstr "이미 냉기의 물약을 마셨습니다. 더는 효과가 없습니다."
+
+#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:378 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:392
+msgid ""
+"The bolt shoots back and the brass gate rises. The way out of the lift core is open."
+msgstr "빗장이 뒤로 빠지며 황동 문이 올라갑니다. 승강기 구역을 빠져나갈 길이 열렸습니다."
 
 #: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:42
 msgid ""
@@ -34489,10 +34500,6 @@ msgstr ""
 #: assets_dev/worlds/xeen/world.yml:7
 msgid "World of Xeen"
 msgstr "진의 세계"
-
-#: assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:378 assets_dev/worlds/xeen/events/maps/xeen_xd11.lua:392
-msgid "The bolt shoots back and the brass gate rises. The way out of the lift core is open."
-msgstr "빗장이 뒤로 빠지며 황동 문이 올라갑니다. 승강기 구역을 빠져나갈 길이 열렸습니다."
 
 #: assets_dev/worlds/xeen/events/maps/xeen_d1.lua:646 assets_dev/worlds/xeen/events/maps/xeen_d1.lua:683 assets_dev/worlds/xeen/events/maps/xeen_d4.lua:356 assets_dev/worlds/xeen/events/maps/xeen_d5.lua:71 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:292 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:342 assets_dev/worlds/xeen/events/maps/xeen_dd04.lua:200 assets_dev/worlds/xeen/events/maps/xeen_dd05.lua:481 assets_dev/worlds/xeen/events/maps/xeen_dd09.lua:619 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:613 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:622 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:150 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:159 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:168 assets_dev/worlds/xeen/events/maps/xeen_dd25.lua:104 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:392 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:404 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:416 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:428 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:697 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:704 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:711 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:799 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:809 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:982 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:583 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:598 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:862 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:397 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:490 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:635 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:669 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:385 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:395 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:415 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:473 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:496 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:563 assets_dev/worlds/xeen/events/maps/xeen_x6.lua:97 assets_dev/worlds/xeen/events/maps/xeen_x7.lua:54 assets_dev/worlds/xeen/events/maps/xeen_x7.lua:341 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:298 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:307 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:316 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:312 assets_dev/worlds/xeen/events/maps/xeen_xd14.lua:144 assets_dev/worlds/xeen/events/maps/xeen_xd21.lua:243 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:190 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:199 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:208 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:217 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:226 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:235
 msgid "Food by the fire (+1), and a ring in the ashes."

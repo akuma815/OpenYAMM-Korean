@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [string]$Version = 'v3.10-kr.1',
+    [string]$Version = 'v3.11-kr.1',
     [string]$OutputPath
 )
 
@@ -26,8 +26,8 @@ if ((Get-FileHash -LiteralPath $font).Hash -ne '7ED9E8653A8ED04285D51DC343FFEA6E
 $po = @(Get-ChildItem -LiteralPath (Join-Path $lang 'text') -Filter '*.po' -File)
 $srt = @(Get-ChildItem -LiteralPath $subtitles -Filter '*.srt' -File -Recurse)
 $expected = @{ mm6 = 3; mm7 = 10; mm8 = 6; mm9 = 3 }
-if ($po.Count -ne 8 -or $srt.Count -ne 22) {
-    throw "Expected 8 PO files and 22 SRT files. Found $($po.Count) PO files and $($srt.Count) SRT files."
+if ($po.Count -ne 7 -or $srt.Count -ne 22) {
+    throw "Expected 7 PO files and 22 SRT files. Found $($po.Count) PO files and $($srt.Count) SRT files."
 }
 foreach ($group in ($srt | Group-Object { $_.Directory.Name })) {
     if ($expected[$group.Name] -ne $group.Count) {

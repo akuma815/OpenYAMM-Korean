@@ -142,6 +142,12 @@
 - 별도 테스트 폴더에서 자동 다운로드 설치, 기존 FFmpeg를 사용한 재설치, 다른 게임 버전 거부, 설치 실패 복구를 확인했습니다. 기존 설정·세이브·추가 언어와 공식 실행 파일이 보존됐습니다. 22개 OGV의 비디오·오디오 코덱, 해상도와 기존 자막본 대비 재생 길이를 검증했습니다. 일반 경로와 한글 경로 모두 한국어 번역 35,041개, 4개 월드 영상 오버레이, OpenGL 3.3 초기화를 확인했습니다.
 - 설치 프로그램 검증에 사용한 `E:\oyamm review 검수 34fc8d`와 `E:\oyamm-review-verify-34fc8d`, 이전 소문 검증에 사용한 `E:\OpenYAMM\openyamm-mm6-news-check-*`는 실제 설치 및 패치판 바로가기와 독립된 테스트 폴더입니다. 설치 프로그램 테스트 폴더의 `assets`는 실제 게임 데이터에 연결된 디렉터리 접합점입니다.
 - 재빌드는 [build_review_setup.ps1](scripts/build_review_setup.ps1), 설치 안내는 [검토판 README](scripts/installer/README.md)를 사용합니다. 산출물은 3,640,832바이트이며 디지털 서명은 없습니다. SHA-256은 `DA5805F6DE32358DD075A7FFD3E38FF342BC86AFD1C5AFE1F5E70087EF22DAD3`입니다.
+- **2026-12-06 공식 배포 및 허브 페이지 연동 완료**:
+  - GitHub 릴리즈 `v3.10-kr.1` (`https://github.com/akuma815/OpenYAMM-Korean/releases/tag/v3.10-kr.1`): 원클릭 설치 파일 `OpenYAMM-KR-Setup-v3.10-kr.1.exe` 및 `SHA256SUMS.txt` 게시 완료.
+  - 기존 통합 배포 사이트 **akuma815 — 우리들의 작은 게임방** (`https://akuma815.github.io/`)에 26번째 게임으로 등록 및 배포 완료 (`https://akuma815.github.io/games/OpenYAMM-Korean/`). 별도로 만들었던 저장소 내 `docs/` 페이지는 폐기함.
+- **2026-12-08 OpenYAMM 3.11 (`v3.11-kr.1`) 동기화 및 배포**:
+  - 업스트림 `v3.11` `.pot` 7종 동기화 및 신규 121건(게임패드, MAW `37601b87` 주술사/주문 강타/집중 시전/CC, 리자드포크, Inspect 키, MM6/Hesper 추가 문구) 번역 완료(토큰 검증 0오류, 총 35,161건 100%, 문자셋 1,912자).
+  - 업스트림 3.11 커밋 `93f6fb9`(Issue #84)로 MM8 `roster.txt` 소개문이 공식 추출됨에 따라 `engine-roster.po`를 `engine.po`로 통합하고 제거함. Issue #84의 캐릭터/로스터 이름 영문 출력 및 `menu_language_names.ttf` 한글 글리프 건은 미해결(`open`).
 
 ---
 
