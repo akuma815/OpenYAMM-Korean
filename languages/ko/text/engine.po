@@ -87237,7 +87237,7 @@ msgstr "지도 음악"
 #: assets_dev/engine/ui/gameplay/settings_audio.yml:682 assets_dev/engine/ui/menu/settings_catalog.yml:699
 msgid ""
 "Original plays a map's song once on entering it (MM6-MM8) or repeats it (MM9). From the next song."
-msgstr "원본 방식은 지도 입장 시 배경 음악을 한 번 재생(MM6-MM8)하거나 반복 재생(MM9)합니다. 다음 곡부터 적용됩니다."
+msgstr "원본은 입장 시 한 번(MM6-MM8) 또는 반복(MM9) 재생합니다. 다음 곡부터 적용됩니다."
 
 #: assets_dev/engine/ui/gameplay/settings_audio.yml:718 assets_dev/engine/ui/menu/settings_catalog.yml:703
 msgid "Footsteps"
@@ -87292,7 +87292,7 @@ msgstr "A/B 버튼 전환"
 #: assets_dev/engine/ui/gameplay/settings_controls.yml:1228 assets_dev/engine/ui/menu/settings_catalog.yml:845
 msgid ""
 "Trades the A and B buttons, for a pad that prints them the other way round. The button names follow."
-msgstr "A와 B 버튼의 배치가 반대로 인쇄된 게임패드를 위해 두 버튼의 기능을 맞바꿉니다. 버튼 표시 이름도 함께 바뀝니다."
+msgstr "A/B 버튼 배치가 반대인 게임패드용으로 기능을 맞바꿉니다. 표시 이름도 함께 바뀝니다."
 
 #: assets_dev/engine/ui/gameplay/settings_controls.yml:1257 assets_dev/engine/ui/menu/settings_catalog.yml:850
 msgid "Rumble"
@@ -87367,7 +87367,7 @@ msgstr "숫자 키"
 msgid ""
 "Number keys on the inventory page and in shops and chests; Shift with a number does the other. A party of one opens bags."
 msgstr ""
-"인벤토리, 상점, 상자 화면에서의 숫자 키 동작입니다. Shift와 함께 누르면 반대 동작을 수행합니다. 1인 파티에서는 가방을 엽니다."
+"인벤토리·상점·상자의 숫자 키 동작입니다. Shift로 반대로 동작하며, 1인 파티는 가방을 엽니다."
 
 #: assets_dev/engine/ui/gameplay/settings_controls.yml:903 assets_dev/engine/ui/menu/settings_catalog.yml:783
 msgid ""
@@ -87421,7 +87421,7 @@ msgstr "들고 다니지 않을 전리품을 골드로 자동 전환합니다. �
 #: assets_dev/engine/ui/gameplay/settings_gameplay.yml:1016 assets_dev/engine/ui/menu/settings_catalog.yml:105
 msgid ""
 "Drops and chests in Enroth, Antagarich and Jadame can hold Might and Magic IX's weapons, armour and jewellery."
-msgstr "엔로스, 안타가리치, 자담의 전리품과 상자에서도 마이트 앤 매직 IX의 무기, 방어구, 장신구가 출현합니다."
+msgstr "엔로스, 안타개릭, 제이덤의 전리품과 상자에서도 마이트 앤 매직 IX의 무기, 방어구, 장신구가 출현합니다."
 
 #: assets_dev/engine/ui/gameplay/settings_gameplay.yml:1045 assets_dev/engine/ui/menu/settings_catalog.yml:109
 msgid "Party pouches"
@@ -87516,7 +87516,7 @@ msgstr "빠른 공격 반복"
 #: assets_dev/engine/ui/gameplay/settings_gameplay.yml:742 assets_dev/engine/ui/menu/settings_catalog.yml:58
 msgid ""
 "A held Attack or Quick Cast key repeats at once; off, a short tap acts for one character, as in the originals."
-msgstr "공격 또는 빠른 시전 키를 누르고 있으면 즉시 반복됩니다. 끄면 원작처럼 짧게 누를 때마다 캐릭터 한 명씩 행동합니다."
+msgstr "공격·빠른 시전 키를 누르고 있으면 반복됩니다. 끄면 원작처럼 누를 때마다 한 명씩 행동합니다."
 
 #: assets_dev/engine/ui/gameplay/settings_gameplay.yml:771 assets_dev/engine/ui/menu/settings_catalog.yml:62
 msgid "Party formation everywhere"
@@ -87609,7 +87609,7 @@ msgstr "지도 스타일"
 msgid ""
 "Where a world has painted maps (MM9), show them, or the line map drawn as you explore where the place has one."
 msgstr ""
-"채색 지도가 있는 월드(MM9)에서는 채색 지도를 표시하고, 탐험하며 그려지는 선 지도가 있는 곳에서는 선 지도를 표시합니다."
+"채색 지도가 있는 월드(MM9)는 채색 지도를, 선 지도가 있는 월드는 선 지도를 표시합니다."
 
 #: assets_dev/engine/ui/gameplay/settings_interface.yml:1317 assets_dev/engine/ui/menu/settings_catalog.yml:270
 msgid "Indoor map arrow"
@@ -87680,7 +87680,7 @@ msgstr "제작 가능 능력치"
 #: assets_dev/engine/ui/gameplay/settings_interface.yml:1670 assets_dev/engine/ui/menu/settings_catalog.yml:327
 msgid ""
 "An item's description shows in grey what crafting would add to it next, and its bonus power (rulesets with crafting, such as MAW)."
-msgstr "아이템 설명에 다음 제작으로 추가될 능력치와 보너스 위력을 회색으로 표시합니다(MAW 등 제작이 있는 규칙 세트)."
+msgstr "아이템 설명에 다음 제작 능력치와 보너스 위력을 회색으로 표시합니다(MAW 등 제작 규칙)."
 
 #: assets_dev/engine/ui/gameplay/settings_interface.yml:1707 assets_dev/engine/ui/menu/settings_catalog.yml:332
 msgid "Sparkle on all loot"
@@ -87690,7 +87690,7 @@ msgstr "모든 전리품 반짝임"
 msgid ""
 "Every item on the ground glints faintly white, so small finds show in tall grass. Valuable items keep their colours."
 msgstr ""
-"땅에 떨어진 모든 아이템이 은은한 흰색으로 반짝여 풀숲의 작은 아이템도 잘 보입니다. 귀중한 아이템은 고유 색상을 유지합니다."
+"바닥의 아이템이 은은한 흰색으로 반짝여 작은 물건도 잘 보입니다. 귀중품은 고유 색을 유지합니다."
 
 #: assets_dev/engine/ui/gameplay/settings_interface.yml:1754 assets_dev/engine/ui/menu/settings_catalog.yml:338
 msgid "Shops as lists"
@@ -87699,7 +87699,7 @@ msgstr "상점 목록 보기"
 #: assets_dev/engine/ui/gameplay/settings_interface.yml:1771 assets_dev/engine/ui/menu/settings_catalog.yml:340
 msgid ""
 "The shops of the older games sell from Might and Magic IX's list, one row per kind of item with tabs, instead of the shelves."
-msgstr "이전 작품의 상점에서 진열대 대신 탭과 아이템 종류별 한 줄로 구성된 마이트 앤 매직 IX의 목록 형식으로 판매합니다."
+msgstr "이전 작품 상점도 진열대 대신 탭과 종류별 목록으로 구성된 MM9 방식으로 판매합니다."
 
 #: assets_dev/engine/ui/gameplay/settings_interface.yml:434 assets_dev/engine/ui/gameplay/settings_interface.yml:553 assets_dev/engine/ui/menu/settings_catalog.yml:149
 #: assets_dev/engine/ui/menu/settings_catalog.yml:150
