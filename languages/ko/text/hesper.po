@@ -1549,6 +1549,16 @@ msgstr "헤스퍼: 정화 완료."
 msgid "Hesper: infested."
 msgstr "헤스퍼: 오염됨."
 
+#: assets_dev/worlds/hesper/events/common/hesper_common.lua:412
+msgid ""
+"The second signal is clear now: a frozen moon, further out on the web."
+msgstr "이제 두 번째 신호가 뚜렷해졌습니다. 세계의 거미줄 더 너머에 있는 얼어붙은 위성입니다."
+
+#: assets_dev/worlds/hesper/events/common/hesper_common.lua:414
+msgid ""
+"A second signal answers on the web. It is too faint to follow while this hive lives."
+msgstr "세계의 거미줄 너머에서 두 번째 신호가 응답합니다. 이 하이브가 살아 있는 한 따라가기에는 너무 희미합니다."
+
 #: assets_dev/worlds/hesper/events/common/hesper_common.lua:618
 msgid "A Bile Bloat bursts"
 msgstr "담즙 팽창체가 터짐"

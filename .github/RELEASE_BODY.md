@@ -1,4 +1,4 @@
-## OpenYAMM 3.11 한국어 패치
+## OpenYAMM 3.13 한국어 패치
 
 [OpenYAMM](https://github.com/pjasicek/openyamm) 공식 다국어 언어 팩(`.po` + UTF-8 TrueType 폰트) 규격으로 제작된 **Windows용 원클릭 한국어 패치 설치 파일**입니다.  
 게임 실행 파일(`OpenYAMM.exe`)을 개조하지 않으므로 공식 업데이터와 충돌 없이 기존 세이브·설정을 그대로 유지하며 사용할 수 있습니다.
@@ -9,13 +9,15 @@
 
 ---
 
-### v3.11-kr.1 변경 사항
-- **OpenYAMM 3.11 신규 문자열 121건 번역 추가** (신규 종족 리자드포크, 게임패드 지원 및 버튼 배치, 살펴보기 키, MAW `37601b87` 동기화, 주술사/주문 강타/집중 시전/제어 주문, MM6·Hesper 추가 문구)
-- 업스트림 3.11에서 [Issue #84](https://github.com/pjasicek/openyamm/issues/84)의 MM8 모험가 여관 소개문 추출이 반영됨에 따라, 별도 `engine-roster.po`를 공식 `engine.po`로 통합
-- 한글 문자셋(`korean.charset.txt`) 1,912자 재생성
+### v3.13-kr.1 변경 사항
+- **OpenYAMM 3.12 · 3.13 신규 문자열 343건 번역 추가**
+  - `engine.po` (187건): 신규 10번째 마법 학파 **비전 마법(Arcane Magic)** 주문 11종·길드·교관·설명, 퀘스트 마커, HUD 크기·맵 음악 반복·시체 유지 설정, 게임패드 진동·퀵스펠·A/B 스왑, 상태 이상 팝업, 업데이터·MAW 크레딧, 음성 성격 태그
+  - `xeen.po` (153건): v3.13에서 번역 가능하도록 열린 Xeen 고유 유물·장비 이름 및 설명, 보상 문구, 거울 답변 등
+  - `mm7.po` (1건), `hesper.po` (2건) 추가 반영
+- 한글 문자셋(`korean.charset.txt`) 1,916자 재생성
 
 ### 주요 포함 내용
-- **전 월드 텍스트 미번역 0건 (총 35,161건 커버리지 100%)**
+- **전 월드 텍스트 미번역 0건 (총 35,504건 커버리지 100%)**
   - 공용 엔진 / UI / 설정 / MAW / MMMerge (`engine.po`)
   - **Might and Magic VI · VII · VIII · IX** (`mm6.po`, `mm7.po`, `mm8.po`, `mm9.po`)
   - **World of Xeen · Hesper** (`xeen.po`, `hesper.po`)
@@ -40,7 +42,7 @@
 ---
 
 ### 알려진 사항
-- 공식 OpenYAMM 3.11 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (**공식 업스트림 [Issue #84](https://github.com/pjasicek/openyamm/issues/84)에 개선 제보 완료**)
+- 공식 OpenYAMM 3.13 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (**공식 업스트림 [Issue #84](https://github.com/pjasicek/openyamm/issues/84)에 개선 제보 완료**)
 - 영어로 되돌리려면 게임 내 **설정 → 인터페이스 → 언어**에서 `영어`를 선택하고 재시작하세요.
 
 ### 크레딧 & 라이선스

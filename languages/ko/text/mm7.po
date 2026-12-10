@@ -7,11 +7,15 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: assets_dev/worlds/mm7/events/Global_mm7_mmmerge.lua:110
+#: assets_dev/worlds/mm7/events/Global_mm7_mmmerge.lua:114
 msgid "The hatchling eats the food."
 msgstr "새끼 용이 식량을 먹습니다."
 
-#: assets_dev/worlds/mm7/events/Global_mm7_mmmerge.lua:92
+#: assets_dev/worlds/mm7/events/Global_mm7_mmmerge.lua:75
+msgid "MMMerge Dragon Hatchling"
+msgstr "MMMerge 드래곤 해츨링"
+
+#: assets_dev/worlds/mm7/events/Global_mm7_mmmerge.lua:96
 msgid "The hatchling is hungry, but you need five food to feed it."
 msgstr "새끼 용이 배가 고프지만, 먹이를 주려면 식량이 5 필요합니다."
 
@@ -1297,13 +1301,13 @@ msgstr "구덩이의 회관에서 나갑니다."
 msgid "Enter the Pit"
 msgstr "구덩이에 들어갑니다."
 
-#: assets_dev/worlds/mm7/world.yml:17
+#: assets_dev/worlds/mm7/world.yml:21
 msgid ""
 "With the Oscillation Overthruster recovered, the Gate to the Ancients stands open. The war over the ancients' legacy is over, Harmondale stands proud among the kingdoms, and Antagarich looks to a brighter age."
 msgstr ""
 "진동 과추진기가 회수되면서 고대인의 관문이 열렸습니다. 고대인의 유산을 둘러싼 전쟁은 막을 내렸고, 하몬데일은 여러 왕국 사이에서 당당히 우뚝 섰으며, 안타개릭은 더욱 밝은 시대를 맞이하게 됩니다."
 
-#: assets_dev/worlds/mm7/world.yml:22
+#: assets_dev/worlds/mm7/world.yml:26
 msgid ""
 "With the Oscillation Overthruster recovered, the Heavenly Forge burns again in the depths of the Pit, and its ancient weapons answer to the Dark and to the lords of Harmondale who served it. Antagarich will not forget the new power rising in its midst."
 msgstr ""
