@@ -35334,3 +35334,517 @@ msgstr "모닥불 곁에서 식량을 얻고(+3), 잿더미에서 반지를 찾�
 #: assets_dev/worlds/xeen/events/maps/xeen_d1.lua:646 assets_dev/worlds/xeen/events/maps/xeen_d1.lua:683 assets_dev/worlds/xeen/events/maps/xeen_d4.lua:356 assets_dev/worlds/xeen/events/maps/xeen_d5.lua:71 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:292 assets_dev/worlds/xeen/events/maps/xeen_d6.lua:342 assets_dev/worlds/xeen/events/maps/xeen_dd04.lua:200 assets_dev/worlds/xeen/events/maps/xeen_dd05.lua:481 assets_dev/worlds/xeen/events/maps/xeen_dd09.lua:619 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:613 assets_dev/worlds/xeen/events/maps/xeen_dd13.lua:622 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:150 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:159 assets_dev/worlds/xeen/events/maps/xeen_dd24.lua:168 assets_dev/worlds/xeen/events/maps/xeen_dd25.lua:104 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:392 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:404 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:416 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:428 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:697 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:704 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:711 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:799 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:809 assets_dev/worlds/xeen/events/maps/xeen_x1.lua:982 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:583 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:598 assets_dev/worlds/xeen/events/maps/xeen_x2.lua:862 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:397 assets_dev/worlds/xeen/events/maps/xeen_x3.lua:490 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:635 assets_dev/worlds/xeen/events/maps/xeen_x4.lua:669 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:385 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:395 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:415 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:473 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:496 assets_dev/worlds/xeen/events/maps/xeen_x5.lua:563 assets_dev/worlds/xeen/events/maps/xeen_x6.lua:97 assets_dev/worlds/xeen/events/maps/xeen_x7.lua:54 assets_dev/worlds/xeen/events/maps/xeen_x7.lua:341 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:298 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:307 assets_dev/worlds/xeen/events/maps/xeen_xd05.lua:316 assets_dev/worlds/xeen/events/maps/xeen_xd07.lua:312 assets_dev/worlds/xeen/events/maps/xeen_xd14.lua:144 assets_dev/worlds/xeen/events/maps/xeen_xd21.lua:243 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:190 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:199 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:208 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:217 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:226 assets_dev/worlds/xeen/events/maps/xeen_xd27.lua:235
 msgid "You find food by the fire (+3)."
 msgstr "모닥불 곁에서 식량을 찾았습니다(+3)."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Sundering"
+msgstr "선더링"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"The Great Axe of the Clan King. Forged in the deepest workshops of the dwarven kingdoms, this enormous weapon is believed to have once belonged to the legendary Clan King. The ancient geometric inscriptions covering its fractured blade channel tremendous elemental forces through a magnificent amber crystal. Although its enchantments grant the wielder almost unimaginable physical strength, the weapon's immense weight makes even the simplest movements considerably more difficult. Dwarven legends claim that Sundering was capable of splitting mountains, though considerably fewer mountains would have needed splitting had its original owner simply learned to walk around them. (Effects: +60 Might, +5 Axe, 10-20 Earth damage, -35 Speed, -20 Accuracy)"
+msgstr ""
+"씨족 왕의 대도끼. 드워프 왕국의 가장 깊은 공방에서 벼려진 이 거대한 무기는 전설적인 씨족 왕이 소유했던 것으로 전해집니다. 금이 간 날을 뒤덮은 고대 기하학 문양은 웅장한 호박 수정을 통해 막강한 원소의 힘을 흘려보냅니다. 마법 부여가 사용자에게 상상하기 힘든 완력을 선사하지만, 무기 자체의 어마어마한 무게 탓에 가장 단순한 동작마저 훨씬 버거워집니다. 드워프 전설에 따르면 선더링은 산도 갈라 버릴 수 있었다고 하지만, 원래 주인이 그저 산을 돌아가는 법을 배웠더라면 갈라야 할 산도 훨씬 적었을 것입니다. (효과: 힘 +60, 도끼 +5, 대지 피해 10-20, 속도 -35, 적중률 -20)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Wyrmcleaver"
+msgstr "웜클리버"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Fang of the Ancient Wyrm. Fashioned from the enormous fang of an ancient dragon, this sinister weapon is reinforced with the bones and crimson scales of the very creature from which it was fashioned. The residual essence of the dragon grants its wielder tremendous strength and endurance, while an ancient enchantment makes the weapon particularly devastating against dragonkind. Unfortunately, the savage instincts bound within the weapon gradually diminish the intellectual faculties of its bearer and leave them unusually vulnerable to fire. The irony of a legendary dragonslayer's weapon offering little protection against dragonfire has not escaped the attention of its previous owners. (Effects: +50 Might, +25 Endurance, double damage against dragons, -30 Intellect, -30 Fire resistance)"
+msgstr ""
+"고대 웜의 송곳니. 고대 드래곤의 거대한 송곳니를 깎아 만든 이 불길한 무기는 그 드래곤의 뼈와 진홍빛 비늘로 보강되어 있습니다. 남아 있는 용의 정수가 사용자에게 막강한 힘과 체력을 부여하며, 고대 마법 부여 덕분에 용족에게 특히 치명적인 위력을 발휘합니다. 안타깝게도 무기에 깃든 야성적 본능은 사용자의 지성을 서서히 흐리게 만들고 화염에 유난히 취약하게 만듭니다. 전설적인 용 사냥꾼의 무기가 정작 용의 화염으로부터 주인을 지켜 주지 못한다는 아이러니는 이전 주인들도 익히 뼈저리게 깨달은 바입니다. (효과: 힘 +50, 체력 +25, 드래곤 상대 피해 2배, 지능 -30, 화염 저항 -30)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Axiom"
+msgstr "액시엄"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Corak's Blade. Believed to have once belonged to the Guardian Corak, this extraordinary greatsword was fashioned from an alloy whose composition remains a mystery to even the most accomplished weaponsmiths of Xeen. The intricate golden channels and brilliant blue crystals embedded within its blade form a complex arrangement of ancient mechanisms, granting the weapon remarkable precision and destructive power. Unlike conventional enchanted weapons, its unusual properties appear to follow a set of perfectly consistent principles rather than the unpredictable workings of magic. Several scholars have attempted to determine exactly how it functions, although none have managed to locate the instruction manual. (Effects: +25 Intellect, +30 Accuracy, +5 Sword, +5 Armsmaster, 10-20 Light (energy) damage, +30 Mind resistance)"
+msgstr ""
+"코락의 검. 수호자 코락이 한때 지녔던 것으로 전해지는 이 비범한 대검은 진의 가장 뛰어난 무기 장인조차 성분을 알 수 없는 합금으로 만들어졌습니다. 검신에 새겨진 정교한 황금 홈과 찬란한 푸른 수정은 고대 장치의 정밀한 배열을 이루어, 놀라운 명중률과 파괴력을 발휘합니다. 여느 마법 무기와 달리, 이 검의 기이한 성질은 변덕스러운 마법이 아니라 완벽하게 일관된 원리를 따르는 듯 보입니다. 여러 학자가 정확한 작동 원리를 밝히려 애썼지만, 사용 설명서를 찾아낸 이는 아무도 없었습니다. (효과: 지능 +25, 적중률 +30, 검 +5, 무기술 +5, 빛(에너지) 피해 10-20, 정신 저항 +30)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Blade of the Fire Sleeper. Forged within the deepest reaches of the Elemental Plane of Fire, this magnificent greatsword is believed to contain a fragment of the Fire Sleeper's primordial essence. Its enormous undulating blade is adorned with golden ornaments resembling twisting flames, while crimson crystals imprison an astonishing quantity of elemental energy. Although Inferno grants its wielder tremendous strength and protection against fire, its relentless enchantments gradually consume the bearer's vitality and leave them dangerously vulnerable to the opposing element of water. Its previous owners rarely complained about cold weather, although most developed a perfectly understandable aversion to swimming. (Effects: +40 Might, +5 Sword, 20-40 Fire damage, +50 Fire resistance, immunity to fear, -50 Water resistance, -25 Endurance)"
+msgstr ""
+"불의 잠자는 자의 검. 불의 원소계 가장 깊은 곳에서 벼려진 이 웅장한 대검에는 불의 잠자는 자의 태초 정수가 일부 담겨 있다고 전해집니다. 거대한 물결 모양 검신은 타오르는 불꽃을 닮은 황금 장식으로 꾸며져 있으며, 진홍빛 수정 안에는 경이로운 양의 원소 마력이 갇혀 있습니다. 인페르노는 사용자에게 막강한 힘과 화염 보호를 부여하지만, 거침없는 마법 부여가 사용자의 생명력을 서서히 갉아먹고 상극인 물 원소에 매우 취약하게 만듭니다. 이전 주인들은 추위를 불평하는 법이 없었지만, 대부분 수영에 대해 지극히 합당한 혐오감을 갖게 되었습니다. (효과: 힘 +40, 검 +5, 화염 피해 20-40, 화염 저항 +50, 공포 면역, 물 저항 -50, 체력 -25)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Tidebreaker"
+msgstr "타이드브레이커"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"The Blade of the Water Dragons. Inspired by the ancient power of the Water Dragons, this extraordinary glaive bears a crystalline blade resembling the crest of an enormous ocean wave. The golden dragon coiled around its shaft is said to channel elemental water through the weapon, granting its bearer tremendous strength and devastating offensive power. Those who wield Tidebreaker often describe hearing the distant roar of the ocean, even in the driest regions of Xeen. Whether the weapon is particularly effective against seasickness remains a subject of considerable debate. (Effects: +25 Might, +5 Spear, 10-20 Water damage, +40 Water resistance)"
+msgstr ""
+"물 드래곤의 칼날. 물 드래곤의 고대 힘에서 영감을 받아 만든 이 비범한 글레이브는 거대한 파도의 마루를 닮은 수정 검신을 지녔습니다. 자루를 휘감은 황금 용이 무기를 통해 물의 원소를 흘려보내 사용자에게 막강한 힘과 파괴적인 공격력을 선사한다고 전해집니다. 타이드브레이커를 다루는 이들은 진에서 가장 메마른 지역에서도 먼 바다의 포효가 들린다고 말하곤 합니다. 다만 이 무기가 뱃멀미에도 효과가 있는지에 대해서는 여전히 의견이 분분합니다. (효과: 힘 +25, 창 +5, 물 피해 10-20, 물 저항 +40)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Silverbough"
+msgstr "실버바우"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"The Glaive of Elvenkind. Believed to have been fashioned by the ancient elven craftsmen of Xeen, this elegant glaive combines a remarkably light silver blade with a shaft of enchanted whitewood. Living vines embrace its surface, drawing upon the restorative energies of nature to sustain both the weapon and its bearer. Its perfect balance allows experienced warriors to strike with extraordinary speed and precision. Remarkably, the leaves remain green throughout every season, regardless of how thoroughly their owner neglects to water them. (Effects: +25 Accuracy, +25 Speed, +5 Spear, +30 Earth resistance, regeneration)"
+msgstr ""
+"엘프 종족의 글레이브. 진의 고대 엘프 장인들이 만들었다고 전해지는 이 우아한 글레이브는 놀랄 만큼 가벼운 은빛 날과 마법이 깃든 백목 자루가 어우러져 있습니다. 살아 있는 덩굴이 표면을 감싸며 자연의 치유력을 끌어와 무기와 사용자를 함께 지탱해 줍니다. 완벽한 균형감 덕분에 숙련된 전사는 놀라운 속도와 정확도로 일격을 날릴 수 있습니다. 놀랍게도 주인이 물을 얼마나 주지 않고 방치하든 잎사귀는 사계절 내내 푸르게 유지됩니다. (효과: 적중률 +25, 속도 +25, 창 +5, 대지 저항 +30, 재생)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Destiny"
+msgstr "데스티니"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"The Blade of Prince Roland. Once belonging to Prince Roland, this magnificent katana is distinguished by its golden crane, ivory-white blade, and bindings of the finest indigo silk. Ancient enchantments woven into its intricate ornaments are said to guide the blade toward its intended destination, granting its bearer extraordinary precision and seemingly impossible fortune. Some believe that the weapon does not merely serve its wielder, but actively guides them toward the destiny for which they were chosen. Whether that destiny involves saving the world or becoming an exceptionally well-equipped corpse remains entirely up to the adventurer. (Effects: +25 Accuracy, +30 Luck, +5 Sword)"
+msgstr ""
+"롤랜드 왕자의 검. 한때 롤랜드 왕자가 소유했던 이 웅장한 카타나는 황금 학 장식, 상아빛 검신, 최고급 남빛 비단 손잡이 끈이 돋보입니다. 정교한 장식에 깃든 고대 마법이 칼날을 목표 지점으로 이끌어 사용자에게 비범한 명중률과 믿기 힘든 행운을 가져다준다고 전해집니다. 어떤 이들은 이 무기가 단순히 주인을 섬기는 것이 아니라, 주인이 선택받은 운명으로 직접 이끈다고 믿습니다. 그 운명이 세상을 구하는 것일지, 아니면 유난히 좋은 장비를 걸친 시신이 되는 것일지는 전적으로 모험가에게 달려 있습니다. (효과: 적중률 +25, 운 +30, 검 +5)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Sting of Sandcaster. Forged by the ancient weaponsmiths of Sandcaster, this sinister naginata embodies the deadly elegance of the giant scorpions inhabiting the surrounding deserts. Its bronze ornaments, crimson gemstones, and curved blade conceal powerful enchantments that infuse every strike with venom while protecting its bearer from poison. Unfortunately, prolonged exposure to its energies gradually weakens the wearer's constitution and resistance to water. Its original creator apparently believed that anything capable of surviving in the desert had little reason to learn how to swim. (Effects: +35 Accuracy, +25 Speed, +5 Spear, 15-25 Body (poison) damage, immunity to poison, -25 Endurance, -40 Water resistance)"
+msgstr ""
+"샌드캐스터의 독침. 샌드캐스터의 고대 무기 장인들이 벼려낸 이 불길한 나기나타는 인근 사막에 서식하는 거대 전갈의 치명적인 우아함을 담고 있습니다. 청동 장식과 진홍빛 보석, 휘어진 날에는 매 타격마다 독을 스며들게 하고 사용자를 독으로부터 보호하는 강력한 마법이 숨어 있습니다. 안타깝게도 그 기운에 오래 노출되면 사용자의 체력과 물 저항이 서서히 약해집니다. 원래 제작자는 사막에서 살아남을 수 있는 존재라면 수영 따위는 배울 필요가 없다고 여긴 듯합니다. (효과: 적중률 +35, 속도 +25, 창 +5, 육체(독) 피해 15-25, 독 면역, 체력 -25, 물 저항 -40)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Tranquility"
+msgstr "트랭퀼리티"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"The Silent Blade of Shangri-La. Created by a reclusive master of Shangri-La, this extraordinary naginata bears upon its ivory-colored blade a delicate depiction of mountains, ancient temples, and peaceful forests beneath a silent moon. Its enchantments sharpen the senses and protect the mind from fear and madness, allowing the wielder to remain remarkably composed even in the midst of battle. However, the spiritual energies contained within gradually diminish the physical strength and resilience of its bearer, favoring discipline and precision over brute force. Its creator spent a lifetime pursuing inner peace, although the possession of such an exceptionally sharp weapon suggests that he occasionally encountered difficulties along the way. (Effects: +40 Accuracy, +30 Speed, +5 Spear, +5 Meditation, +40 Mind and Spirit resistance, immunity to insanity and fear, -30 Might, -25 Body resistance)"
+msgstr ""
+"샹그릴라의 침묵의 검. 은둔하던 샹그릴라의 대가가 만든 이 비범한 나기나타의 상아빛 날에는 고요한 달빛 아래 산과 고대 사원, 평화로운 숲이 섬세하게 새겨져 있습니다. 마법 부여가 감각을 예리하게 가다듬고 공포와 광기로부터 정신을 지켜 주어, 사용자가 전투 한복판에서도 놀라울 만큼 침착함을 유지하게 합니다. 그러나 안에 담긴 영적인 기운은 무력보다 절제와 정교함을 중시하기 때문에 사용자의 완력과 육체 저항을 서서히 약화시킵니다. 제작자는 평생 내면의 평화를 추구했지만, 이토록 날카로운 무기를 지녔다는 사실만 보아도 그 여정이 순탄치만은 않았던 듯합니다. (효과: 적중률 +40, 속도 +30, 창 +5, 명상 +5, 정신·영혼 저항 +40, 광기·공포 면역, 힘 -30, 육체 저항 -25)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Darzog's Staff of Ruin. Once wielded by the sinister wizard Darzog, this formidable staff was created through experiments with the destructive forces of elemental magic. Its fractured crystalline core contains an enormous reserve of unstable magical energy, granting its bearer extraordinary command over storms and the very foundations of the earth. Unfortunately, the enchantments that sustain this power gradually undermine the physical constitution and fortune of their wielder. Darzog himself apparently considered the occasional catastrophe an acceptable part of magical research. (Effects: +35 Intellect, +50 spell points, Air and Earth Magic x1.5, regenerates spell points, -30 Endurance, -25 Luck, -30 Body resistance)"
+msgstr ""
+"다르조그의 파멸의 지팡이. 한때 사악한 마법사 다르조그가 휘둘렀던 이 무시무시한 지팡이는 파괴적인 원소 마법 실험의 산물입니다. 금이 간 수정 핵에는 불안정한 마력이 막대하게 담겨 있어, 사용자에게 폭풍과 대지의 근간을 다루는 비범한 지배력을 선사합니다. 안타깝게도 이 힘을 유지하는 마법은 사용자의 체력과 운을 서서히 갉아먹습니다. 다르조그 본인은 가끔 일어나는 대참사쯤은 마법 연구의 자연스러운 일부로 여겼던 듯합니다. (효과: 지능 +35, 마나 +50, 공기·대지 마법 x1.5, 마나 재생, 체력 -30, 운 -25, 육체 저항 -30)"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Sunforged Plate"
+msgstr "태양단조 판금 갑옷"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Crafted by the armorers of Sandcaster, this golden plate armor is traditionally worn by seasoned warriors and caravan guards crossing the deserts of Darkside. Its sun-shaped breastplate is a symbol of endurance, a quality particularly necessary when wearing this much metal under the desert sun."
+msgstr ""
+"샌드캐스터의 갑옷 장인들이 만든 이 황금 판금 갑옷은 다크사이드의 사막을 횡단하는 노련한 전사와 대상 호위병들이 전통적으로 착용합니다. 태양 모양의 흉갑은 인내의 상징이며, 사막의 태양 아래 이토록 많은 금속을 걸치고 다니려면 인내심이 꼭 필요하기도 합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Sunforged Helmet"
+msgstr "태양단조 투구"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"This golden helmet features a reinforced faceguard and layers of woven cloth to protect its wearer from the fierce sandstorms surrounding Sandcaster. The narrow eye openings are excellent for keeping out sand, though finding one's way through a crowded marketplace is another matter entirely."
+msgstr ""
+"이 황금 투구는 보강된 안면 보호대와 여러 겹의 직물을 갖추어 샌드캐스터 주변의 거센 모래폭풍으로부터 착용자를 지켜 줍니다. 좁은 시야 틈은 모래를 막는 데는 훌륭하지만, 북적이는 시장에서 길을 찾는 일은 전혀 별개의 문제입니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Sunforged Boots"
+msgstr "태양단조 장화"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Reinforced with golden plates and decorated with traditional desert patterns, these sturdy boots were designed for the long marches of Sandcaster's caravan guards. Their construction keeps most of the sand out, a remarkable achievement considering that the desert usually finds its way into everything else."
+msgstr ""
+"황금 판으로 보강하고 전통 사막 문양을 새긴 이 튼튼한 장화는 샌드캐스터 대상 호위병들의 장거리 행군을 위해 만들어졌습니다. 사막 모래가 온갖 틈새로 파고드는 것을 생각하면, 모래를 대부분 막아 주는 구조 자체가 놀라운 성과입니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Argent Vanguard Plate"
+msgstr "은빛 선봉대 판금 갑옷"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Forged from finely worked platinum and adorned with gold-trimmed emerald cloth, this magnificent plate armor was commissioned for the professional heavy infantry of Castleview. Its exceptional craftsmanship reflects the wealth of the city, although the cost of equipping an entire regiment nearly convinced the city officials that diplomacy was a better investment."
+msgstr ""
+"정교하게 세공한 백금으로 벼려내고 금테를 두른 에메랄드빛 천으로 장식한 이 웅장한 판금 갑옷은 캐슬뷰의 정예 중보병을 위해 제작되었습니다. 뛰어난 세공은 도시의 부를 보여 주지만, 연대 전체를 무장시키는 비용 때문에 시 관리들이 외교가 더 나은 투자라고 거의 확신할 뻔했습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Argent Vanguard Helmet"
+msgstr "은빛 선봉대 투구"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"This elegantly crafted platinum helmet bears the distinctive green and gold colors of Castleview's elite infantry. Its reinforced visor offers excellent protection in battle, while conveniently concealing the expression of a soldier who has just been ordered to charge."
+msgstr ""
+"우아하게 세공된 이 백금 투구에는 캐슬뷰 정예 보병을 상징하는 초록빛과 황금빛 색상이 담겨 있습니다. 보강된 바이저는 전투에서 뛰어난 보호력을 제공하는 동시에, 돌격 명령을 막 들은 병사의 표정을 편리하게 가려 줍니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Argent Vanguard Boots"
+msgstr "은빛 선봉대 장화"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Fashioned from overlapping platinum plates and lined with fine green fabric, these boots are designed to withstand the rigors of military service without sacrificing elegance. Castleview's officers insist that their soldiers keep them polished at all times, apparently believing that a sufficiently shiny army is a formidable weapon in itself."
+msgstr ""
+"겹쳐진 백금 판으로 만들고 고급 녹색 직물로 안감을 댄 이 장화는 품격을 잃지 않으면서도 군 복무의 혹독함을 견디도록 설계되었습니다. 캐슬뷰 장교들은 병사들에게 장화를 항상 반짝이게 닦아 두라고 엄명하는데, 충분히 눈부신 군대라면 그 자체로 강력한 무기가 된다고 믿는 모양입니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Crimson Warplate"
+msgstr "진홍빛 전쟁 갑옷"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Crafted in the workshop of Linus the Ruby Gemsmith, this formidable plate armor is fashioned from carefully shaped ruby plates held together by a reinforced metal framework. Favored by experienced warriors and wealthy mercenaries, it offers exceptional protection, provided its owner survives the initial shock of its purchase price."
+msgstr ""
+"루비 보석 장인 리누스의 공방에서 제작된 이 위엄 있는 판금 갑옷은 정교하게 다듬은 루비 판을 보강된 금속 틀로 고정해 만들었습니다. 숙련된 전사와 부유한 용병들이 애용하며, 구매 가격을 보고 받는 첫 충격만 버텨 낸다면 탁월한 방어력을 제공합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Crimson Helmet"
+msgstr "진홍빛 투구"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"This imposing helmet bears the distinctive geometric patterns of Linus the Ruby Gemsmith's craftsmanship, with polished rubies set into its reinforced frame. The gemstones are nearly as hard as the skulls of the warriors who insist on testing their durability in battle."
+msgstr ""
+"이 웅장한 투구는 루비 보석 장인 리누스 특유의 기하학 문양을 띠고 있으며, 보강된 틀에 연마한 루비가 박혀 있습니다. 이 보석들은 전투에서 내구도를 시험해 보겠다고 고집하는 전사들의 두개골만큼이나 단단합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Crimson Boots"
+msgstr "진홍빛 장화"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Reinforced with carefully fitted ruby plates, these heavy boots demonstrate the remarkable skill of Darkside's master gemsmiths. Their craftsmanship makes them equally suitable for marching into battle or attending a royal banquet, although the latter is considerably less likely to require expensive repairs."
+msgstr ""
+"정교하게 맞춘 루비 판으로 보강된 이 묵직한 장화는 다크사이드 최고의 보석 장인들의 솜씨를 보여 줍니다. 뛰어난 세공 덕분에 전장으로 행군할 때도, 왕실 연회에 참석할 때도 잘 어울리지만, 후자 쪽이 비싼 수리비가 들 가능성은 훨씬 적습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Verdant Sovereign Plate"
+msgstr "신록 군주 판금 갑옷"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"An exquisite creation of Simon the Emerald Gemsmith, this magnificent armor consists of finely sculpted emerald plates adorned with delicate golden foliage. Simon firmly believes that armor should be as beautiful as it is protective, a philosophy more readily appreciated by wealthy nobles than by the monsters they encounter."
+msgstr ""
+"에메랄드 보석 장인 사이먼의 걸작인 이 웅장한 갑옷은 정교하게 조각한 에메랄드 판에 섬세한 황금 잎사귀 장식을 더했습니다. 사이먼은 갑옷이 방어력만큼이나 아름다워야 한다고 굳게 믿는데, 이 철학은 그들이 마주치는 몬스터보다 부유한 귀족들에게 훨씬 더 높이 평가받습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Verdant Sovereign Helmet"
+msgstr "신록 군주 투구"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Masterfully fashioned from polished emerald and decorated with intricate golden engravings, this helmet exemplifies Simon's artistic approach to armorcraft. Its elegant contours lend its wearer an air of nobility, regardless of how questionable their ancestry or table manners might be."
+msgstr ""
+"연마한 에메랄드로 정교하게 빚어내고 섬세한 황금 각인을 새긴 이 투구는 갑옷 제작에 대한 사이먼의 예술적 접근을 잘 보여 줍니다. 우아한 윤곽 덕분에 착용자의 혈통이나 식사 예절이 아무리 의심스러워도 귀족다운 품격이 풍깁니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Verdant Sovereign Boots"
+msgstr "신록 군주 장화"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"These remarkable boots feature overlapping emerald plates shaped into graceful, leaf-like patterns and finished with fine golden embellishments. Simon reportedly spent more time perfecting their appearance than most adventurers spend cleaning their boots in an entire lifetime."
+msgstr ""
+"이 놀라운 장화는 우아한 나뭇잎 모양으로 깎은 에메랄드 판을 겹쳐 만들고 고급 황금 장식으로 마무리했습니다. 전해지는 바에 따르면 사이먼은 이 장화의 외형을 다듬는 데 대부분의 모험가가 평생 장화를 닦는 것보다 더 많은 시간을 들였다고 합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Celestial Aegis Plate"
+msgstr "천상 수호 판금 갑옷"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Crafted by Toby the Sapphire Gemsmith, this magnificent plate armor combines finely sculpted sapphires with gilded metalwork and intricate celestial motifs. Toby discovered a means of harnessing the gemstones' natural magical properties, though he remains considerably less successful at convincing his customers that the price is reasonable."
+msgstr ""
+"사파이어 보석 장인 토비가 만든 이 웅장한 판금 갑옷은 정교하게 조각한 사파이어에 도금 금속 세공과 섬세한 천체 문양을 결합했습니다. 토비는 보석 본연의 마법적 성질을 끌어내는 법을 찾아냈지만, 가격이 합리적이라고 고객을 설득하는 데는 훨씬 덜 성공적이었습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Celestial Aegis Helmet"
+msgstr "천상 수호 투구"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"This majestic helmet is fashioned from enchanted sapphire plates and crowned with elaborate golden ornaments resembling the rays of a distant star. Toby claims that its crystalline structure is capable of channeling celestial energies, although he makes no promises regarding the intelligence of the head contained within."
+msgstr ""
+"이 장엄한 투구는 마법이 깃든 사파이어 판으로 빚어내고 먼 별의 광채를 닮은 정교한 황금 장식으로 왕관처럼 꾸몄습니다. 토비는 이 수정 구조가 천상의 기운을 끌어모을 수 있다고 주장하지만, 그 안에 들어 있는 머리의 지능까지 보장하지는 않습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Celestial Aegis Boots"
+msgstr "천상 수호 장화"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Masterfully crafted from magically treated sapphires, these splendid boots reflect light in patterns reminiscent of the night sky. Despite their celestial appearance and remarkable craftsmanship, Toby reminds his customers that walking on clouds requires an entirely different kind of magic."
+msgstr ""
+"마법 처리를 거친 사파이어로 정교하게 만든 이 찬란한 장화는 밤하늘을 떠올리게 하는 무늬로 빛을 반사합니다. 천상 같은 외형과 뛰어난 세공에도 불구하고, 토비는 구름 위를 걷는 데는 전혀 다른 종류의 마법이 필요하다는 점을 고객들에게 늘 상기시킵니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Bardiche"
+msgstr "바디쉬"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"This heavy polearm consists of a broad, crescent-shaped iron blade mounted upon a reinforced wooden shaft. Its rather crude construction favors brute strength over elegance, making it a popular weapon among mercenaries and wandering barbarians. Despite its considerable weight, the bardiche remains surprisingly effective against armored opponents. It is also quite capable of chopping firewood, although the firewood rarely puts up much of a fight."
+msgstr ""
+"이 묵직한 장병기는 보강된 나무 자루에 넓고 초승달 모양인 철제 날을 장착한 무기입니다. 투박한 구조 덕분에 우아함보다는 순수한 위력에 치중하여 용병과 떠돌이 야만전사들 사이에서 인기가 높습니다. 상당한 무게에도 불구하고 바디쉬는 중갑을 입은 적에게 놀라울 만큼 효과적입니다. 장작을 패는 데도 꽤 쓸 만하지만, 장작은 좀처럼 저항하지 않습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Steel Bardiche"
+msgstr "강철 바디쉬"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Forged from carefully tempered steel, this superior bardiche features intricate engravings, reinforced fittings, and a finely crafted leather grip. Its improved balance allows experienced warriors to deliver powerful blows with greater precision. Weapons of this quality are frequently commissioned by veteran soldiers who have grown dissatisfied with ordinary iron weaponry. The decorative engravings are considerably easier to appreciate when the blade is not being swung in one's direction."
+msgstr ""
+"정성껏 담금질한 강철로 벼려낸 이 상급 바디쉬는 섬세한 각인, 보강된 금속 부품, 정교하게 감싼 가죽 손잡이를 갖추고 있습니다. 개선된 균형감 덕분에 숙련된 전사는 더 정확하게 강력한 일격을 날릴 수 있습니다. 이 정도 품질의 무기는 평범한 철제 무기에 만족하지 못한 베테랑 병사들이 자주 주문합니다. 장식 각인은 칼날이 자신을 향해 휘둘러지지 않을 때 감상하는 편이 훨씬 좋습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Elite Bardiche"
+msgstr "정예 바디쉬"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Crafted by the finest weaponsmiths of Rivercity, this elegant bardiche is distinguished by its turquoise leather bindings, golden ornaments, and intricate wave patterns adorning its polished steel blade. The golden fish depicted upon its surface symbolizes prosperity and the enduring importance of the Red River to the city's inhabitants. Traditionally carried by distinguished warriors of the river settlements, this weapon combines exceptional craftsmanship with remarkable striking power. Despite its impressive aquatic decorations, it is considerably better suited to fighting monsters than catching fish."
+msgstr ""
+"리버시티 최고의 무기 장인들이 만든 이 우아한 바디쉬는 청록빛 가죽 끈, 황금 장식, 그리고 연마된 강철 날을 수놓은 섬세한 물결 문양이 돋보입니다. 표면에 새겨진 황금 물고기는 번영과 도시 주민들에게 붉은 강이 지닌 변치 않는 중요성을 상징합니다. 강변 정착지의 뛰어난 전사들이 전통적으로 애용하는 이 무기는 탁월한 세공과 강력한 타격력을 겸비했습니다. 인상적인 물고기 장식에도 불구하고 낚시보다는 몬스터와 싸우는 데 훨씬 적합합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Royal Bardiche"
+msgstr "왕실 바디쉬"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Commissioned for the most distinguished warriors of Xeen's royal households, this magnificent bardiche represents the pinnacle of conventional polearm craftsmanship. Its royal blue enamel, golden heraldic ornaments, and sculpted lion distinguish it from lesser weapons. Despite its ceremonial appearance, the weapon possesses exceptional strength and balance, making it equally suitable for royal processions and desperate battles. Those wishing to borrow one from the royal armory are advised to obtain permission first."
+msgstr ""
+"진 왕가의 가장 뛰어난 전사들을 위해 제작된 이 웅장한 바디쉬는 전통 장병기 세공의 정점을 보여 줍니다. 왕실 청색 법랑, 황금 문장 장식, 조각된 사자가 평범한 무기와 격을 달리합니다. 의전용 같은 외형에도 불구하고 뛰어난 강도와 균형을 지녀 왕실 행진과 치열한 전투 모두에 어울립니다. 왕실 무기고에서 하나 빌려 가고 싶다면 먼저 허락을 구하는 편이 좋습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Flamberge"
+msgstr "플랑베르주"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Distinguished by its enormous, flame-shaped blade, this heavy two-handed sword is favored by warriors who prefer overwhelming force to subtle swordsmanship. Its simple iron fittings and leather-wrapped handle reflect a practical approach to weaponsmithing. Despite its unusual appearance, the weapon is remarkably effective when wielded by a sufficiently strong adventurer. Contrary to popular belief, its wavy blade is not the result of an unfortunate accident at the forge."
+msgstr ""
+"불꽃 모양의 거대한 검신이 특징인 이 묵직한 양손검은 섬세한 검술보다 압도적인 위력을 선호하는 전사들이 즐겨 씁니다. 소박한 철제 장식과 가죽을 감은 손잡이는 실용적인 무기 제작 방식을 보여 줍니다. 독특한 생김새에도 불구하고 힘이 충분한 모험가가 휘두르면 놀라운 위력을 발휘합니다. 흔한 오해와 달리, 물결 모양 검신은 대장간에서 일어난 불행한 사고의 결과가 아닙니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Steel Flamberge"
+msgstr "강철 플랑베르주"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Fashioned from carefully tempered steel, this refined flamberge features intricate silver engravings running along its distinctive undulating blade. Its ornate crossguard and reinforced leather grip provide superior balance without sacrificing the tremendous striking power associated with such weapons. Veteran knights and mercenaries frequently commission blades of this quality. The elaborate decorations are primarily intended to impress those fortunate enough to remain on the correct side of the sword."
+msgstr ""
+"정성껏 담금질한 강철로 만든 이 정제된 플랑베르주는 특유의 물결 모양 검신을 따라 섬세한 은빛 각인이 새겨져 있습니다. 화려한 코등이와 보강된 가죽 손잡이는 이 무기의 막강한 타격력을 해치지 않으면서도 뛰어난 균형을 제공합니다. 노련한 기사와 용병들이 이 정도 품질의 검을 자주 주문합니다. 정교한 장식은 주로 검의 안전한 쪽에 서 있을 운이 따르는 이들에게 감탄을 자아내기 위한 것입니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Elite Flamberge"
+msgstr "정예 플랑베르주"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Among the finest conventional greatswords produced by the weaponsmiths of Xeen, this magnificent flamberge is adorned with golden filigree, crimson leather bindings, and carefully polished rubies. Its remarkable craftsmanship allows the weapon to retain exceptional strength despite the intricate shape of its blade. Such swords are traditionally carried by distinguished champions and members of wealthy noble households. The considerable expense of its decorations often makes repairing the sword more painful than the injuries it inflicts."
+msgstr ""
+"진의 무기 장인들이 만든 최고급 일반 대검 가운데 하나인 이 웅장한 플랑베르주는 황금 세공, 진홍빛 가죽 끈, 정성껏 연마한 루비로 꾸며져 있습니다. 탁월한 세공 덕분에 복잡한 검신 형태에도 불구하고 뛰어난 강도를 유지합니다. 이런 검은 전통적으로 이름난 투사와 부유한 귀족 가문의 구성원들이 지닙니다. 장식이 워낙 고가여서 검이 입히는 상처보다 수리비가 더 쓰라린 경우도 적지 않습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Glaive"
+msgstr "글레이브"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Consisting of a broad, curved iron blade mounted upon a sturdy wooden shaft, this inexpensive weapon is commonly carried by guards and mercenaries throughout Xeen. Its simple construction makes it relatively easy to maintain, even during extended journeys. The considerable reach of the weapon allows its wielder to keep troublesome creatures at a comfortable distance. Unfortunately, it also makes entering small taverns considerably more troublesome."
+msgstr ""
+"튼튼한 나무 자루에 넓고 휘어진 철제 날을 장착한 이 저렴한 무기는 진 전역의 경비병과 용병들이 흔히 지닙니다. 단순한 구조 덕분에 긴 여정 중에도 비교적 손쉽게 관리할 수 있습니다. 사거리가 길어 성가신 생물을 안전한 거리에 두고 상대할 수 있습니다. 안타깝게도 좁은 선술집에 들어갈 때는 그만큼 더 성가셔집니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Steel Glaive"
+msgstr "강철 글레이브"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"An improved version of the common glaive, this weapon features a carefully forged steel blade and a reinforced shaft wrapped in durable leather. Its superior balance and sturdy construction make it a popular choice among professional soldiers. The additional expense is generally considered worthwhile by those who regularly encounter heavily armored opponents. A broken weapon is rarely appreciated in the middle of a battle."
+msgstr ""
+"일반 글레이브의 개량형인 이 무기는 정교하게 벼려낸 강철 날과 튼튼한 가죽을 감은 보강 자루를 갖추고 있습니다. 뛰어난 균형과 견고한 구조 덕분에 직업 군인들 사이에서 인기가 높습니다. 중갑을 입은 적과 자주 마주치는 이들에게는 추가 비용을 들일 가치가 충분합니다. 전투 한복판에서 무기가 부러지는 상황을 반길 사람은 아무도 없으니까요."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Riverguard Glaive"
+msgstr "리버가드 글레이브"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Crafted by the skilled weaponsmiths of Rivercity, this distinctive glaive bears turquoise bindings and golden ornaments resembling the flowing waters of the Red River. Such weapons are traditionally carried by experienced guards responsible for protecting merchants and travelers along the waterways. Its elegant curved blade reflects a remarkable combination of craftsmanship and martial tradition. Despite its aquatic decorations, the weapon is not particularly useful for catching fish."
+msgstr ""
+"리버시티의 숙련된 무기 장인들이 만든 이 독특한 글레이브는 청록빛 끈과 붉은 강의 물결을 닮은 황금 장식을 지녔습니다. 이런 무기는 수로를 따라 상인과 여행자를 지키는 노련한 경비병들이 전통적으로 사용합니다. 우아하게 휘어진 날은 뛰어난 세공과 무예 전통의 조화를 보여 줍니다. 물결 장식에도 불구하고 물고기를 잡는 데는 별로 쓸모가 없습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Kalindran Glaive"
+msgstr "칼린드라 글레이브"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Fashioned for the elite guardians of Castle Kalindra, this magnificent glaive is adorned with royal blue enamel, golden heraldic ornaments, and a finely polished steel blade. Only the most accomplished weaponsmiths are entrusted with producing arms of such exceptional quality. Its imposing appearance serves as a reminder of the authority and dignity of the Kalindran crown. Those carrying one are advised not to confuse possessing royal equipment with possessing royal authority."
+msgstr ""
+"칼린드라 성의 정예 수호병들을 위해 제작된 이 웅장한 글레이브는 왕실 청색 법랑, 황금 문장 장식, 정교하게 연마한 강철 날로 꾸며져 있습니다. 가장 뛰어난 무기 장인만이 이토록 탁월한 품질의 무기를 만들 자격을 얻습니다. 위엄 있는 외형은 칼린드라 왕실의 권위와 품격을 일깨워 줍니다. 이 무기를 들었다고 해서 왕실 장비를 지닌 것과 왕실의 권위를 지닌 것을 혼동하지 않도록 주의하세요."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Katana"
+msgstr "카타나"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"An ordinary sword forged in the eastern tradition, distinguished by its curved blade and leather-wrapped handle. Although its craftsmanship is rather modest, it remains a reliable weapon in the hands of a trained swordsman. Such blades are commonly carried by wandering warriors and students of the martial arts. Owning a katana, however, does not automatically make one a master swordsman."
+msgstr ""
+"동방의 전통에 따라 벼려낸 평범한 검으로, 휘어진 검신과 가죽을 감은 손잡이가 특징입니다. 세공은 다소 소박하지만 훈련받은 검사의 손에 들리면 믿음직한 무기가 됩니다. 떠돌이 전사와 무예 수련생들이 흔히 지니는 검입니다. 물론 카타나를 소유했다고 해서 저절로 검술의 대가가 되는 것은 아닙니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Tempered Katana"
+msgstr "단련된 카타나"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Carefully tempered by an experienced weaponsmith, this katana possesses a considerably finer edge than its more ordinary counterparts. Its polished blade, dark bindings, and angular guard reflect a preference for practicality over decoration. These swords are often entrusted to warriors who have completed their initial training. Their owners are generally expected to know which end of the weapon to hold."
+msgstr ""
+"숙련된 무기 장인이 정성껏 담금질한 이 카타나는 평범한 검보다 훨씬 예리한 날을 지녔습니다. 연마된 검신, 어두운 끈, 각진 코등이는 장식보다 실용성을 중시한 설계를 보여 줍니다. 이런 검은 기초 수련을 마친 전사들에게 흔히 맡겨집니다. 주인이라면 적어도 무기의 어느 쪽을 잡아야 하는지는 알고 있으리라 기대합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Warrior's Katana"
+msgstr "전사의 카타나"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Recognizable by its crimson silk bindings and fearsome tiger-shaped guard, this katana was fashioned for experienced warriors rather than students. Its sturdy blade combines exceptional durability with the precision demanded by eastern swordsmanship. The tiger represents courage and determination in the face of overwhelming odds. Fortunately, the tiger itself requires considerably less feeding than a real one."
+msgstr ""
+"진홍빛 비단 끈과 위압적인 호랑이 모양 코등이로 알아볼 수 있는 이 카타나는 수련생이 아니라 숙련된 전사를 위해 만들어졌습니다. 견고한 검신은 뛰어난 내구도와 동방 검술이 요구하는 정교함을 겸비했습니다. 호랑이는 압도적인 역경 앞에서도 굴하지 않는 용기와 결의를 상징합니다. 다행히 이 호랑이는 진짜 호랑이보다 먹이 걱정이 훨씬 덜합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Master Katana"
+msgstr "명장의 카타나"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"The intricate patterns within this finely crafted blade reveal the work of a truly accomplished weaponsmith. Its emerald-green silk bindings and golden dragon ornament symbolize wisdom, strength, and mastery over one's own abilities. Weapons of this quality are highly prized among the practitioners of Kai Wu's ancient martial traditions. The dragon decorating its guard is considerably easier to defeat than the dragons encountered elsewhere in Xeen."
+msgstr ""
+"정교하게 벼려낸 검신 속 섬세한 무늬는 진정한 거장의 솜씨를 드러냅니다. 에메랄드빛 비단 끈과 황금 용 장식은 지혜와 힘, 그리고 자신의 능력을 완전히 다스리는 경지를 상징합니다. 이 정도 품질의 무기는 카이 우의 고대 무예 전통을 따르는 수련자들에게 귀하게 여겨집니다. 코등이를 장식한 용은 진의 다른 곳에서 마주치는 진짜 용보다 훨씬 상대하기 쉽습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Imperial Katana"
+msgstr "제국 카타나"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Reserved for warriors of exceptional standing, this magnificent katana represents the highest achievements of conventional eastern weaponsmithing. Its flawless blade is adorned with golden floral patterns, while its ivory-colored silk bindings and elaborate fittings reflect the dignity of its intended bearer. Few weapons can rival its remarkable balance and exquisite craftsmanship. Its price alone is sufficient to discourage most aspiring swordsmen from practicing with it."
+msgstr ""
+"비범한 지위의 전사에게만 허락되는 이 웅장한 카타나는 전통 동방 무기 제작술의 최고 경지를 보여 줍니다. 흠잡을 데 없는 검신에는 황금 꽃무늬가 새겨져 있으며, 상아빛 비단 끈과 정교한 장식은 주인의 품격을 드러냅니다. 이토록 탁월한 균형감과 섬세한 세공에 필적할 무기는 드뭅니다. 가격만 보아도 웬만한 초보 검사들은 이걸로 수련할 엄두를 내지 못할 정도입니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Naginata"
+msgstr "나기나타"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"This traditional eastern polearm consists of a slender curved blade mounted upon a long wooden shaft. Its simple construction and considerable reach make it a favored weapon among students of the martial arts. Although lacking the craftsmanship of more expensive weapons, it remains remarkably effective in experienced hands. Beginners are advised to practice outdoors, preferably somewhere without expensive furniture."
+msgstr ""
+"이 전통 동방 장병기는 긴 나무 자루에 가늘고 휘어진 날을 장착한 무기입니다. 단순한 구조와 긴 사거리 덕분에 무예 수련생들 사이에서 인기가 높습니다. 더 비싼 무기만큼의 세공은 없지만 숙련된 손에 들리면 놀라운 위력을 발휘합니다. 초보자는 야외에서, 가급적 비싼 가구가 없는 곳에서 수련하는 편이 좋습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Steel Naginata"
+msgstr "강철 나기나타"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Forged from carefully tempered steel, this refined naginata features delicate engravings, reinforced metallic fittings, and a durable leather-wrapped shaft. Its superior balance allows skilled warriors to perform graceful and remarkably precise movements. Weapons of this quality are highly valued by experienced practitioners of eastern martial traditions. Its decorative engravings should not be mistaken for instructions on how to use it."
+msgstr ""
+"정성껏 담금질한 강철로 벼려낸 이 정제된 나기나타는 섬세한 각인, 보강된 금속 부품, 튼튼한 가죽을 감은 자루를 갖추고 있습니다. 뛰어난 균형감 덕분에 숙련된 전사는 우아하고도 놀라울 만큼 정확한 동작을 펼칠 수 있습니다. 이 정도 품질의 무기는 동방 무예의 숙련자들에게 높이 평가받습니다. 장식 각인을 사용 설명서로 착각하지는 마세요."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Elite Naginata"
+msgstr "정예 나기나타"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Combining eastern martial traditions with the exceptional craftsmanship of Rivercity, this elegant naginata is adorned with turquoise bindings, golden fittings, and intricate patterns resembling flowing water. Its carefully balanced blade allows its wielder to deliver swift and precise strikes with remarkable ease. The flowing wave ornaments symbolize adaptability and the importance of remaining composed during battle. The decorative tassels, however, are considerably less composed on windy days."
+msgstr ""
+"동방 무예 전통과 리버시티의 탁월한 세공을 결합한 이 우아한 나기나타는 청록빛 끈, 황금 장식, 흐르는 물을 닮은 섬세한 문양으로 꾸며져 있습니다. 균형이 완벽한 날 덕분에 사용자는 놀라울 만큼 손쉽게 빠르고 정확한 일격을 날릴 수 있습니다. 흐르는 물결 장식은 유연함과 전투 중 침착함을 유지하는 중요성을 상징합니다. 다만 장식 술만큼은 바람이 센 날에는 별로 침착하지 못합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Royal Naginata"
+msgstr "왕실 나기나타"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Commissioned for warriors of distinguished rank, this magnificent naginata represents the finest achievements of conventional eastern weaponsmithing. Its royal blue enamel, golden heraldic ornaments, and luxurious silk tassels reflect the wealth and prestige of its intended bearer. Beneath its ceremonial appearance lies a weapon of extraordinary balance and precision. Fortunately, the privilege of owning one does not require the adventurer to attend royal ceremonies."
+msgstr ""
+"높은 지위의 전사를 위해 제작된 이 웅장한 나기나타는 전통 동방 무기 제작술의 정수를 보여 줍니다. 왕실 청색 법랑, 황금 문장 장식, 호화로운 비단 술은 소유자의 부와 위상을 드러냅니다. 의전용 같은 외형 아래에는 비범한 균형과 정교함을 지닌 무기가 숨어 있습니다. 다행히 이 무기를 소유한다고 해서 왕실 의식에 꼭 참석해야 하는 것은 아닙니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Wanderer's Staff"
+msgstr "방랑자의 지팡이"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Fashioned from sturdy hardwood and reinforced with iron fittings, this simple staff is a common companion among the travelers of Xeen. Its modest construction makes it equally useful for walking along difficult roads and defending oneself against their less welcoming inhabitants. Although it possesses no remarkable qualities, it remains a dependable weapon for those unable to afford anything better. It is also considerably cheaper than hiring a bodyguard."
+msgstr ""
+"튼튼한 경목으로 깎고 철제 부품으로 보강한 이 소박한 지팡이는 진의 여행자들 사이에서 흔히 볼 수 있는 동반자입니다. 단순한 구조 덕분에 험한 길을 걸을 때도, 길가의 불청객을 막아 낼 때도 두루 유용합니다. 특별한 성질은 없지만 더 나은 무기를 살 형편이 안 되는 이들에게는 믿음직한 무기입니다. 호위병을 고용하는 것보다 훨씬 저렴하기도 합니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Three-Section Staff"
+msgstr "삼절곤"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Originating from the martial traditions of Kai Wu's monastery, this unusual weapon consists of three lacquered wooden sections connected by sturdy metal chains. Its flexibility allows skilled martial artists to perform techniques impossible with an ordinary staff. Although particularly favored by ninjas, mastering its movements requires considerable patience and coordination. Beginners are advised to practice well away from their companions."
+msgstr ""
+"카이 우 수도원의 무예 전통에서 비롯된 이 독특한 무기는 옻칠한 나무 막대 세 개를 튼튼한 쇠사슬로 이어 만들었습니다. 유연한 구조 덕분에 숙련된 무술가는 일반 지팡이로는 불가능한 기술을 구사할 수 있습니다. 특히 닌자들이 애용하지만, 움직임을 익히려면 상당한 인내심과 협응력이 필요합니다. 초보자는 동료들과 충분히 떨어져서 연습하는 편이 좋습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Amberbark Staff"
+msgstr "호박껍질 지팡이"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Carved from the ancient trees of the Aging Forest, this remarkable staff is fashioned in the tradition of the woodland druids. Its intertwined branches cradle a magnificent piece of amber containing an insect preserved from a forgotten age. The druids believe that the amber embodies the enduring memory of the forest and its countless generations of life. The insect itself has remained remarkably uncommunicative on the matter."
+msgstr ""
+"노화의 숲의 고목에서 깎아 만든 이 놀라운 지팡이는 숲 드루이드의 전통에 따라 제작되었습니다. 얽힌 나뭇가지가 잊힌 시대의 곤충이 갇힌 웅장한 호박 덩어리를 감싸고 있습니다. 드루이드들은 이 호박이 숲의 영원한 기억과 수많은 세대의 생명을 담고 있다고 믿습니다. 정작 곤충 본인은 이에 대해 철저히 침묵을 지키고 있습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid "Astral Conduit Staff"
+msgstr "천체 도관 지팡이"
+
+#: assets_dev/worlds/xeen/data_tables/items.txt
+msgid ""
+"Developed by the scholars of the Tower of High Magic, this extraordinary staff incorporates concentric metallic rings surrounding a carefully suspended crystalline core. Its unusual construction reflects centuries of experimentation with the mysterious forces governing Xeen's magical energies. Few craftsmen outside the Tower understand how its intricate mechanisms function, and fewer still would dare to dismantle one. Replacement parts are, regrettably, not available at the local blacksmith."
+msgstr ""
+"고위 마법의 탑 학자들이 개발한 이 비범한 지팡이는 공중에 정교하게 떠 있는 수정 핵을 동심원 금속 고리가 감싸고 있습니다. 독특한 구조는 진의 마력을 다스리는 신비로운 힘에 대한 수 세기 연구의 결정체입니다. 탑 밖의 장인 가운데 이 정교한 장치의 원리를 이해하는 이는 드물며, 감히 분해해 보려는 이는 더더욱 없습니다. 유감스럽게도 동네 대장간에서는 교체 부품을 구할 수 없습니다."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt
+msgid ""
+"Ah! A Soulbox! You have done well. I will hide in the box while you take me to Sheltem. Once you are in his presence, throw the box to the ground and I will come out and fight him. Be careful. If you lose the box or are killed, Xeen is doomed. And take my blade, Axiom: I will have no room for it in the box."
+msgstr ""
+"아, 영혼 상자군요! 정말 잘해 내셨습니다. 당신들이 저를 셸템에게 데려가는 동안 저는 상자 안에 숨어 있겠습니다. 그의 앞에 다다르면 상자를 바닥에 던지세요. 그러면 제가 나와 그와 맞서 싸우겠습니다. 조심하세요. 상자를 잃어버리거나 쓰러진다면 진은 파멸할 것입니다. 그리고 제 검 액시엄을 가져가세요. 상자 안에는 넣을 자리가 없을 테니까요."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt
+msgid ""
+"The coffin's lid slides back and a man sits up, blinking. \"Allow me to introduce myself. I am Prince Roland, brother to King Burlock. I must thank you for freeing me from that stasis chamber Alamar put me in. Queen Kalindra and I are destined to marry on the cloud world above Darkstone Tower. You hold the key to the Tower, but you will need a key to open the way to the cloud world above it. That key can be found in the Southern Sphinx on the other side of the world. I have here the Amulet of the Southern Sphinx. Take it. I must return to my brother and prepare for the wedding. And take Destiny, my blade. I shall carry flowers from now on.\""
+msgstr ""
+"관 뚜껑이 밀려 열리더니 한 남자가 눈을 깜빡이며 몸을 일으킵니다. \"제 소개를 하지요. 저는 벌록 왕의 동생 롤랜드 왕자입니다. 알라마르가 저를 가둬 둔 정지 장치에서 구해 주셔서 정말 감사합니다. 칼린드라 여왕과 저는 다크스톤 탑 위 구름 세계에서 혼인할 운명입니다. 탑의 열쇠는 가지고 계시겠지만, 그 위 구름 세계로 가는 길을 열 열쇠가 하나 더 필요합니다. 그 열쇠는 세계 반대편의 남쪽 스핑크스에서 찾을 수 있습니다. 여기 남쪽 스핑크스의 부적이 있습니다. 받으세요. 저는 형님께 돌아가 혼례를 준비해야 합니다. 그리고 제 검 데스티니도 가져가세요. 이제부터는 꽃을 들 테니까요.\""
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt
+msgid ""
+"You have slain the monsters of the lake! Here, I insist you take this as a token of my appreciation: Tidebreaker. My grandfather netted it out of the lake and never dared fish with it. And my boat is yours whenever you want the island."
+msgstr ""
+"호수의 몬스터들을 처치해 주셨군요! 자, 감사의 표시로 이걸 꼭 받아 주세요. 타이드브레이커입니다. 저희 할아버지께서 호수에서 그물로 건져 올리신 뒤 감히 이걸로 낚시할 엄두도 못 내셨던 물건이죠. 그리고 섬에 가고 싶으실 때는 언제든 제 배를 쓰셔도 됩니다."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt
+msgid ""
+"You have recovered the Holy Book of Elvenkind! The entire Elf kingdom thanks you. Please accept this gold as a reward, and Silverbough, the Glaive of Elvenkind: the temple has kept it for a hand worthy of it. And ask me about the Spirit: I can teach it to the rank of Master."
+msgstr ""
+"엘프 종족의 성서를 되찾아 주셨군요! 엘프 왕국 전체가 감사드립니다. 보상으로 이 골드와 엘프 종족의 글레이브 실버바우를 받아 주세요. 사원에서 합당한 주인을 기다리며 보관해 온 무기입니다. 그리고 영혼 마법에 대해 물어보시면 마스터 등급까지 가르쳐 드리겠습니다."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt
+msgid ""
+"Xenoc falls, still in the middle of a sentence about his betters. His naginata, Scorpion, the Sting of Sandcaster, clatters to the floor beside him."
+msgstr ""
+"제노크가 자신보다 나은 이들에 대한 말을 채 끝맺지도 못하고 쓰러집니다. 그의 나기나타인 샌드캐스터의 독침 스콜피온이 그의 옆 바닥으로 쟁그랑 떨어집니다."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt
+msgid ""
+"Oh, thank the Gods! You have the Chalice. For saving my life, I dub thee royal taste testers and give you this treasure, and Sundering, the great axe of the Clan Kings. My arms are too old for it, and my heirs too young."
+msgstr ""
+"오, 신들이시여 감사합니다! 성배를 가져오셨군요. 제 목숨을 구해 주신 보답으로 여러분을 왕실 기미 상궁으로 임명하고, 이 보물과 씨족 왕들의 대도끼 선더링을 하사하겠습니다. 제 팔은 너무 늙었고, 후계자들은 아직 너무 어리니까요."

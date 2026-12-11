@@ -20,7 +20,7 @@
 
 ---
 
-## 번역 및 기능 지원 범위 (OpenYAMM 3.13 기준)
+## 번역 및 기능 지원 범위 (OpenYAMM 3.15 기준)
 
 > [!NOTE]
 > 본 패치는 기존 커뮤니티 번역본을 기반으로 **AI 번역을 활용해 누락분 번역과 문체 윤문을 진행**한 결과물입니다.  
@@ -28,14 +28,14 @@
 
 | 항목 | 커버리지 (누락 기준) | 세부 내용 |
 |---|---:|---|
-| **공용 엔진 / UI / 설정 / MAW / MMMerge** | **100%** (누락 0) | `engine.po` (18,928건, 비전 마법·MM8 여관 소개문 통합) — 정중한 판타지 존댓말체 1차 윤문 |
+| **공용 엔진 / UI / 설정 / MAW / MMMerge** | **100%** (누락 0) | `engine.po` (18,937건, 비전 마법·MM8 여관 소개문 통합) — 정중한 판타지 존댓말체 1차 윤문 |
 | **Might and Magic VI – IX** | **100%** (누락 0) | `mm6.po` · `mm7.po` · `mm8.po` · `mm9.po` (총 8,063건, 퍼즐·암호 보존) |
-| **World of Xeen / Hesper** | **100%** (누락 0) | `xeen.po` (7,681건) · `hesper.po` (832건) |
+| **World of Xeen / Hesper** | **100%** (누락 0) | `xeen.po` (7,782건) · `hesper.po` (832건) |
 | **컷신 영상 한국어 자막** | **22 / 22** | MM6(3) · MM7(10) · MM8(6) · MM9(3) — 원본 오디오 기준 누락 보완 완료 |
 | **한글 폰트** | **적용 완료** | 나눔명조 (`NanumMyeongjo-Regular.ttf`, SIL OFL 1.1, `glyph_scale: 0.80`) |
 
 ### 알려진 사항
-- 공식 OpenYAMM 3.13 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (공식 업스트림 [Issue #84](https://github.com/pjasicek/openyamm/issues/84) 제보 완료 — MM8 여관 소개문 추출은 3.11에서 해결됨)
+- 공식 OpenYAMM 3.15 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (공식 업스트림 [Issue #84](https://github.com/pjasicek/openyamm/issues/84) 제보 완료 — MM8 여관 소개문 추출은 3.11에서 해결됨)
 
 ---
 
@@ -58,7 +58,7 @@
 
 ### 3) 로컬 EXE 인스톨러 빌드 및 자동 릴리즈
 ```powershell
-.\scripts\build_review_setup.ps1 -Version "v3.13-kr.1"
+.\scripts\build_review_setup.ps1 -Version "v3.15-kr.1"
 ```
 GitHub에 `v*` 태그를 푸시하면 GitHub Actions(`.github/workflows/release.yml`)가 자동으로 **`OpenYAMM-KR-Setup-<tag>.exe`**와 `SHA256SUMS.txt`를 빌드해 Release에 게시합니다.
 
