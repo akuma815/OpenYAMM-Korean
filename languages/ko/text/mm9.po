@@ -7451,7 +7451,7 @@ msgid "The Black Hammer"
 msgstr "검은 망치호"
 
 #: assets_dev/worlds/mm9/data_tables/transport_routes.txt:19 assets_dev/worlds/mm9/data_tables/transport_routes.txt:20 assets_dev/worlds/mm9/data_tables/transport_routes.txt:21
-#: assets_dev/worlds/mm9/data_tables/transport_routes.txt:22 assets_dev/worlds/mm9/data_tables/transport_routes.txt:23
+#: assets_dev/worlds/mm9/data_tables/transport_routes.txt:22 assets_dev/worlds/mm9/data_tables/transport_routes.txt:23 assets_dev/worlds/mm9/data_tables/vendors.txt:19
 msgid "Fre's Rain"
 msgstr "프레의 비호"
 
@@ -7487,6 +7487,194 @@ msgstr "드래곤호"
 #: assets_dev/worlds/mm9/data_tables/transport_routes.txt:13 assets_dev/worlds/mm9/data_tables/transport_routes.txt:9
 msgid "Dragon Passage"
 msgstr "드래곤 항로"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:10
+msgid "The Steel Protector"
+msgstr "강철의 수호자"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:11
+msgid "Tadc's General Store"
+msgstr "타드크의 잡화점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:12
+msgid "The Forged Hammer"
+msgstr "벼려낸 망치"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:13
+msgid "The Hammered Anvil"
+msgstr "두드린 모루"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:14
+msgid "The Mage's Hand"
+msgstr "마법사의 손"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:15
+msgid "The Clenched Hand"
+msgstr "움켜쥔 손"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:16
+msgid "Skallagrim's Armor"
+msgstr "스칼라그림의 방어구점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:17
+msgid "Thorkell's Light"
+msgstr "소르켈의 빛"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:18
+msgid "The Dark Hand"
+msgstr "어둠의 손"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:2
+msgid "Gunnar's Accoutrements"
+msgstr "군나르의 장비점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:20
+msgid "Frigg's Sprit"
+msgstr "프리그의 영혼"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:22
+msgid "Egil's Rare Books"
+msgstr "에길의 희귀 서적점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:23
+msgid "Fists of Fury"
+msgstr "분노의 주먹"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:24
+msgid "Tryggva's Armor"
+msgstr "트뤼그바의 방어구점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:25
+msgid "The Light of Life"
+msgstr "생명의 빛"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:26
+msgid "Darkened Towers"
+msgstr "어두워진 탑"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:27
+msgid "Krohn's Fire"
+msgstr "크론의 화염"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:28
+msgid "The Free Spirit"
+msgstr "자유로운 영혼"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:29
+msgid "Stonecaster's Scrolls"
+msgstr "스톤캐스터의 주문서"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:3
+msgid "The Thjoradric Fist"
+msgstr "쇼라드의 주먹"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:30
+msgid "Halfdan's Books"
+msgstr "할프단의 서점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:31
+msgid "Framish Weapons"
+msgstr "프라몬 무기점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:32
+msgid "Rustavius's Worn Armor"
+msgstr "루스타비우스의 낡은 방어구점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:33
+msgid "Fre's Light"
+msgstr "프레의 빛"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:34
+msgid "Bergthora's Weapons"
+msgstr "베르그토라의 무기점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:35
+msgid "Cobthach's Armor"
+msgstr "코브하흐의 방어구점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:36
+msgid "Wands, Rings, and Stuff"
+msgstr "마법봉, 반지, 그리고 잡동사니"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:37
+msgid "Public Library"
+msgstr "공공 도서관"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:38
+msgid "Rober's Magic"
+msgstr "로베르의 마법 상점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:39
+msgid "Leaftoucher's Apothecary"
+msgstr "잎새손의 약제상"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:4
+msgid "Sea of Magic"
+msgstr "마법의 바다"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:40
+msgid "Randall's Shop"
+msgstr "랜들의 상점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:41
+msgid "Ulf's Junk"
+msgstr "울프의 고물상"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:42
+msgid "The Heroic Blade"
+msgstr "영웅의 검"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:43
+msgid "Golden Armor"
+msgstr "황금 방어구점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:44
+msgid "Wyrde's Light"
+msgstr "위르드의 빛"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:45
+msgid "Krohn's Fist"
+msgstr "크론의 주먹"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:46
+msgid "Hanndl's Anger"
+msgstr "한들의 분노"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:47
+msgid "The Fires of Penance"
+msgstr "참회의 불꽃"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:48
+msgid "Fenja's General Store"
+msgstr "펜야의 잡화점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:49
+msgid "The Bored Reader"
+msgstr "지루한 독서가"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:5
+msgid "The Golden Dryad"
+msgstr "황금 드라이어드"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:50
+msgid "Hallvard's Tomes"
+msgstr "할바르드의 서적점"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:6
+msgid "Hreidmar's Stuff"
+msgstr "흐레이드마르의 만물상"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:7
+msgid "Ancient Scrolls"
+msgstr "고대의 주문서"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:8
+msgid "Magical Touches"
+msgstr "마법의 손길"
+
+#: assets_dev/worlds/mm9/data_tables/vendors.txt:9
+msgid "Ketil's Swords"
+msgstr "케틸의 검 상점"
 
 #: assets_dev/worlds/mm9/dialogue/rude/NPC1.rude:1
 msgid ""
@@ -35081,3 +35269,27 @@ msgstr "채드윅"
 #: assets_dev/worlds/mm9/events/maps/tasaracademy.lua:361
 msgid "Intelligence"
 msgstr "정보"
+
+#: assets_dev/worlds/mm9/data_tables/items.txt
+msgid "Ring of Fire"
+msgstr "화염의 고리"
+
+#: assets_dev/worlds/mm9/data_tables/items.txt
+msgid "Fire Blast"
+msgstr "화염 폭발"
+
+#: assets_dev/worlds/mm9/data_tables/items.txt
+msgid "Spirit Arrow"
+msgstr "영혼 화살"
+
+#: assets_dev/worlds/mm9/data_tables/items.txt
+msgid "Create Food"
+msgstr "식량 창조"
+
+#: assets_dev/worlds/mm9/data_tables/items.txt
+msgid "Finger of Death"
+msgstr "죽음의 손가락"
+
+#: assets_dev/worlds/mm9/data_tables/items.txt
+msgid "Moon Ray"
+msgstr "달빛 광선"

@@ -1201,10 +1201,6 @@ msgstr "크리건 잡역병"
 msgid "Pit Lord"
 msgstr "지옥군주"
 
-#: assets_dev/worlds/hesper/data_tables/monster_data.txt:61
-msgid "Pit Fiend"
-msgstr "지옥마귀"
-
 #: assets_dev/worlds/hesper/data_tables/monster_data.txt:62
 msgid "Pit Tyrant"
 msgstr "지옥폭군"
@@ -1296,10 +1292,6 @@ msgstr "공성 포탑"
 #: assets_dev/worlds/hesper/data_tables/monster_data.txt:85
 msgid "Lightning Turret"
 msgstr "번개 포탑"
-
-#: assets_dev/worlds/hesper/data_tables/monster_data.txt:86
-msgid "Bulwark"
-msgstr "보루"
 
 #: assets_dev/worlds/hesper/data_tables/monster_data.txt:87
 msgid "Great Cannon"
@@ -3874,6 +3866,14 @@ msgid ""
 "The Hive Queen is dead and the brood is broken. Hesper's fires are cooling, its storms have cleared, and the Kreegan will not rise from this world again."
 msgstr ""
 "군체 여왕은 죽었고 군체는 무너졌다. 헤스퍼의 불길은 식어가고 폭풍은 잦아들었으며, 크리건은 이 세계에서 다시는 일어나지 못할 것이다."
+
+#: assets_dev/worlds/hesper/data_tables/monster_data.txt:61
+msgid "Pit Fiend"
+msgstr "지옥마귀"
+
+#: assets_dev/worlds/hesper/data_tables/monster_data.txt:86
+msgid "Bulwark"
+msgstr "보루"
 
 #: assets_dev/worlds/hesper/events/common/hesper_common.lua:157
 msgid "Unknown Hesper directive: {key}"
