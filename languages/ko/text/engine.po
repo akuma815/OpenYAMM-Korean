@@ -89511,23 +89511,54 @@ msgid "Maestro"
 msgstr "Maestro"
 
 #: assets_dev/engine/ui/menu/credits_entries.yml:23
-msgid ""
-"For art used in OpenYAMM, and for inspiring its new classes, the Doomfall mutators and the Rise of Baa scenario."
-msgstr "OpenYAMM에 사용된 아트워크와 신규 직업, 둠폴 변이 요소, 바의 봉기 시나리오에 영감을 준 데 감사드립니다."
+msgid "For sharing his artwork with OpenYAMM."
+msgstr "OpenYAMM에 아트워크를 공유해 주셔서 감사합니다."
 
 #: assets_dev/engine/ui/menu/credits_entries.yml:24
+msgid "Heroes of the Nexus"
+msgstr "Heroes of the Nexus"
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:25
+msgid ""
+"The MMMerge mods Extra Class Pack, Doomfall and Rise of Baa inspired OpenYAMM’s new classes, mutators and scenario."
+msgstr ""
+"MMMerge 모드인 Extra Class Pack, 둠폴, 바의 부상은 OpenYAMM의 새로운 직업, 변형 규칙, 시나리오에 영감을 주었습니다."
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:27
+msgid "Creator of all three mods"
+msgstr "세 모드 모두의 제작자"
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:28
+msgid "Rise of Baa collaborators"
+msgstr "바의 부상 공동 제작자"
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:29
+msgid "Extra Class Pack skill chart"
+msgstr "Extra Class Pack 기술표"
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:30
+msgid "Libraries for Extra Class Pack"
+msgstr "Extra Class Pack용 라이브러리"
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:31
+msgid ""
+"Thanks to Karol, Mortis and Gryz.Malhay for testing Doomfall and reporting bugs, and to Maestro, Yuji Sakai and Malekith for their support."
+msgstr ""
+"둠폴을 테스트하고 버그를 제보해 주신 Karol, Mortis, Gryz.Malhay 님과 지원을 아끼지 않으신 Maestro, Yuji Sakai, Malekith 님께 감사드립니다."
+
+#: assets_dev/engine/ui/menu/credits_entries.yml:32
 msgid "Heroes of the Nexus on Nexus Mods"
 msgstr "Nexus Mods의 Heroes of the Nexus"
 
-#: assets_dev/engine/ui/menu/credits_entries.yml:27
+#: assets_dev/engine/ui/menu/credits_entries.yml:35
 msgid "Main developer"
 msgstr "메인 개발자"
 
-#: assets_dev/engine/ui/menu/credits_entries.yml:28
+#: assets_dev/engine/ui/menu/credits_entries.yml:36
 msgid "With thanks to everyone testing OpenYAMM and helping make it better."
 msgstr "OpenYAMM을 테스트하고 더 나은 게임으로 만드는 데 도움을 주신 모든 분들께 감사드립니다."
 
-#: assets_dev/engine/ui/menu/credits_entries.yml:29
+#: assets_dev/engine/ui/menu/credits_entries.yml:37
 msgid "OpenYAMM on GitHub"
 msgstr "GitHub의 OpenYAMM"
 
@@ -104187,6 +104218,11 @@ msgstr "클리어 인증서"
 msgid "Completed on {date}"
 msgstr "{date} 클리어"
 
+#: assets_dev/engine/ui/menu/credits_entries.yml:23
+msgid ""
+"For art used in OpenYAMM, and for inspiring its new classes, the Doomfall mutators and the Rise of Baa scenario."
+msgstr "OpenYAMM에 사용된 아트워크와 신규 직업, 둠폴 변이 요소, 바의 봉기 시나리오에 영감을 준 데 감사드립니다."
+
 #: assets_dev/engine/rulesets/maw/content/class_patch.txt:8
 msgid ""
 "Shamans are warriors who use all seven schools of magic (Fire, Air, Water, Earth, Spirit, Mind and Body) to strengthen their weapon. Fire burns away part of the target's health, Earth and Spirit add melee damage, Mind and Body restore spell points and hit points with each blow, and Air and Water reduce the damage they take. Every school point also makes their spells and heals stronger. In Austerity, Fire adds a share of each melee hit as fire damage and Earth adds melee damage, 15 % each at the reference skill, and Water takes a quarter of an average hit at your level off every hit; all three grow with the square of the skill. The reference skill is about 80 % of what a character of your level usually has. Damage spells get no Ascension, and their mana cost grows with the total school levels, as heals' does. One hit point less per level, and Dagger only up to Expert."
@@ -104777,3 +104813,1288 @@ msgstr "기술 1점당 즉사 확률 2%"
 #: assets_dev/engine/rulesets/maw/content/spells_patch.txt
 msgid "2.5% kill chance per skill point"
 msgstr "기술 1점당 즉사 확률 2.5%"
+
+#: assets_dev/engine/rulesets/maw/content/class_patch.txt
+msgid "Class description"
+msgstr "직업 설명"
+
+#: assets_dev/engine/rulesets/maw/content/class_patch.txt
+msgid ""
+"Shamans are warriors who use all seven schools of magic (Fire, Air, Water, Earth, Spirit, Mind and Body) to strengthen their weapon. Fire burns away part of the target's health, Earth and Spirit add melee damage, Mind and Body restore spell points and hit points with each blow, and Air and Water reduce the damage they take. Every school point also makes their spells and heals stronger. Outside Austerity, Shamans automatically gain Grandmaster Ascension at the average rank of their seven trained schools. In Austerity, Fire scales with the target's current health, Earth adds the square of its rank divided by seven to melee damage, and Water can absorb up to 80 % of a hit. Schools cost full price and increase spell costs. Only in Austerity can Shamans learn Novice Ascension for damage spells. Daggers are capped at Expert in this mode."
+msgstr ""
+"주술사는 일곱 마법 학파(화염, 공기, 물, 대지, 영혼, 정신, 육체)를 모두 사용하여 무기를 강화하는 전사입니다. 화염은 대상의 생명력 일부를 태워 없애고, 대지와 영혼은 근접 피해를 추가하며, 정신과 육체는 타격마다 주문력과 생명력을 회복하고, 공기와 물은 받는 피해를 줄여 줍니다. 각 학파의 기술 점수 또한 주문과 치유를 더욱 강력하게 만듭니다. 절제 모드 외에서는 주술사가 수련한 일곱 학파의 평균 등급으로 승천 그랜드마스터를 자동으로 획득합니다. 절제 모드에서는 화염이 대상의 현재 생명력에 비례하고, 대지는 등급의 제곱을 7로 나눈 값을 근접 피해에 더하며, 물은 피격 피해의 최대 80%까지 흡수할 수 있습니다. 학파 수련에는 정가가 들며 주문 소모량이 증가합니다. 절제 모드에서만 주술사가 공격 주문을 위해 승천 입문자를 배울 수 있습니다. 이 모드에서는 단검이 전문가 등급으로 제한됩니다."
+
+#: assets_dev/engine/rulesets/maw/content/skill_des_new.txt
+msgid ""
+"While it is on, mana soaks up part of every hit the character takes. Each spell point absorbs 1 damage plus 0.1 per skill point, up to 5 at skill 40. Mastery comes by itself at 6, 12 and 20 points (8, 20 and 32 on Insanity and Madness). The gem beside its name on the skills screen (or M) turns it on or off."
+msgstr ""
+"활성화되어 있는 동안 캐릭터가 받는 모든 피해의 일부를 마나가 흡수합니다. 주문력 1당 기본 피해 1과 기술 점수당 0.1을 추가로 흡수하며, 기술 40에서 최대 5까지 흡수합니다. 숙련 등급은 6, 12, 20점에서 자동으로 상승합니다(광기와 절망 난이도에서는 8, 20, 32점). 기술 화면에서 이름 옆의 보석(또는 M 키)으로 켜고 끌 수 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/layer.yml
+msgid "Rise of Baa"
+msgstr "바의 부상"
+
+#: assets_dev/engine/layers/rise_of_baa/layer.yml
+msgid ""
+"Baa occupies the towns of Enroth, Antagarich and Jadame as a plague spreads across all three continents."
+msgstr "세 대륙 전역에 역병이 퍼지는 가운데, 바가 엔로스, 안타개릭, 제이덤의 마을들을 점령했습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"I remember the night the crystal split the square. By the flash I saw the stranger who summoned it and three men in the robes of Baa unloading a cart. Ask me which way the stranger went and I couldn't say. I remember every bottle on that cart."
+msgstr ""
+"수정이 광장을 갈라놓던 밤을 기억합니다. 그 섬광 속에서 수정을 소환한 낯선 자와 바의 로브를 입은 사내 셋이 수레에서 짐을 내리는 걸 보았지요. 그 낯선 자가 어느 쪽으로 갔는지는 모르겠습니다. 하지만 수레에 실려 있던 병들은 하나하나 다 기억납니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"They say the mage brought the fever when he raised the crystal. Nonsense. I had buried my son by then. The mage never said a word to us, but I saw the pity in his eyes."
+msgstr ""
+"사람들은 그 마법사가 수정을 세울 때 열병을 가져왔다고들 합니다. 말도 안 되는 소리지요. 그때는 이미 제 아들을 묻은 뒤였습니다. 그 마법사는 우리에게 한마디도 하지 않았지만, 그의 눈에서 연민을 보았습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Regna owns the sea. Some of our fishermen sailed for Erathia to ask for help and never came home. Now the only boats that get through without a fight fly the ram's head."
+msgstr ""
+"바다는 레그나의 손아귀에 있습니다. 우리 어부들 중 몇 명이 도움을 청하러 에라시아로 항해했다가 끝내 돌아오지 못했지요. 이제 싸움 없이 통과할 수 있는 배는 숫양 머리 깃발을 단 배뿐입니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"The Empire of the Endless Ocean, they call it. One of those Regnan bullies took my last barrel of grain and left me a bottle of Baa's cordial in payment. His emperor can come and drink it himself."
+msgstr ""
+"끝없는 바다의 제국이라 부르더군요. 그 레그나의 불한당 중 하나가 제 마지막 곡식 통을 빼앗고는 대가로 바의 강장제 한 병을 던져 주고 갔습니다. 그놈의 황제더러 직접 와서 마시라고 하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Ogres and bandits rob travelers on every road in Jadame. Only the wagons carrying Baa's medicine pass unmolested."
+msgstr ""
+"제이덤의 모든 길목에서 오우거와 산적들이 여행자들을 약탈하고 있습니다. 오직 바의 약을 실은 마차만이 아무런 방해 없이 지나가지요."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"The Merchants of Alvar still get goods to Erathia and Enroth. Now, they own no ships. Smugglers must be running the blockade. Ask yourself what they bring back in those green bottles."
+msgstr ""
+"알바르 상인회는 여전히 에라시아와 엔로스로 물건을 보내고 있습니다. 그런데 그들에게는 배가 한 척도 없지요. 밀수꾼들이 봉쇄를 뚫고 있는 게 분명합니다. 그 초록빛 병들에 무엇을 담아 돌아오는지 스스로 생각해 보십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"The Cyclopes live southeast of Rust. We can fend off a few at the walls, even with half the village down with fever. Out in the desert they can surround you in a blink."
+msgstr ""
+"사이클롭스들은 러스트 남동쪽에 살고 있습니다. 마을 절반이 열병으로 누워 있긴 해도 성벽에서 몇 마리쯤은 막아 낼 수 있지요. 하지만 사막 한가운데로 나가면 눈 깜짝할 사이에 포위당하고 맙니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Osric Temper sends his vote. With the Devil's Outpost gone, our patrols can ride against Baa again."
+msgstr ""
+"오스릭 템퍼 경께서 찬성표를 보내셨습니다. 악마의 전초기지가 사라졌으니, 우리 순찰대도 다시 바에 맞서 출정할 수 있을 것입니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Loretta sends her vote. You may consult the Oracle. She asks that you remember the sick of Silver Cove when you do."
+msgstr ""
+"로레타 님께서 찬성표를 보내셨습니다. 오라클을 알현하셔도 좋습니다. 그분께서는 알현하실 때 실버 코브의 병자들을 기억해 달라고 부탁하셨습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Anthony Stone approves your audience with the Oracle. He's seen what the price of medicine has done to the poor."
+msgstr ""
+"앤서니 스톤 경께서 여러분의 오라클 알현을 승인하셨습니다. 그분은 약값이 가난한 이들에게 어떤 짓을 저질렀는지 직접 보셨지요."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Eric von Stromgard bids me vote in your favour. You have my leave to visit the Oracle. Even in the snow we've seen the fever."
+msgstr ""
+"에릭 폰 스트롬가드 경께서 여러분에게 찬성표를 던지라 명하셨습니다. 오라클을 방문하셔도 좋습니다. 눈이 쌓인 이곳에서도 열병이 돌고 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Albert has given me leave to support your petition. Take my vote and seek the Oracle. The priests have had their say."
+msgstr ""
+"앨버트 경께서 여러분의 청원을 지지하도록 허락하셨습니다. 제 표를 받으시고 오라클을 찾아가십시오. 사제들의 말은 이미 충분히 들었습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"You want access to the Oracle while you spread these wild accusations against the one order offering a cure? As long as I sit on this Council, your petition is denied."
+msgstr ""
+"치료약을 내놓는 유일한 교단을 상대로 근거 없는 비난을 퍼뜨리면서 오라클을 알현하겠다는 것입니까? 내가 이 평의회에 앉아 있는 한, 여러분의 청원은 기각입니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Destroy the crystal before Baa gets it! They have men enough to carry it away and a whole town of sick people to hide behind."
+msgstr ""
+"바가 손에 넣기 전에 수정을 파괴하십시오! 그들에게는 수정을 옮길 인원도 충분하고, 뒤에 숨을 병자들로 가득한 마을 전체가 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Look inside the volcano for Castle Kriegspire. We raised the ground around it to keep the creatures inside. The egg is there too. Beware the men who come down the slopes selling a cure."
+msgstr ""
+"화산 안쪽에서 크릭스파이어 성을 찾으십시오. 괴물들을 안에 가두기 위해 우리가 주변 지반을 높여 놓았습니다. 알도 그곳에 있습니다. 비탈길을 내려와 치료약을 파는 자들을 조심하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Take the Letter to Regent Wilbur Humphrey at Castle Ironfist. Whatever the men at the checkpoint tell you, the Regent still holds court."
+msgstr ""
+"편지를 아이언피스트 성의 섭정 윌버 험프리 경께 전해 드리십시오. 검문소의 자들이 무슨 말을 하든, 섭정께서는 여전히 집무 중이십니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"You need all six votes of the High Council in Free Haven to see the Oracle. Earn the favour of each lord, then ask that lord's representative for a vote. Clearing Baa's patrols from the streets alone will not open the door."
+msgstr ""
+"오라클을 알현하려면 프리 헤이븐 최고 평의회의 여섯 표를 모두 얻어야 합니다. 각 영주의 신임을 얻은 뒤, 그 영주의 대리인에게 찬성표를 요청하십시오. 거리에서 바의 순찰대를 소탕하는 것만으로는 문이 열리지 않습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Slicker Silvertongue has betrayed the Council. The cult pays him in bottles of its precious cure."
+msgstr "슬리커 실버텅이 평의회를 배신했습니다. 교단이 그에게 그 귀하다는 치료약 병으로 대가를 치르고 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/dialogue.txt
+msgid ""
+"Show the Letter to Andover Potbello in New Sorpigal. Keep it folded past the guards. The cult pays well for news from the north."
+msgstr ""
+"뉴 소르피갈의 앤도버 팟벨로에게 편지를 보여 주십시오. 경비병들을 지날 때는 접어서 숨기셔야 합니다. 교단이 북쪽 소식에 후한 값을 쳐 주고 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Have you seen a bill of lading with a black hoof beside the seal? My clerks say those crates went ashore before the fever broke."
+msgstr ""
+"봉인 옆에 검은 발굽 문양이 찍힌 선하증권을 보신 적 있습니까? 서기들 말로는 열병이 돌기 전에 그 상자들이 육지로 내려졌다고 합니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Welcome back to the Merchants of Alvar. My clerks have traced a curious trade. We pay more for an empty bottle of Baa's remedy than for a full one."
+msgstr ""
+"알바르 상인회에 다시 오신 것을 환영합니다. 서기들이 기묘한 거래를 추적해 냈습니다. 저희는 바의 치료약이 가득 찬 병보다 빈 병에 더 높은 값을 치르고 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid "Still on your feet? Good. I've carried enough friends today."
+msgstr "아직 멀쩡히 서 계시군요? 다행입니다. 오늘은 친구들을 너무 많이 실어 날랐거든요."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"A priest offered to cure my brood if I would bend my neck. He was a very small priest."
+msgstr "사제 하나가 고개를 숙이면 내 일족을 치료해 주겠다고 제안하더군요. 아주 자그마한 사제였지요."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"My scouts found Baa's colours in a dragon's nest. What business brings you here?"
+msgstr "정찰병들이 용의 둥지에서 바의 깃발을 발견했습니다. 무슨 용건으로 오셨습니까?"
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Greetings, friends. The sick among my herd share my own tent. I will not have a priest decide who drinks and who goes thirsty."
+msgstr ""
+"반갑습니다, 벗들이여. 우리 무리의 병자들은 제 천막에서 함께 지내고 있습니다. 누가 마시고 누가 목말라할지를 사제 따위가 정하게 두지는 않을 것입니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Come in, guild friends. I have been studying a most impudent piece of necromancy. Someone is raising corpses before they are cold."
+msgstr ""
+"들어오십시오, 길드의 벗들이여. 아주 무례하기 짝이 없는 강령술을 연구하고 있었습니다. 누군가 시신이 식기도 전에 일으켜 세우고 있더군요."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Quickly, please. Each time I finish a count of the dead, one goes missing."
+msgstr "서둘러 주십시오. 시신 수를 다 세고 나면 매번 하나씩 사라집니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Come into the light. The priests of Baa have made a business of selling cures. Our doors remain open."
+msgstr "빛 속으로 들어오십시오. 바의 사제들은 치료약을 팔아 장사를 하고 있습니다. 저희 문은 언제나 열려 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"That mark on the medicine crates at the docks! We took a seal just like it from a courier in Enroth. How did it find its way to Jadame?"
+msgstr ""
+"부두의 약 상자에 찍힌 저 문양! 엔로스의 전령에게서 똑같은 인장을 빼앗은 적이 있습니다. 저것이 어떻게 제이덤까지 흘러들어온 것입니까?"
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Ask away. Since the people of Baa arrived, half the trouble has been getting a straight answer."
+msgstr "무엇이든 물어보십시오. 바의 무리가 들어온 뒤로는 제대로 된 대답을 듣는 것조차 일의 절반이 되어 버렸습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"I've a new verse for the contest song. The judges don't like the part where the sheep collect the entry fee."
+msgstr "경연 노래에 새 구절을 지어 넣었습니다. 양들이 참가비를 걷어 가는 대목을 심사위원들이 영 마음에 안 들어하더군요."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Have you reconsidered my proposal? A friend with the right connections can get through a cordon these days."
+msgstr "제 제안을 다시 생각해 보셨습니까? 요즘 같은 때에는 연줄이 든든한 친구가 있어야 봉쇄선을 통과할 수 있는 법이지요."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid "Come closer. I've still got my own colour, haven't I?"
+msgstr "가까이 오십시오. 제 안색은 아직 멀쩡하지 않습니까?"
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Welcome back, mates. On my last crossing they charged me for a clean bill of health twice. Same priest at both ends."
+msgstr ""
+"다시 오신 걸 환영합니다, 동료 여러분. 지난 항해에서는 건강 증명서 비용을 두 번이나 물렸습니다. 양쪽 항구에 서 있던 게 똑같은 사제였는데 말이죠."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid "Did you need something? Leave the green bottles outside, please."
+msgstr "필요하신 게 있으십니까? 초록빛 병은 밖에 두고 들어와 주십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Well met, friends. I hear even the villages inland have seen the banners of Baa."
+msgstr "반갑습니다, 벗들이여. 내륙의 마을들에서도 바의 깃발이 보인다는 소문이 들립니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Back for more teaching, kid? Watch the ones that fall. Give them a moment before you turn your back."
+msgstr "가르침을 더 받으러 왔습니까, 애송이? 쓰러진 자들을 잘 지켜보십시오. 등을 돌리기 전에 잠시 기다려 보란 말입니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"My lords! Word travels from Harmondale even when the roads are closed. How do you fare?"
+msgstr "영주님들! 길이 막혀도 하몬데일의 소식은 전해집니다. 그동안 안녕하셨습니까?"
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Sunlight reveal, my lords. The fever has made poor neighbours of us all. Let us see what we can mend."
+msgstr ""
+"태양빛이 비추기를, 영주님들. 열병 때문에 우리 모두가 서먹한 이웃이 되어 버렸습니다. 무엇을 바로잡을 수 있을지 살펴봅시다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Shadow conceal, my lords. Whoever taught Baa the trick of raising the dead has much to answer for."
+msgstr "그림자가 숨겨 주기를, 영주님들. 바에게 망자를 일으키는 수작을 가르친 자는 반드시 대가를 치러야 할 것입니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Back again? My miners found the marks of Baa in a shaft that hasn't seen daylight in a century."
+msgstr "또 오셨습니까? 광부들이 백 년 동안 햇빛을 보지 못한 갱도에서 바의 표식을 발견했습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Avlee is listening, my lords. Tell us what came down the road from Harmondale."
+msgstr "아블리가 귀 기울이고 있습니다, 영주님들. 하몬데일 길목에서 무슨 일이 있었는지 들려주십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid "I have dispatches from three borders, and every one mentions Baa."
+msgstr "세 국경에서 전령이 왔는데, 하나같이 바를 언급하고 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Quickly, Harmondale. My patrols are escorting healers now, and the forest goes unwatched."
+msgstr "서두르십시오, 하몬데일의 영주님들. 지금 순찰대가 치유사들을 호위하느라 숲을 지킬 인력이 비어 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Still in one piece! If you find the fellow who sold me that sheep medicine, send him my way."
+msgstr "아직 무사하시군요! 저에게 그 양 약을 팔아넘긴 녀석을 찾으시면 이쪽으로 보내 주십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"Welcome back, allies. A priest of Baa offered to bless the garrison. I gave him a broom and put him to work."
+msgstr ""
+"다시 오신 걸 환영합니다, 동맹 여러분. 바의 사제 하나가 수비대에 축복을 내려 주겠다더군요. 그래서 빗자루를 쥐여 주고 일을 시켰습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/greetings.txt
+msgid ""
+"My lords, you're welcome here. A clean bandage is worth a silver piece on the road today."
+msgstr "영주님들, 환영합니다. 요즘 길 위에서는 깨끗한 붕대 하나가 은화 한 닢 값을 합니다."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague on Dagger Wound Island. Hunt the infected marked on your map. Spare the healthy and watch for the dead to rise."
+msgstr ""
+"대거 운드 섬의 역병을 진압하십시오. 지도에 표시된 감염자들을 처치하십시오. 건강한 주민들은 해치지 말고, 죽은 자들이 다시 일어나는 것을 경계하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "OpenYAMM"
+msgstr "OpenYAMM"
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"A Cutthroat carries false quarantine orders in Ravenshore. Stop his signal and defeat the soldiers enforcing the cordon."
+msgstr "레이븐쇼어에서 자객이 거짓 격리 명령서를 지니고 있습니다. 그의 신호를 막고 봉쇄선을 지키는 병사들을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Ravenshore. Hunt down the infected and spare the healthy townsfolk."
+msgstr "레이븐쇼어의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Lieutenant of Baa and his patrol in northern Alvar."
+msgstr "알바르 북부에서 바의 부관과 그의 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Alvar. Hunt down the infected and spare the healthy townsfolk."
+msgstr "알바르의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Hunt down the Oracle of Baa and the cult guards occupying Rust in the Ironsand Desert."
+msgstr "아이언샌드 사막의 러스트를 점령한 바의 신탁자와 교단 경비병들을 처치하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Ironsand Desert. Hunt down the infected and spare the healthy townsfolk."
+msgstr "아이언샌드 사막의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Seer of Baa and his guards in Garrote Gorge."
+msgstr "가로트 협곡에서 바의 예언자와 그의 경비병들을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Garrote Gorge. Hunt down the infected and spare the healthy townsfolk."
+msgstr "가로트 협곡의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Drive the Herald of Blight and the occupation force out of Shadowspire."
+msgstr "섀도우스파이어에서 황폐의 전령과 점령군을 몰아내십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Shadowspire. Hunt down the infected and spare the healthy townsfolk."
+msgstr "섀도우스파이어의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"A Blighted Druid leads the occupation in Murmurwoods. Defeat the druid and the patrol."
+msgstr "머머우즈의 점령군을 황폐한 드루이드가 이끌고 있습니다. 그 드루이드와 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Murmurwoods. Hunt down the infected and spare the healthy townsfolk."
+msgstr "머머우즈의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Defeat the Bonebreaker Troll and the cult detachment in southeastern Ravage Roaming."
+msgstr "라비지 로밍 남동부에서 뼈분쇄 트롤과 교단 분견대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Ravage Roaming. Hunt down the infected and spare the healthy townsfolk."
+msgstr "라비지 로밍의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Take back Regna from the Archpriest of Baa and his garrison."
+msgstr "바의 대사제와 그의 수비대로부터 레그나를 되찾으십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Regna. Hunt down the infected and spare the healthy townsfolk."
+msgstr "레그나의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Defeat the Devotee of Baa and the garrison on Emerald Island. Follow the garrison mark on your map."
+msgstr "에메랄드 섬에서 바의 헌신자와 수비대를 물리치십시오. 지도의 수비대 표식을 따라가십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague on Emerald Island. Hunt the infected marked on your map. Spare the healthy and watch for the dead to rise."
+msgstr ""
+"에메랄드 섬의 역병을 진압하십시오. 지도에 표시된 감염자들을 처치하십시오. 건강한 주민들은 해치지 말고, 죽은 자들이 다시 일어나는 것을 경계하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Break up Baa's expedition in Harmondale. Stop the soldier before he signals the goblins and defeat his patrol."
+msgstr "하몬데일에서 바의 원정대를 해산시키십시오. 병사가 고블린들에게 신호를 보내기 전에 저지하고 그의 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Harmondale. Hunt down the infected and spare the healthy townsfolk."
+msgstr "하몬데일의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Apostle of Baa and the soldiers occupying Erathia."
+msgstr "에라시아를 점령한 바의 사도와 병사들을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Erathia. Hunt down the infected and spare the healthy townsfolk."
+msgstr "에라시아의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Drive the Blighted Druid and the cult patrol from the Tularean Forest."
+msgstr "툴라레안 숲에서 황폐한 드루이드와 교단 순찰대를 몰아내십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Tularean Forest. Hunt down the infected and spare the healthy townsfolk."
+msgstr "툴라레안 숲의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Silence the Prophet of Baa and defeat the occupation force in northwestern Deyja."
+msgstr "데이자 북서부에서 바의 선지자를 침묵시키고 점령군을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Deyja. Hunt down the infected and spare the healthy townsfolk."
+msgstr "데이자의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Harbinger of Baa and the garrison in the Bracada Desert."
+msgstr "브라카다 사막에서 바의 선구자와 수비대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Bracada Desert. Hunt down the infected and spare the healthy townsfolk."
+msgstr "브라카다 사막의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Find the Patriarch of Baa and defeat his garrison on Mount Nighon."
+msgstr "나이혼 산에서 바의 총대주교를 찾아 그의 수비대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague on Mount Nighon. Hunt down the infected and spare the healthy townsfolk."
+msgstr "나이혼 산의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Defeat the Ritualist of Baa and the occupation force in the Barrow Downs."
+msgstr "고분 지대에서 바의 의식술사와 점령군을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Barrow Downs. Hunt down the infected and spare the healthy townsfolk."
+msgstr "고분 지대의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Lieutenant of Baa and his patrol in southeastern Tatalia."
+msgstr "타탈리아 남동부에서 바의 부관과 그의 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Tatalia. Hunt down the infected and spare the healthy townsfolk."
+msgstr "타탈리아의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"An Elven Sharpshooter leads the occupiers in northeastern Avlee. Defeat the sharpshooter and the patrol."
+msgstr "아블리 북동부의 점령군을 엘프 명사수가 이끌고 있습니다. 그 명사수와 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Avlee. Hunt down the infected and spare the healthy townsfolk."
+msgstr "아블리의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Dwarf Raider and the cult patrol inside Stone City."
+msgstr "스톤 시티 내부에서 드워프 약탈자와 교단 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Stone City. Hunt down the infected and spare the healthy townsfolk."
+msgstr "스톤 시티의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Fallen Angel and Baa's garrison in Celeste."
+msgstr "셀레스트에서 타락한 천사와 바의 수비대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Celeste. Hunt down the infected and spare the healthy townsfolk."
+msgstr "셀레스트의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Hunt down the Herald of Pestilence and the cult guards in the Pit."
+msgstr "더 피트에서 전염병의 전령과 교단 경비병들을 처치하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Pit. Hunt down the infected and spare the healthy townsfolk."
+msgstr "더 피트의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Drive the Prophet of Ruin and the cult soldiers out of Kriegspire village."
+msgstr "크릭스파이어 마을에서 파멸의 선지자와 교단 병사들을 몰아내십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Kriegspire. Hunt down the infected and spare the healthy townsfolk."
+msgstr "크릭스파이어의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Prelate of Baa and his garrison in Blackshire."
+msgstr "블랙샤이어에서 바의 고위 성직자와 그의 수비대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Blackshire. Hunt down the infected and spare the healthy townsfolk."
+msgstr "블랙샤이어의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Defeat the Penitent of Baa and the cult patrol in the Frozen Highlands."
+msgstr "프로즌 하이랜드에서 바의 참회자와 교단 순찰대를 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Frozen Highlands. Hunt down the infected and spare the healthy townsfolk."
+msgstr "프로즌 하이랜드의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Break the Crimson Inquisitor's garrison in Free Haven. A Disciple and a Ritualist sustain his ward and heal his wounds."
+msgstr "프리 헤이븐에 있는 진홍빛 심문관의 수비대를 격파하십시오. 제자와 의식술사가 그의 결계를 유지하고 상처를 치유합니다."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Free Haven. Hunt down the infected and spare the healthy townsfolk."
+msgstr "프리 헤이븐의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Drive the Coven Witch and the occupation force out of the Mire of the Damned."
+msgstr "저주받은 자들의 수렁에서 집회 마녀와 점령군을 몰아내십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Mire of the Damned. Hunt down the infected and spare the healthy townsfolk."
+msgstr "저주받은 자들의 수렁의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Defeat the Harbinger of Baa and his guards in Silver Cove."
+msgstr "실버 코브에서 바의 선구자와 그의 경비병들을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Silver Cove. Hunt down the infected and spare the healthy townsfolk."
+msgstr "실버 코브의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Hunt down the Disciple of Baa and the cult patrol in Bootleg Bay."
+msgstr "부틀렉 베이에서 바의 제자와 교단 순찰대를 처치하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Bootleg Bay. Hunt down the infected and spare the healthy townsfolk."
+msgstr "부틀렉 베이의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Intercept the plague shipment near Castle Ironfist and defeat its escort. The Footman can sound the alarm."
+msgstr "아이언피스트 성 근처에서 역병 수송대를 가로채고 호위병들을 물리치십시오. 보병이 경보를 울릴 수 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in Castle Ironfist. Hunt down the infected and spare the healthy townsfolk."
+msgstr "아이언피스트 성의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Drive the Devotee of Baa and the garrison from the Misty Islands."
+msgstr "안개 섬에서 바의 헌신자와 수비대를 몰아내십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in the Misty Islands. Hunt down the infected and spare the healthy townsfolk."
+msgstr "안개 섬의 역병을 진압하십시오. 감염자들을 처치하고 건강한 주민들은 해치지 마십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Defeat the Plague Shepherd and his garrison in New Sorpigal. Follow the garrison mark on your map."
+msgstr "뉴 소르피갈에서 역병의 목자와 그의 수비대를 물리치십시오. 지도의 수비대 표식을 따라가십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Contain the plague in New Sorpigal. Hunt the infected marked on your map. Spare the healthy and watch for the dead to rise."
+msgstr ""
+"뉴 소르피갈의 역병을 진압하십시오. 지도에 표시된 감염자들을 처치하십시오. 건강한 주민들은 해치지 말고, 죽은 자들이 다시 일어나는 것을 경계하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Stop the Devotee's ritual in Goblinwatch and defeat the cultists guarding the pens."
+msgstr "고블린워치에서 헌신자의 의식을 저지하고 우리를 지키는 교단원들을 물리치십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Silence the ritual in the Temple of Baa near Castle Ironfist. The Ritualist can call fallen worshippers back to life."
+msgstr "아이언피스트 성 근처 바의 신전에서 의식을 중단시키십시오. 의식술사가 쓰러진 숭배자들을 되살릴 수 있습니다."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid ""
+"Defeat the Herald of Baa and his followers in the Supreme Temple on Hermit's Isle. Two priests sustain his ward."
+msgstr "은둔자의 섬에 있는 바의 최고 신전에서 바의 전령과 그의 추종자들을 물리치십시오. 두 사제가 그의 결계를 유지합니다."
+
+#: assets_dev/engine/layers/rise_of_baa/quests.txt
+msgid "Repel both waves of the cult's assault on the Oracle of Enroth."
+msgstr "엔로스의 오라클을 향한 교단의 두 차례 공세를 모두 격퇴하십시오."
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Prelate of Baa"
+msgstr "바의 고위 성직자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Angel"
+msgstr "오염된 천사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Exiled Angel"
+msgstr "추방된 천사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Angel of Ruin"
+msgstr "파멸의 천사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Archpriest of Baa"
+msgstr "바의 대사제"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Patriarch of Baa"
+msgstr "바의 총대주교"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Pit Warden"
+msgstr "지옥감시자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Pit Lord"
+msgstr "지옥군주"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Devil Reaper"
+msgstr "악마 수확자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Devil Headsman"
+msgstr "악마 참수자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Archdevil Executioner"
+msgstr "대악마 처형자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Horned Champion"
+msgstr "뿔 달린 투사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Nether Executioner"
+msgstr "황천의 처형자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Magog Adept"
+msgstr "마곡 숙련자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Magog King"
+msgstr "마곡 왕"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Horned Demon"
+msgstr "뿔 달린 악마"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Horned Slayer"
+msgstr "뿔 달린 학살자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Horned Overlord"
+msgstr "뿔 달린 대군주"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Pit Stalker"
+msgstr "지옥추적자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Magog Prince"
+msgstr "마곡 왕자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Hell Hound"
+msgstr "지옥사냥개"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Hell Hound Alpha"
+msgstr "우두머리 지옥사냥개"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Cerberus"
+msgstr "케르베로스"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Servant of Baa"
+msgstr "바의 하수인"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Devotee of Baa"
+msgstr "바의 헌신자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Worshipper of Baa"
+msgstr "바의 숭배자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Disciple of Baa"
+msgstr "바의 제자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Ritualist of Baa"
+msgstr "바의 의식술사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Apostle of Baa"
+msgstr "바의 사도"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Winged Apostle"
+msgstr "날개 달린 사도"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Harbinger of Baa"
+msgstr "바의 선구자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Prophet of Ruin"
+msgstr "파멸의 예언자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Herald of Plague"
+msgstr "역병의 전령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Herald of Blight"
+msgstr "부패의 전령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Herald of Pestilence"
+msgstr "전염병의 전령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Prophet of Baa"
+msgstr "바의 예언자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Oracle of Baa"
+msgstr "바의 신탁자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Seer of Baa"
+msgstr "바의 예지자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Recruit of Baa"
+msgstr "바의 신병"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Footman of Baa"
+msgstr "바의 보병"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Militia of Baa"
+msgstr "바의 민병"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Soldier of Baa"
+msgstr "바의 병사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Guard of Baa"
+msgstr "바의 경비병"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Lieutenant of Baa"
+msgstr "바의 부관"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Crossbowman of Baa"
+msgstr "바의 석궁병"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Veteran Crossbowman"
+msgstr "베테랑 석궁병"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Marksman of Baa"
+msgstr "바의 명사수"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Elf"
+msgstr "오염된 엘프"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Marksman"
+msgstr "오염된 명사수"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Elven Sharpshooter"
+msgstr "엘프 저격수"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Druid"
+msgstr "오염된 드루이드"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blighted Druid"
+msgstr "부패한 드루이드"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Fallen Druid"
+msgstr "타락한 드루이드"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Dwarf Brute"
+msgstr "드워프 투사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Dwarf Raider"
+msgstr "드워프 약탈자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Dwarf Warleader"
+msgstr "드워프 전투대장"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Veteran of Baa"
+msgstr "바의 베테랑"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Zealot of Baa"
+msgstr "바의 광신도"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Swordsman of Baa"
+msgstr "바의 검사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Templar of Baa"
+msgstr "바의 템플러"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Crusader of Baa"
+msgstr "바의 십자군"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Executioner of Baa"
+msgstr "바의 처형자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Serpentfly"
+msgstr "서펀트플라이"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Venom Serpentfly"
+msgstr "맹독 서펀트플라이"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Serpentfly"
+msgstr "역병 서펀트플라이"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blackfang Rat"
+msgstr "검은송곳니 쥐"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blood Rat"
+msgstr "핏빛 쥐"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Rat"
+msgstr "역병 쥐"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Troglodyte of Baa"
+msgstr "바의 트로그로다이트"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Infernal Troglodyte"
+msgstr "지옥 트로그로다이트"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Troglodyte"
+msgstr "역병 트로그로다이트"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Dread Spider"
+msgstr "공포 거미"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Wolf Spider"
+msgstr "늑대 거미"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Black Widow Spider"
+msgstr "검은과부 거미"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Outlaw"
+msgstr "무법자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Cutthroat"
+msgstr "자객"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Master Assassin"
+msgstr "수석 암살자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blooddrinker"
+msgstr "피를 마시는 자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Crimson Lord"
+msgstr "진홍빛 군주"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Ancient Vampire"
+msgstr "고대 뱀파이어"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Brute Troll"
+msgstr "난폭한 트롤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Berserker Troll"
+msgstr "광전사 트롤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Bonebreaker Troll"
+msgstr "뼈분쇄 트롤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Ghoul"
+msgstr "역병 구울"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Rotting Ghoul"
+msgstr "썩어가는 구울"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Pestbringer Ghoul"
+msgstr "온역 구울"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Venom Dragon"
+msgstr "맹독 드래곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Frost Dragon"
+msgstr "서리 드래곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Inferno Dragon"
+msgstr "지옥불 드래곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Drake"
+msgstr "역병 드레이크"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Venom Drake"
+msgstr "맹독 드레이크"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Black Drake"
+msgstr "검은 드레이크"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Rotting Dragon"
+msgstr "썩어가는 드래곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Void Dragon"
+msgstr "공허 드래곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Ashen Dragon"
+msgstr "잿빛 드래곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Titan"
+msgstr "오염된 타이탄"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Fallen Titan"
+msgstr "타락한 타이탄"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Doom Titan"
+msgstr "파멸 타이탄"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Night Bat"
+msgstr "밤 박쥐"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blood Bat"
+msgstr "흡혈 박쥐"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Bat"
+msgstr "역병 박쥐"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Rotting Eye"
+msgstr "썩어가는 눈"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Eye"
+msgstr "역병의 눈"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Eye of Baa"
+msgstr "바의 눈"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Djinn"
+msgstr "오염된 진"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Withered Djinn"
+msgstr "메마른 진"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Fallen Djinn"
+msgstr "타락한 진"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Wight"
+msgstr "역병 와이트"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Fester Wraith"
+msgstr "곪은 레이스"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Tormented Wraith"
+msgstr "고통받는 레이스"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Infected Dead"
+msgstr "감염된 망자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Putrid Walker"
+msgstr "부패 방랑자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Zombie"
+msgstr "역병 좀비"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Coven Witch"
+msgstr "코븐 마녀"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Witch of Baa"
+msgstr "바의 마녀"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Monk of Baa"
+msgstr "바의 수도승"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Penitent of Baa"
+msgstr "바의 참회자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Flagellant of Baa"
+msgstr "바의 고행자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Griffin"
+msgstr "오염된 그리핀"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Razorclaw Griffin"
+msgstr "칼날발톱 그리핀"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Fallen Griffin"
+msgstr "타락한 그리핀"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Harpy"
+msgstr "역병 하피"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Carrion Harpy"
+msgstr "시체먹이 하피"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Evil Harpy"
+msgstr "사악한 하피"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Hydra"
+msgstr "역병 히드라"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Rotting Hydra"
+msgstr "썩어가는 히드라"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Doom Hydra"
+msgstr "파멸 히드라"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Carrion Roc"
+msgstr "시체먹이 로크"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Roc"
+msgstr "오염된 로크"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Fallen Roc"
+msgstr "타락한 로크"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Brute Goblin"
+msgstr "난폭한 고블린"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Raider Goblin"
+msgstr "약탈자 고블린"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Wolf Raider"
+msgstr "늑대 약탈자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blight Skeleton"
+msgstr "부패 스켈레톤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Bone Knight"
+msgstr "해골 기사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Grave Knight"
+msgstr "무덤 기사"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Venom Manticore"
+msgstr "맹독 맨티코어"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Corrupted Manticore"
+msgstr "오염된 맨티코어"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Dread Manticore"
+msgstr "공포 맨티코어"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blight Gorgon"
+msgstr "부패 고르곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Gorgon Huntress"
+msgstr "고르곤 여사냥꾼"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Gorgon of Baa"
+msgstr "바의 고르곤"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Smoldering Elemental"
+msgstr "잔불 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Flame Elemental"
+msgstr "화염 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Energy Elemental"
+msgstr "에너지 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Murky Elemental"
+msgstr "혼탁한 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Abyssal Elemental"
+msgstr "심연 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Sea Witch"
+msgstr "바다 마녀"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Cracked Elemental"
+msgstr "갈라진 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Blight Terra Elemental"
+msgstr "부패 대지 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Magma Elemental"
+msgstr "마그마 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Whispering Elemental"
+msgstr "속삭이는 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Tempest Elemental"
+msgstr "질풍 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Storm Elemental"
+msgstr "폭풍 정령"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Infected Peasant"
+msgstr "감염된 농민"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Dire Wolf Hunter"
+msgstr "다이어 울프 사냥꾼"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Wolf"
+msgstr "역병 늑대"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Plague Shepherd"
+msgstr "역병 목자"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Crimson Inquisitor"
+msgstr "진홍빛 심문관"
+
+#: assets_dev/engine/layers/rise_of_baa/monster_data.append.txt
+msgid "Herald of Baa"
+msgstr "바의 전령"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid "Infected townsfolk"
+msgstr "감염된 마을 주민"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid "Baa occupation force"
+msgstr "바의 점령군"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid ""
+"The plague doctor hands you a purse. “The fever has broken here. Watch the dead!”"
+msgstr "역병 의사가 당신에게 돈주머니를 건넵니다. “이곳의 열병은 꺾였습니다. 시체들을 조심하십시오!”"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid "The ritualist calls a fallen worshipper back to life!"
+msgstr "의식술사가 쓰러진 신도를 되살려냅니다!"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid ""
+"A plague doctor steps out of the crowd. “Baa sells the cure to those who kneel.”"
+msgstr "역병 의사가 군중 속에서 걸어 나옵니다. “바는 무릎 꿇는 자들에게만 치료약을 팝니다.”"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid ""
+"“Kill the local commander. Loyal guards nearby will help finish off the garrison.”"
+msgstr "“이곳의 지휘관을 처치하십시오. 근처의 충성스러운 경비병들이 주둔군을 소탕하는 것을 도울 것입니다.”"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid "“Spare the healthy and hunt the infected. Some rise again.”"
+msgstr "“건강한 이들은 살려두고 감염된 자들을 사냥하십시오. 일부는 다시 일어납니다.”"
+
+#: assets_dev/engine/layers/rise_of_baa/events/common.lua
+msgid ""
+"“I marked the first sightings on your map. There’s gold for every district you free.”"
+msgstr "“최초 목격 지점을 지도에 표시해 두었습니다. 해방하는 구역마다 금화를 드리겠습니다.”"

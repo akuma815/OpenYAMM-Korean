@@ -33,8 +33,8 @@ msgstr "아르테무스의 발굴 허가증이 있으면 벌록 성의 에머슨
 
 #: assets_dev/worlds/xeen/data_tables/english/autonote.txt:13
 msgid ""
-"The Xeen Slayer Sword: the only blade that can harm Lord Xeen. His castle is in the Clouds of Xeen, above Darzog's tower."
-msgstr "진 살해검은 로드 진에게 상처를 입힐 수 있는 유일한 검입니다. 로드 진의 성은 다르조그의 탑 위, 진의 구름에 있습니다."
+"One hit with the Xeen Slayer Sword breaks Lord Xeen's protection. His castle is in the Clouds of Xeen, above Darzog's tower."
+msgstr "진 살해검으로 한 번 타격하면 로드 진의 보호가 깨집니다. 그의 성은 다르조그의 탑 위, 진의 구름 속에 있습니다."
 
 #: assets_dev/worlds/xeen/data_tables/english/autonote.txt:14
 msgid ""
@@ -832,9 +832,9 @@ msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:31
 msgid ""
-"Crodo is free. The man at the King's side is Lord Xeen; only the sword under Newcastle can kill him, and Artemus can grant the leave to dig."
+"Crodo is free. The man at the King's side is Lord Xeen. The sword under Newcastle can break his protection. Ask Artemus for leave to dig."
 msgstr ""
-"크로도가 풀려났습니다. 왕 곁의 남자가 로드 진이고, 뉴캐슬 아래의 검만이 그를 죽일 수 있습니다. 아르테무스에게 발굴 허가를 받을 수 있습니다."
+"크로도가 풀려났습니다. 왕 곁에 있는 자는 로드 진입니다. 뉴캐슬 아래에 있는 검으로 그의 보호를 깰 수 있습니다. 아르테무스에게 발굴 허가를 요청하십시오."
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:32
 msgid ""
@@ -849,8 +849,8 @@ msgstr ""
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:34
 msgid ""
-"The sword that can kill Lord Xeen lies in a vault under Newcastle. Its door wants a word."
-msgstr "로드 진을 죽일 수 있는 검은 뉴캐슬 지하의 보관소에 있습니다. 문을 열려면 암호가 필요합니다."
+"The sword that can break Lord Xeen's protection lies in a vault under Newcastle. Its door wants a word."
+msgstr "로드 진의 보호를 깰 수 있는 검이 뉴캐슬 아래의 금고에 놓여 있습니다. 그 문은 암호를 요구합니다."
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:35
 msgid ""
@@ -971,8 +971,8 @@ msgstr "진짜 로드 진 큐피 인형을 얻었습니다. 이제 진 성에 �
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:56
 msgid ""
-"Lord Xeen holds his castle on the clouds. Only the Xeen Slayer Sword can harm him."
-msgstr "로드 진은 구름 위의 성을 지키고 있습니다. 진 살해검만이 그에게 상처를 입힐 수 있습니다."
+"Strike Lord Xeen once with the Xeen Slayer Sword in his castle on the clouds. Then any attack can hurt him."
+msgstr "구름 위의 성에서 진 살해검으로 로드 진을 한 번 타격하십시오. 그러면 어떤 공격으로도 그에게 피해를 줄 수 있습니다."
 
 #: assets_dev/worlds/xeen/data_tables/english/quests.txt:57
 msgid ""
@@ -1610,9 +1610,9 @@ msgstr "다르조그의 도서관을 여는 열쇠입니다."
 
 #: assets_dev/worlds/xeen/data_tables/items.txt:193
 msgid ""
-"An impossibly light two-handed sword, the King's experiment, buried under Newcastle. It alone can harm Lord Xeen. (Effects: +15 Might, +15 Endurance, double damage against demons)"
+"An impossibly light two-handed sword, the King's experiment, buried under Newcastle. One hit marks Lord Xeen and breaks his protection. (Effects: +15 Might, +15 Endurance, double damage against demons)"
 msgstr ""
-"믿기 어려울 만큼 가벼운 양손검입니다. 왕의 실험으로 만들어져 뉴캐슬 아래 묻혔습니다. 이 검만이 로드 진에게 상처를 입힐 수 있습니다. (효과: 힘 +15, 체력 +15, 악마에게 피해 두 배)"
+"왕의 실험작으로 뉴캐슬 아래에 묻혀 있던 믿기지 않을 만큼 가벼운 양손검입니다. 한 번 타격하면 로드 진에게 표식을 남기고 보호를 깨뜨립니다. (효과: 힘 +15, 체력 +15, 악마에게 2배 피해)"
 
 #: assets_dev/worlds/xeen/data_tables/items.txt:193
 msgid "Xeen Slayer Sword"
@@ -15374,10 +15374,10 @@ msgid ""
 "Father hunts the mirror, my uncle hunts nothing at all, and I read. Somebody in this family has to know things."
 msgstr "아버지께서는 거울을 찾고 삼촌은 아무것도 찾지 않아요. 저는 책을 읽죠. 가족 중 누군가는 아는 게 있어야 하니까요."
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1596 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4350
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1597 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4351
 msgid ""
-"Only one sword can slay Lord Xeen. It lies in the ruins of the dungeon under Newcastle."
-msgstr "로드 진을 죽일 수 있는 검은 하나뿐이에요. 뉴캐슬 아래의 던전 폐허에 있죠."
+"Only one sword can break Lord Xeen's protection. It lies in the ruins of the dungeon under Newcastle."
+msgstr "로드 진의 보호를 깰 수 있는 검은 단 하나뿐입니다. 그 검은 뉴캐슬 아래 던전의 폐허에 놓여 있습니다."
 
 #: assets_dev/worlds/xeen/data_tables/map_stats.txt:43 assets_dev/worlds/xeen/data_tables/npc_topic.txt:291 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4353
 #: assets_dev/worlds/xeen/events/maps/xeen_fd04.lua:375 assets_dev/worlds/xeen/events/maps/xeen_x6.lua:256 assets_dev/worlds/xeen/events/maps/xeen_x6.lua:393
@@ -17997,10 +17997,11 @@ msgid ""
 "A message at the base of the statue reads: In clouds above island tower / waits Lord Xeen his final hour."
 msgstr "조각상 받침에 글귀가 있습니다. 섬의 탑 위 구름 속에서 / 로드 진은 최후를 기다리리라."
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:346 assets_dev/worlds/xeen/events/common/xeen_quests.lua:6933
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:346 assets_dev/worlds/xeen/events/common/xeen_quests.lua:6934
 msgid ""
-"A message at the base of the statue reads: Only the sword Xeen's life can take / All his plans of war unmake."
-msgstr "조각상 받침에 글귀가 있습니다. 오직 그 검만이 진의 목숨을 거두고 / 그가 세운 전쟁 계획을 모두 무너뜨리리라."
+"A message at the base of the statue reads: One sword stroke his ward shall break / Then any hand his life may take."
+msgstr ""
+"석상 받침대에 다음과 같은 글귀가 새겨져 있습니다: 한 번의 검격이 그의 결계를 깨뜨리리니 / 그 뒤에는 누구의 손으로도 그의 목숨을 거두리라."
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:336 assets_dev/worlds/xeen/events/common/xeen_quests.lua:6939
 msgid "Slick: The free round was the first one."
@@ -18107,9 +18108,13 @@ msgid ""
 "He...he (hic) breeeds (hicup) Breeeeeds them in the (hic) warehouse (hicup)"
 msgstr "그놈이… 그놈이 (딸꾹) 기른다니까. (딸꾹) 창고에서 놈들을 기, 기른다고. (딸꾹)"
 
-#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:362 assets_dev/worlds/xeen/events/common/xeen_quests.lua:7062
-msgid "Lord Xeen laughs. Only the Slayer Sword can touch him."
-msgstr "로드 진이 웃습니다. 진 살해검만이 그에게 상처를 입힐 수 있습니다."
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:362 assets_dev/worlds/xeen/events/common/xeen_quests.lua:7071
+msgid "Lord Xeen laughs. Strike him once with the Slayer Sword!"
+msgstr "로드 진이 비웃습니다. 살해검으로 그를 한 번 타격하십시오!"
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:371 assets_dev/worlds/xeen/events/common/xeen_quests.lua:7024
+msgid "The Slayer Sword marks Lord Xeen. He is vulnerable to all attacks!"
+msgstr "살해검이 로드 진에게 표식을 남겼습니다. 이제 그는 모든 공격에 취약합니다!"
 
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:376 assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:379 assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:382
 #: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:385 assets_dev/worlds/xeen/events/common/xeen_quests.lua:7069 assets_dev/worlds/xeen/events/common/xeen_quests.lua:7084
@@ -35649,6 +35654,47 @@ msgstr ""
 #: assets_dev/worlds/xeen/world.yml:7
 msgid "World of Xeen"
 msgstr "진의 세계"
+
+#: assets_dev/worlds/xeen/data_tables/english/autonote.txt:13
+msgid ""
+"The Xeen Slayer Sword: the only blade that can harm Lord Xeen. His castle is in the Clouds of Xeen, above Darzog's tower."
+msgstr "진 살해검은 로드 진에게 상처를 입힐 수 있는 유일한 검입니다. 로드 진의 성은 다르조그의 탑 위, 진의 구름에 있습니다."
+
+#: assets_dev/worlds/xeen/data_tables/english/quests.txt:31
+msgid ""
+"Crodo is free. The man at the King's side is Lord Xeen; only the sword under Newcastle can kill him, and Artemus can grant the leave to dig."
+msgstr ""
+"크로도가 풀려났습니다. 왕 곁의 남자가 로드 진이고, 뉴캐슬 아래의 검만이 그를 죽일 수 있습니다. 아르테무스에게 발굴 허가를 받을 수 있습니다."
+
+#: assets_dev/worlds/xeen/data_tables/english/quests.txt:34
+msgid ""
+"The sword that can kill Lord Xeen lies in a vault under Newcastle. Its door wants a word."
+msgstr "로드 진을 죽일 수 있는 검은 뉴캐슬 지하의 보관소에 있습니다. 문을 열려면 암호가 필요합니다."
+
+#: assets_dev/worlds/xeen/data_tables/english/quests.txt:56
+msgid ""
+"Lord Xeen holds his castle on the clouds. Only the Xeen Slayer Sword can harm him."
+msgstr "로드 진은 구름 위의 성을 지키고 있습니다. 진 살해검만이 그에게 상처를 입힐 수 있습니다."
+
+#: assets_dev/worlds/xeen/data_tables/items.txt:193
+msgid ""
+"An impossibly light two-handed sword, the King's experiment, buried under Newcastle. It alone can harm Lord Xeen. (Effects: +15 Might, +15 Endurance, double damage against demons)"
+msgstr ""
+"믿기 어려울 만큼 가벼운 양손검입니다. 왕의 실험으로 만들어져 뉴캐슬 아래 묻혔습니다. 이 검만이 로드 진에게 상처를 입힐 수 있습니다. (효과: 힘 +15, 체력 +15, 악마에게 피해 두 배)"
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:1596 assets_dev/worlds/xeen/events/common/xeen_quests.lua:4350
+msgid ""
+"Only one sword can slay Lord Xeen. It lies in the ruins of the dungeon under Newcastle."
+msgstr "로드 진을 죽일 수 있는 검은 하나뿐이에요. 뉴캐슬 아래의 던전 폐허에 있죠."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:346 assets_dev/worlds/xeen/events/common/xeen_quests.lua:6933
+msgid ""
+"A message at the base of the statue reads: Only the sword Xeen's life can take / All his plans of war unmake."
+msgstr "조각상 받침에 글귀가 있습니다. 오직 그 검만이 진의 목숨을 거두고 / 그가 세운 전쟁 계획을 모두 무너뜨리리라."
+
+#: assets_dev/worlds/xeen/data_tables/npc_topic_text.txt:362 assets_dev/worlds/xeen/events/common/xeen_quests.lua:7062
+msgid "Lord Xeen laughs. Only the Slayer Sword can touch him."
+msgstr "로드 진이 웃습니다. 진 살해검만이 그에게 상처를 입힐 수 있습니다."
 
 #: assets_dev/worlds/xeen/data_tables/monster_data.txt:283
 msgid "Whirlwind"
