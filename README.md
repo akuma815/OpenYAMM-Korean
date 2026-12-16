@@ -4,12 +4,18 @@
 
 > **배포 페이지 (우리들의 작은 게임방)**: https://akuma815.github.io/games/OpenYAMM-Korean/
 
+> [!IMPORTANT]
+> **🎉 OpenYAMM 3.21부터 한국어 번역과 컷신 자막 22개가 공식 내장되었습니다! ([PR #171](https://github.com/pjasicek/openyamm/pull/171))**  
+> **OpenYAMM 3.21 이상**을 사용 중이라면 **별도의 패치를 설치할 필요가 없습니다.**  
+> 게임 내 **Settings → Interface → Language**에서 **`한국어`**를 선택하면 공식 업데이터가 한국어 팩과 자막 컷신을 자동으로 내려받아 적용합니다.  
+> *(이 저장소는 OpenYAMM 3.20 이하 구버전용 설치기 보관 및 향후 공식 업스트림 오역 수정·윤문 기여용으로 유지됩니다.)*
+
 [OpenYAMM](https://github.com/pjasicek/openyamm) 공식 다국어 언어 팩(`.po` + UTF-8 TrueType 폰트 + 로컬 컷신 자막 합성) 규격으로 제작된 **한국어 패치**입니다.  
 게임 실행 파일(`OpenYAMM.exe`)을 개조하지 않으므로 공식 업데이터와 충돌 없이 안전하게 사용할 수 있습니다.
 
 ---
 
-## 설치 방법 (플레이어용)
+## 설치 방법 (OpenYAMM 3.20 이하 구버전용)
 
 1. [**Releases**](../../releases) 페이지에서 최신 **`OpenYAMM-KR-Setup-v*.exe`**(약 3.5 MB)를 다운로드하여 실행합니다.
 2. **OpenYAMM 설치 폴더**(`OpenYAMM.exe`와 `app` 폴더가 있는 경로)를 확인하거나 `찾아보기`로 선택합니다.

@@ -157,6 +157,9 @@
 - **2026-12-14 OpenYAMM 3.19 · 3.20 (`v3.20-kr.1`) 동기화·배포 및 공식 업스트림 PR 준비**:
   - 업스트림 `v3.20` `.pot` 7종 동기화(17건) + `v3.19` Rise of Baa 시나리오·몬스터·이벤트/아군 피해 설정(285건) + `v3.20` MAW 설명 갱신(3건) 선제 추출·번역(총 305건, 토큰 검증 0오류, 총 36,448건 100%, 문자셋 1,918자).
   - 기반 저장소 `munument1/MightAndMagic678-OpenYAMM-KR`가 업스트림과 동일한 `GPL-3.0-or-later` 라이선스임을 확인하고 `language.yml`에 출처·라이선스 명시 후 공식 `pjasicek/openyamm` PR 진행.
+- **2026-12-16 공식 OpenYAMM 정식 통합 완료 (PR #171 → OpenYAMM 3.21)**:
+  - `pjasicek/openyamm` PR #171(`Add Korean (ko) language pack (text, font, and MM6–MM9 subtitled cutscenes)`)이 OpenYAMM **3.21**에 정식 통합됨(텍스트 7개 `.po` + 나눔명조 폰트 + MM6–MM9 자막 컷신 `.ogv` 22개 + `menu_language_names` 한글 글리프 반영).
+  - OpenYAMM 3.21 이상에서는 별도 패치 없이 인게임 `Settings → Interface → Language`에서 `한국어`를 직접 선택 가능. `OpenYAMM-Korean` README 및 `akuma815.github.io` 허브 페이지를 공식 내장 안내로 전환했으며, 향후 오역 수정·윤문은 공식 업스트림 PR로 기여하는 방식으로 운영.
 
 ---
 
