@@ -41,7 +41,7 @@
 | **한글 폰트** | **적용 완료** | 나눔명조 (`NanumMyeongjo-Regular.ttf`, SIL OFL 1.1, `glyph_scale: 0.80`) |
 
 ### 알려진 사항
-- 공식 OpenYAMM 3.20 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란은 영문으로 표시될 수 있습니다. (공식 업스트림 [Issue #84](https://github.com/pjasicek/openyamm/issues/84) 제보 완료 — MM8 여관 소개문 추출은 3.11에서 해결됨)
+- 공식 OpenYAMM 3.20 이하 구버전에서는 엔진 구조상 대사/전투 로그에 동적 삽입되는 일부 기본 파티원 이름 및 MM8 여관 고용 화면의 이름란이 영문으로 표시될 수 있습니다. (**OpenYAMM 3.26 이상에서 공식 해결 완료** — [Issue #84](https://github.com/pjasicek/openyamm/issues/84))
 
 ---
 

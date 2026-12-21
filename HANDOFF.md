@@ -160,6 +160,9 @@
 - **2026-12-16 공식 OpenYAMM 정식 통합 완료 (PR #171 → OpenYAMM 3.21)**:
   - `pjasicek/openyamm` PR #171(`Add Korean (ko) language pack (text, font, and MM6–MM9 subtitled cutscenes)`)이 OpenYAMM **3.21**에 정식 통합됨(텍스트 7개 `.po` + 나눔명조 폰트 + MM6–MM9 자막 컷신 `.ogv` 22개 + `menu_language_names` 한글 글리프 반영).
   - OpenYAMM 3.21 이상에서는 별도 패치 없이 인게임 `Settings → Interface → Language`에서 `한국어`를 직접 선택 가능. `OpenYAMM-Korean` README 및 `akuma815.github.io` 허브 페이지를 공식 내장 안내로 전환했으며, 향후 오역 수정·윤문은 공식 업스트림 PR로 기여하는 방식으로 운영.
+- **2026-12-21 OpenYAMM 3.26 · 3.27 반영 완료**:
+  - PR #200(한국어 73건 품질 교정)이 OpenYAMM **3.26**에 정식 반영되었으며, Issue #84의 마지막 남은 항목(기본 파티원/MM8 여관 로스터 이름 현지화)도 `pCharacter->displayName()`으로 **3.26**에 공식 해결됨.
+  - v3.27 기준 공식 `ko/engine.po` 20,939건 100% 유지 중.
 
 ---
 
